@@ -1,0 +1,33 @@
+# IWSBP 2014 (11th)
+# source: table of contents of the proceedings "Boolean Problems: 11th International Workshop,
+#   September 17-19, 2014, Freiberg (Sachsen)", ed. B. Steinbach, ISBN 978-3-86012-488-8,
+#   scanned by the German National Library: https://d-nb.info/1063207460/04 (read 2026-12-02)
+# GAP: the table of contents has no sessions, chairs or keynotes; only the papers of the proceedings.
+# Text recognition of the scan lost accents; obvious ones restored:
+#   "Fiser" -> Fišer, "Stankovic" -> Stanković, "Stojkovic" -> Stojković, "Radmanovic" -> Radmanović,
+#   "Gajic" -> Gajić, "MicahA. Thornton" -> Micah A. Thornton.
+A Vector Space Model for Boolean Switching Networks | Mitchell A. Thornton
+Solving Combinatorial Problems Using Boolean Equations | Christian Posthoff; Bernd Steinbach
+On the Relationship of Boolean Function Spectra and Circuit Output Probabilities | Micah A. Thornton; Mitchell A. Thornton
+Some Properties of Ternary Functions with Bent Reed-Muller Spectra | Claudio Moraga; Milena Stanković; Radomir S. Stanković
+ESOP Synthesis for Secure Computation | Stelvio Cimato; Valentina Ciriani; Matteo Moroni
+ROBDD-based Computation of Sets of Minimal and Maximal Sets with RelView Applications | Rudolf Berghammer; Stefan Bolus
+On Probability Density Distribution of Randomized Algorithms Performance | Jan Schmidt; Rudolf Blazek; Petr Fišer
+XBOOLE-CUDA Fast Boolean Operations on the GPU | Bernd Steinbach; Matthias Werner
+Remarks on Efficient Computing of the Gibbs Dyadic Derivatives | Radomir S. Stanković; Dušan Gajić; Suzana Stojković; Miloš Radmanović
+HEPGAME and the Simplification of Expressions | Ben Ruijl; Jos Vermaseren; Aske Plaat; Jaap van den Herik
+Symbolic Calculations in Reversible CNQ Sub-Circuits | Claudio Moraga; Fatima Hadjam
+Gate Count Minimal Reversible Circuits for Two Infinite Sequences of Self-Inverse Functions | Jerzy Jegier; Pawel Kerntopf
+A framework for reversible circuit complexity | Mathias Soeken; Nabila Abdessaied; Rolf Drechsler
+The synthesis of a quantum circuit | Alexis De Vos; Stijn De Baerdemacker
+Semi-classical Quantum Gates with 2-Qubit Operations | Md. Mazder Rahman; Gerhard W. Dueck
+Symplectic Geometry in Finite Fields and an Application to Spinors | Wolf-Michael Wendler
+Determination of Almost Optimal Check Bits for an Arbitrary Error Model | Günther Nieß; Thomas Kern; Michael Gössel
+All Stuck-at Fault Test Patterns and Incompletely Specified Boolean Functions | A. Matrosova; S. Ostanin; I. Kirienko
+On Regular Expression Matching Methods for Fast Network Intrusion Detection Systems with High Maintainability | Shinobu Nagayama; Shin'ichi Wakabayashi
+Applications of Boolean Functions in Cryptography | Chunhui Wu; Bernd Steinbach
+A Fault Attack and DPA Resistant Deterministic Random Number Generator | E. Böhl
+Combinatorial Method of Polynomial Expansion of Symmetric Boolean Functions | Danila A. Gorodecky
+A Novel Algorithm for Interconnect-aware Two-level Optimization of Multi-output SOP functions | Paramik Dasgupta; Parthasarathi Dasgupta; Debesh K. Das
+On the Theory of Complex Functions in Finite Fields | Wolf-Michael Wendler
+Elementary Differential Geometry in Finite Fields | Wolf-Michael Wendler

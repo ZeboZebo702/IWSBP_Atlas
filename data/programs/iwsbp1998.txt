@@ -1,0 +1,23 @@
+# IWSBP 1998 (3rd)
+# source: table of contents of the proceedings "Boolean Problems: 3rd International Workshop,
+#   September 17-18, 1998, Freiberg (Sachsen)", ed. B. Steinbach, ISBN 978-3-86012-069-9,
+#   scanned by TIB Hannover: http://www.gbv.de/dms/tib-ub-hannover/250622602.pdf (read 2026-12-02)
+# GAP: the table of contents has no sessions, chairs or keynotes; only the papers of the proceedings.
+#   Names are printed with initials only.
+# Text recognition of the scan lost accents; corrected: "Gunther" -> Günther, "Jozwiak" -> Jóźwiak.
+Exact Graph Coloring for Functional Decomposition: Do We Need It? | R. Malvi; M. Perkowski; L. Jóźwiak
+Three Models and Some Theorems on Decomposition of Boolean Functions | B. Steinbach; A. Zakrevskij
+An Efficient and Effective Approach to Column-Based Input/Output Encoding in Functional Decomposition | M. Burns; M. Perkowski; S. Grygiel; L. Jóźwiak
+On the Numeric Complexity of Some Basic Algorithms for Ternary Vectors | K. Hesse
+Efficient Representation of Boolean Functions by Three- and Four-Function Decomposition | G. Kempe; C. Lang
+Improving Satisfiability Algorithms by Using Recursive Learning | J. Silva
+A General Data Structure for EXOR-Decomposition of Sets of Switching Functions | B. Steinbach; C. Lang
+Optimizing FPRM Representations of Boolean Functions and Systems - Fast Algorithm Based on Two Vector Operations | A. Zakrevskij; N. Toropov
+BDD Minimization by Linear Transformations | W. Günther; R. Drechsler
+Models and Algorithms for Computing Minimum-Size Prime Implicants | V. Manquinho; A. Oliveira; J. Silva
+Synthesis of Three-Level Programmable Matrix Structures | P. Bibilo
+Development of Zakrevskij's Minimization Strategy towards Arithmetical Polynomial Domain | G. Dueck; G. Holowinski; K. Malecki; V. Shmerko; S. Yanushkevich
+Cryptanalysis of the Hagelin M-209 Machine | M. Baumann; R. Rohde; R. Barthel
+On Boolean Functions Satisfying Odd Order Propagation Criteria | A. Bernasconi
+Minimization of Sum of Continuous-Input And/Or Implicant Expressions for Data Mining Applications | M. Perkowski; L. Jóźwiak; C. Files
+KTS - a Software Tool for Education in the Subject Logic Design in Vietnam | Pan Nguyen Thuy; B. Steinbach

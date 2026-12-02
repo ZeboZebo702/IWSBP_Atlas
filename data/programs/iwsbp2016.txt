@@ -1,0 +1,37 @@
+# IWSBP 2016 (12th)
+# source: table of contents of the proceedings "Boolean Problems: 12th International Workshop,
+#   September 22-23, 2016, Freiberg (Sachsen)", ed. B. Steinbach, ISBN 978-3-86012-540-3,
+#   scanned by the German National Library: https://d-nb.info/1118628713/04 (read 2026-12-02)
+# GAP: the table of contents has no sessions, chairs or keynotes; only the papers of the proceedings.
+# Text recognition of the scan lost accents and letters; corrected:
+#   "Kemtopf" -> Kerntopf, "Giirkan" -> Gürkan, "Posthof" -> Posthoff, "Bhattachary" -> Bhattacharya,
+#   "RadomirS." -> Radomir S., "Fiser" -> Fišer, "Stankovic" -> Stanković, "Stojkovic" -> Stojković,
+#   "Radmanovic" -> Radmanović, "Keszocze" -> Keszöcze, "CfF"/"CfNOT" (scan of a symbol) kept as printed,
+#   "Effcient" -> Efficient.
+Graph Based Template Matching for Reversible Logic Synthesis | Gerhard W. Dueck
+Procedure for FDD-based reversible synthesis by levels | Suzana Stojković; Milena Stanković; Claudio Moraga; Radomir S. Stanković
+Distributed RIMEP2: a Comparative Study between a Hierarchical Model and the Islands Model in the context of reversible circuits design | Fatima Zohra Hadjam; Claudio Moraga
+Towards Classification of Reversible Functions with Homogeneous Component Functions | Pawel Kerntopf; Claudio Moraga; Krzysztof Podlaski; Radomir S. Stanković
+The CfF logic gates derived from CfNOT gates | Martin Lukac; Claudio Moraga; Michitaka Kameyama
+Analysis of the Number of Variables to Represent Index Generation Functions | Jon T. Butler; Tsutomu Sasao
+Computing and Visualising Finite Topologies using Relation Algebra and the BDD-based Tool RelView | Rudolf Berghammer
+Spectral Techniques for Boolean Problems Origins and Applications | Radomir S. Stanković; Jaakko Astola; Claudio Moraga
+A Real-World Model of Partially Defined Logic | Gürkan Uygur; Sebastian M. Sattler
+Low Complexity High Rate Robust Codes Derived from the Quadratic-Sum Code | Hila Rabii; Yaara Neumeier; Osnat Keren
+On the computational complexity of error metrics in approximate computing | Oliver Keszöcze; Mathias Soeken; Rolf Drechsler
+Hardware / Software Co-Visualization: The Lost World | Rolf Drechsler; Jannis Stoppe
+Vectorial Bi-Decompositions for Lattices of Boolean Functions | Bernd Steinbach; Christian Posthoff
+On the Properties of Root-Functions in Logic Circuits | Debabani Chowdhury; Debesh K. Das; Bhargab B. Bhattacharya; Tsutomu Sasao
+Study of Synthesis Techniques for Reliability Using Bi-Decompositions | Daniel Rodas Bautista; Emanuel Popovici; Bernd Steinbach
+Boolean Discrete Event Modeling and Composition of Circuit Structures | Gürkan Uygur; Sebastian M. Sattler
+A Prudent Approach to Benchmark Collection | Jan Schmidt; Petr Fišer
+Complemented circuits | A. Bernasconi; R. K. Brayton; V. Ciriani; G. Trucco; T. Villa
+Multipliers Design Technique Based on Disjunctive Normal Form Minimization and Fourier Transformation | Danila Gorodecky
+A Comprehensive Set of Logic Synthesis and Optimization Examples | Petr Fišer; Jan Schmidt
+Bent Function Enumeration by a Circular Pipeline Implemented on an FPGA | Stuart W. Schneider; Jon T. Butler
+Efficient Random Generation of Bent Functions Using GPU Platform | Miloš Radmanović
+Orthogonalization of DNF in TVL-Arithmetic | Yavuz Can; Hassen Kassim; Georg Fischer
+Multi-GPU Approximation Methods for Silent Data Corruption of AN Codes | Matthias Werner; Till Kolditz; Tomas Karnagel; Dirk Habich; Wolfgang Lehner
+On Linearization of Partially Defined Boolean Functions and its Applications | J. Astola; P. Astola; R. S. Stanković; I. Tabus
+Low Power Race-Free State Assignment of Asynchronous Automata Minimizing the Switching Activity of Memory Elements | Yu.V. Pottosin
+NP-Problems and Boolean Equations | Christian Posthoff; Bernd Steinbach

@@ -1,0 +1,38 @@
+# IWSBP 2004 (6th)
+# source: table of contents of the proceedings "6th International Workshop on Boolean Problems,
+#   September 23-24, 2004, Freiberg (Sachsen)", ISBN 978-3-86012-233-4,
+#   scanned by the German National Library: https://d-nb.info/972697578/04 (read 2026-12-02)
+# GAP: the table of contents has no sessions, chairs or keynotes; only the papers of the proceedings.
+#   Names are printed with initials only.
+# Text recognition of the scan lost accents and letters; corrected:
+#   "Kemtopf" -> Kerntopf, "Frohlich" -> Fröhlich, "Kubdtova" -> Kubátová, "Minimize!" -> Minimizer,
+#   "Fiser" -> Fišer, "Stankovic" -> Stanković, "W. -M. Wendler" -> W.-M. Wendler,
+#   "transmis sion" -> transmission.
+From Quantum Gates to Quantum Learning: recent research and open problems in quantum circuits | M. Perkowski
+A Simple Model for Estimating Quantum Communication Channels | T. Araki
+All non-linear reversible logic gates are r-universal | A. De Vos; L. Storme
+An Approach to Synthesis of Multiple-Valued Reversible Logic Circuits | P. Kerntopf
+Toffoli Templates with 8 Gates | J. R. Dick; G. W. Dueck; D. Maslov
+Hardware Synthesis of UML-Models | T. Beierlein; D. Fröhlich; B. Steinbach
+FSM's Network Encoding Guided by Information Relationship Measure | E. Fomina; A. Sudnitson; R. Vasilyev
+On Deterministic Timed Alternating Finite Automata | A. Fellah
+Experimental Studies on Test Pattern Generation for BDD Circuits | J. Shi; G. Fey; R. Drechsler
+Efficient Reprogrammable Architecture for Boolean Functions and Cellular Automata | H. Richter; Ch. Siemers
+Remarks on Symmetric Binary and Multiple-Valued Logic Functions | R. S. Stanković; J. Astola; K. Egiazarian
+Minimization of Multi-Valued Functions in Decomposition of a System of Completely Specified Boolean Functions | Y. Pottosin; E. Shestakov; D. Sadnikov
+Relation between Boolean functions and spreading sequences for MC-CDMA transmission | E. Pogossova; K. Egiazarian; J. Astola
+Foundations of Hierarchical SAT-Solving | Y. Novikov; R. Brinkmann
+Jordan Normal Form of Boolean Matrices | W.-M. Wendler
+Binary Maxwellian Equations | W.-M. Wendler
+Solving Inconsistent Systems of Linear Logical Equations | A. Zakrevskij
+Decomposition of Boolean Function Sets for Boolean Neural Networks | R. Kohut; B. Steinbach
+Building Minimum ESOPs Through Redundancy Elimination | G. R. Pogosyan; I. G. Rosenberg; S. Takada
+Maitra Cascade Minimization | D. Voudouris; G. Papakonstantinou
+Two-Level Boolean Minimizer BOOM-II | P. Fišer; H. Kubátová
+A Novel Method for Minimization of Boolean Functions using Gray Code and development of a Parallel Algorithm | S. Verma; K. Permar
+Easy testable combinational circuit design | A. Matrosova; S. Ostanin; V. Andreeva
+Simple folding of array-based VLSI structures | L. Cheremisinova
+Generation of test case templates using the Boolean representation of software model | Ch. Dorotska
+Strengthening Semantic-tree Method in evaluating QBFs | M. GhasemZadeh; V. Klotz; Ch. Meinel
+Variable Ordering in SBDD Considering Function in Spectral Domain | M. Stanković; J. Astola; K. Egiazarian
+Structurally synthesized binary decision diagrams | A. Jutman; A. Peder; J. Raik; M. Tombak; R. Ubar

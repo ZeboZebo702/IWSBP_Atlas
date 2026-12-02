@@ -1,0 +1,25 @@
+# IWSBP 2024 (16th)
+# source: https://www.informatik.uni-bremen.de/iwsbp/2024/program.php (fetched 2026-12-02)
+# Page typo "Oliver Keszözce" (chair of Session 3) -> Oliver Keszöcze.
+# The "Special Session" is one talk given by three speakers, kept as a talk, not a paper.
+@session Keynote 1 | Görschwin Fey
+@keynote Scary or Promising? Machine Learning in Safety-Critical Control Systems | Jan Peleska
+@session Session 1: Logic Synthesis | Bernd Steinbach
+On Structural Bias of Two-Level Multi-Output Minimization | Petr Fišer; Jan Schmidt
+PSOP Decomposition for EXOR-Based Synthesis | Anna Bernasconi; Valentina Ciriani; Gianmarco Cuciniello; Asma Taheri Monfared
+@session Session 2: Approximate Circuits | Danila Gorodecky
+Approximate LUT Count Reduction via Probabilistic Error Propagation | Thomas Schlögl; Oliver Keszocze
+EnR: Extend and Reduce Methodology to Enable Formal Verification of Truncated Adders | Chandan Kumar Jha; Khushboo Qayyum; Muhammad Hassan; Rolf Drechsler
+Detailed Insight into Approximate Circuits with Error-Responsive Information Flow Tracking | Lutz Schammer; Gianluca Martino; Amir Najafi; Alberto Garcia-Ortiz; Goerschwin Fey
+@session Special Session | Rolf Drechsler
+@talk Self-Explaining Digitally Controlled Systems | Martin Fränzle; Verena Klös; Rainer Koschke
+@session Keynote 2 | Rolf Drechsler
+@keynote Synthesizing Analog Neural Networks for Low-Power AI | Lars Hedrich
+@session Keynote 3 | Rolf Drechsler
+@keynote The case for open source hardware | Christoph Lüth
+@session Session 3: Games | Oliver Keszöcze
+Rectangle-free Four-colored Square Grids Realized by Cyclic-rotated Reusable Patterns | Bernd Steinbach
+Why Less is Sometimes More - Using Boolean Literals to Solve 2048 | Bernhard J. Berger; Christina Plump; Rolf Drechsler
+@session Session 4: Design & Verification | Bernhard J. Berger
+Two Approaches for Multipliers Design | Danila Gorodecky
+SAT can Ensure Polynomial Bounds for the Verification of Circuits with Limited Cutwidth | Luca Mueller; Rolf Drechsler

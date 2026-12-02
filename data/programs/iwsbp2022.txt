@@ -1,0 +1,20 @@
+# IWSBP 2022 (15th)
+# source: https://www.informatik.uni-bremen.de/iwsbp/2022/program.php (fetched 2026-12-02)
+@session Keynote 1 | Rolf Drechsler
+@keynote Applying CDCL SAT-Solving Principles to Uncountable Numeric Domains and Undecidable Fragments of Arithmetic | Martin Fränzle
+@session Session 1: Advances in Logic Synthesis | Philipp Niemann
+Fast AIG-based Approximate Logic Synthesis | Annika Heil; Oliver Keszoecze
+External Don't Cares in Logic Synthesis | Siang-Yun Lee; Heinz Riener; Giovanni De Micheli
+@session Session 2: Properties of Functions & Systems | Oliver Keszöcze
+Properties of the Reed-Muller Spectrum of Maiorana-McFarland Boolean Bent Functions | Claudio Moraga; Radomir S. Stanković; Milena Stanković
+Towards System-level Assertions for Heterogeneous Systems | Muhammad Hassan; Thilo Vörtler; Karsten Einwich; Rolf Drechsler; Daniel Große
+@session Session 3: Security-Measures and -assessment | Muhammad Hassan
+SAT-based Key Determination Attack for Improving the Quality Assessment of Logic Locking Mechanisms | Marcel Merten; Mohammed E. Djeridane; Sebastian Huhn; Rolf Drechsler
+Autosymmetric and D-reducible Functions: Theory and Application to Security | Anna Bernasconi; Valentina Ciriani; Licia Monfrini
+@session Keynote 2 | Sebastian Huhn
+@keynote Should we apply brute force techniques to boost your developer profile? Yes, we should! | Stefan Frehse
+@session Session 4: Algebraic Structures | Bernd Steinbach
+Modular Multiplication Based on Boolean Representations | Danila Gorodecky; Leonel Sousa
+@session Session 5: Emerging Applications | Payam Habiby
+Low Latency Real-Time Inference for Multilayer Perceptrons on FPGAs | Ahmad Al-Zoubi; Görschwin Fey
+Thirty-six Officers of Euler - New Insights Computed Using the XBOOLE-Monitor XBM 2 | Bernd Steinbach; Christian Posthoff

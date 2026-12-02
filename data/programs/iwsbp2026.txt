@@ -1,0 +1,21 @@
+# IWSBP 2026 (17th)
+# source: https://www.informatik.uni-bremen.de/iwsbp/program.php (fetched 2026-12-02)
+# The page prints no year; it is the 17th workshop, after the 16th of 2024, with weekdays of 2026.
+@session Keynote 1 | Chandan Kumar Jha
+@keynote Resilience of Cyber-physical Systems | Frank Sill Torres
+@session Session 1 | Oliver Keszöcze
+Incremental Autosymmetry Testing of Regular Functions through AND-Inverter Graphs | Gianmarco Cuciniello; Anna Bernasconi; Valentina Ciriani
+How Do BMC Formulas Evolve? An Empirical Study of SAT Feature Dynamics During Incremental Unrolling | Satyam Shubham; Ansuman Banerjee
+Exploiting Functional Characteristics to Optimize Montgomery Arithmetic Hardware Design | Ritaja Das; Bhavani Sampathkumar; Priyank Kalla; Florian Enescu
+@session Session 2 | Petr Fišer
+PolySAT: A Fast Cache-SAT Implementation for Solving Boolean Problems with Parameterized Complexity | Luca Müller; Marten Gollücke; Rolf Drechsler
+Rule- and Aim-based Policy to Solve the Game 2048 | Bernd Steinbach
+@session Session 3 | Görschwin Fey
+Formal Verification of Integer Modulo Arithmetic Circuits | Ritaja Das; Bhavani Priya Sampath Kumar; Priyank Kalla; Florian Enescu
+The D-metric Revisited: SAT-Based Way to Calculate the Design Diversity | Michal Žáček; Petr Fišer; Jan Schmidt
+@session Keynote 2 | Bernhard Berger
+@keynote SiLago - A Lego Inspired Design Framework for CMOS and Beyond CMOS | Ahmed Hemani
+@session Session 4 | Bernd Steinbach
+Adaptable Mealy Machine Models for Self-Explainable Systems | Franziska-Sophie Göttsch; Goerschwin Fey
+Evaluation of Hardware Multiplier Families for Modulo 3329 Multiplication | Danila Gorodecky; Tsutomu Sasao; Leonel Sousa
+Low-level optimizations in high-level HDLs: Is there a benefit? | Oliver Keszocze; Tjark Petersen; Arved Friedemann; Matthias Bo Stuart
