@@ -544,7 +544,7 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
       const range = ys.length ? `${Math.min(...ys)}–${Math.max(...ys)}` : "";
       const on = cf === String(x);
       return `<div class="row"><b><span class="dot" style="--c: var(${x < 6 ? GROUP_TOKENS[x] : "--gx"})"></span>${esc(c.short)}</b> · ${esc(c.name)}` +
-        `<div class="nums">${range} · ${ws.length} ${Ed}s · ${papers} papers · ${people} people</div>` +
+        `<div class="nums">${range} · ${ws.length} ${c.edition_word || Ed}${ws.length === 1 ? "" : "s"} · ${papers} papers · ${people} people</div>` +
         `<div class="acts"><button type="button" data-cf="${x}" aria-pressed="${on}">${on ? "shown alone" : "show only this"}</button>` +
         (c.site ? `<a href="${esc(c.site)}">its own atlas →</a>` : "") +
         (c.repo ? `<a href="${esc(c.repo)}" target="_blank" rel="noopener">data and sources ↗</a>` : "") + `</div></div>`;
