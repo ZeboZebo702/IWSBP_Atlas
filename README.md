@@ -106,3 +106,9 @@ python3 tools/build_atlas.py --layout  # the same, with new positions for everyo
 ```
 
 The page uses [vis-network](https://visjs.github.io/vis-network/) for the drawing.
+
+## Visit counter
+
+The page counts visits with [GoatCounter](https://www.goatcounter.com/). It sets no cookies and
+stores no personal data: only the page, the site a visitor came from, the country, the browser
+and the screen size.
