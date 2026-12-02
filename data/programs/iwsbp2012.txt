@@ -1,12 +1,16 @@
 # IWSBP 2012 (10th)
-# source: https://web.archive.org/web/20190325004529id_/http://www.informatik.tu-freiberg.de/prof2/ws_bp10/preliminary_program.pdf
-#   (archived copy of the "preliminary program" of the workshop, TU Freiberg; read 2026-12-02)
-# GAP: a preliminary programme: time slots only, no session titles or chairs. The 9:00 talks of
-#   Raimund Ubar and Vincent C. Gaudet are the invited talks named on the workshop's page; the third
-#   invited speaker named there, Mitch Thornton, is not in this programme.
-# Printed as is: "A. Dmitiriev", "BBDs".
+# source: the workshop's "Program of the 10th International Workshop on Boolean Problems"
+#   (file preliminary_program.pdf, a later version than the copy at
+#   https://web.archive.org/web/20190325004529id_/http://www.informatik.tu-freiberg.de/prof2/ws_bp10/preliminary_program.pdf ;
+#   read 2026-12-02). Where the two differ, the later version is used: the Skobtsov talk is renamed,
+#   and the Friday 9:00 talk is given by Bernd Steinbach alone.
+# GAP: time slots only, no session titles or chairs. The 9:00 talks of Raimund Ubar and Vincent C. Gaudet
+#   are the invited talks named on the workshop's page; the third invited speaker named there,
+#   Mitch Thornton, is not in the programme.
+# Printed as is: "A. Dmitiriev", "BBDs". Page typos: "POLINOMIAL" (in capitals) -> Polynomial, "Diffcult" -> Difficult,
+#   "conicts" -> conflicts. Full first names of McCay, Butler and Stănică from the archived version.
 @invited Topological Analysis of SSBDDs with Applications in Fault Diagnosis | Raimund Ubar
-The crosstalk faults test generation | V. Yu. Skobtsov; Yu. A. Skobtsov
+Evolutionary test generation for crosstalk faults | V. Yu. Skobtsov; Yu. A. Skobtsov
 Functional Testing of Boolean Systems with Unknown Functionality | Ariel Burg; Osnat Keren; Ilya Levin
 Constraint Don't cares for Optimizing Designs for Concurrent Checking by 1-out-of-3 Codes | Debesh K. Das; Subhrajit Sinha Roy; A. Dmitiriev; A. Morozov; M. Gössel
 Utilization of BBDs for Test-Case-Specifications of GUI-Applications | Jessica Schiffmann; Bernd Steinbach
@@ -27,7 +31,7 @@ Search Space Restriction for Maximal Rectangle-Free Grids | Bernd Steinbach; Chr
 Algorithmic Approaches for the Zarankiewicz Problem | Matthias Werner
 Cognitive Complexity of Boolean Problems | Ilya Levin; Gabriel Shafat; Osnat Keren
 Generalized Complexity of ALC Subsumption | Arne Meier
-Solutions of Exceptionally Complex Boolean Problems | Bernd Steinbach; Christian Posthoff
+Solutions of Exceptionally Complex Boolean Problems | Bernd Steinbach
 Computing Algebraic Immunity by Reconfigurable Computer | M. Eric McCay; Jon T. Butler; Pantelimon Stănică
 Determining Assignments of Incompletely Specified Boolean Functions for Compact Representations by Binary Decision Diagrams | Suzana Stojković; Milena Stanković; Radomir Stanković
 Elements of Matrix Lie Groups and Algebras in Finite Fields | Wolf-Michael Wendler

@@ -202,7 +202,7 @@ edition,year,kind,title,people,session,programme
 9,2010,paper,Clifford Algebras in Finite Fields and their Application to Dirac's Equation,Wolf-Michael Wendler,,iwsbp2010.txt
 9,2010,paper,"Algebraic, Geometric and Analytic Properties of Complex Transcendental Functions in Finite Fields",Wolf-Michael Wendler,,iwsbp2010.txt
 10,2012,invited,Topological Analysis of SSBDDs with Applications in Fault Diagnosis,Raimund Ubar,,iwsbp2012.txt
-10,2012,paper,The crosstalk faults test generation,V. Yu. Skobtsov; Yu. A. Skobtsov,,iwsbp2012.txt
+10,2012,paper,Evolutionary test generation for crosstalk faults,V. Yu. Skobtsov; Yu. A. Skobtsov,,iwsbp2012.txt
 10,2012,paper,Functional Testing of Boolean Systems with Unknown Functionality,Ariel Burg; Osnat Keren; Ilya Levin,,iwsbp2012.txt
 10,2012,paper,Constraint Don't cares for Optimizing Designs for Concurrent Checking by 1-out-of-3 Codes,Debesh K. Das; Subhrajit Sinha Roy; A. Dmitiriev; A. Morozov; Michael Gössel,,iwsbp2012.txt
 10,2012,paper,Utilization of BBDs for Test-Case-Specifications of GUI-Applications,Jessica Schiffmann; Bernd Steinbach,,iwsbp2012.txt
@@ -223,7 +223,7 @@ edition,year,kind,title,people,session,programme
 10,2012,paper,Algorithmic Approaches for the Zarankiewicz Problem,Matthias Werner,,iwsbp2012.txt
 10,2012,paper,Cognitive Complexity of Boolean Problems,Ilya Levin; Gabriel Shafat; Osnat Keren,,iwsbp2012.txt
 10,2012,paper,Generalized Complexity of ALC Subsumption,Arne Meier,,iwsbp2012.txt
-10,2012,paper,Solutions of Exceptionally Complex Boolean Problems,Bernd Steinbach; Christian Posthoff,,iwsbp2012.txt
+10,2012,paper,Solutions of Exceptionally Complex Boolean Problems,Bernd Steinbach,,iwsbp2012.txt
 10,2012,paper,Computing Algebraic Immunity by Reconfigurable Computer,M. Eric McCay; Jon T. Butler; Pantelimon Stănică,,iwsbp2012.txt
 10,2012,paper,Determining Assignments of Incompletely Specified Boolean Functions for Compact Representations by Binary Decision Diagrams,Suzana Stojković; Milena Stanković; Radomir S. Stanković,,iwsbp2012.txt
 10,2012,paper,Elements of Matrix Lie Groups and Algebras in Finite Fields,Wolf-Michael Wendler,,iwsbp2012.txt
