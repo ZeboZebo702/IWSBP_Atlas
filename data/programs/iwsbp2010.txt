@@ -1,0 +1,34 @@
+# IWSBP 2010 (9th)
+# source: table of contents of the proceedings "Boolean Problems: 9th International Workshop,
+#   September 16-17, 2010, Freiberg (Sachsen)", ed. B. Steinbach, ISBN 978-3-86012-404-8,
+#   scanned by TIB Hannover: http://www.gbv.de/dms/tib-ub-hannover/639431860.pdf (read 2026-12-02)
+# GAP: the table of contents has no sessions, chairs or keynotes; only the papers of the proceedings.
+# Text recognition of the scan lost accents; corrected: "Fiser" -> Fišer, "Stankovic" -> Stanković,
+#   "Gorschwin" -> Görschwin, "ofBent" -> of Bent.
+# "Michael D. Miller" is printed so; he is D. Michael Miller (University of Victoria), as in IWSBP 2018.
+Bent Function Discovery by Reconfigurable Computer | Jon T. Butler
+Representations of Boolean Functions in Redundant Bases | Radomir S. Stanković; Jaakko T. Astola; Helena Astola
+New Results for Sets of Boolean Functions | Bernd Steinbach; Christian Posthoff
+New Results Based on Boolean Models | Bernd Steinbach; Christian Posthoff
+Improving the NCV Realization of Multiple Control Toffoli Gates | Michael D. Miller {D. Michael Miller}; Zahra Sasanian
+Building Large Toffoli Gates: A Billiard Ball Model Approach | Hadi Hosseini; Gerhard W. Dueck
+Almost-Classical Quantum Computers | Michiel Boes; Alexis De Vos; Jan De Beule
+An Approach to Constructing Hard Reversible Functions | Pawel Kerntopf; Marek Szyprowski
+Minimal Graph Coloring using the Quantum Algorithm of Grover and the Importance of the Quantum Composition/Layout Problem in the Complete Design of Quantum Oracles | Marek Perkowski; Sazzad Hossain; Franklin Zhao
+Transforming FSMs for Synthesis by Fault Tolerant Nano-PLAs | Ilya Levin; Osnat Keren
+Evaluating Debugging Algorithms from a Qualitative Perspective | Alexander Finder; Görschwin Fey
+VLSI Regular Structure Folding via Boolean Satisfiability | Liudmila Cheremisinova
+SAT based Implicative Method of Implementation Checking for Incompletely Specified Boolean Functions | Liudmila Cheremisinova; Dmitry Novikov
+Recent Topics on Decision Diagrams and Discrete Structure Manipulation | Shin-ichi Minato
+On the Use of Bdds for Solving Problems on Simple Games | Rudolf Berghammer; Stefan Bolus
+GPU Acceleration Methods and Techniques for Quantum Logic Synthesis | Martin Lukac; Marek Perkowski; Pawel Kerntopf; Michitaka Kameyama
+Application of CUDA in the Boolean Domain for the Unate Covering Problem | Eric Paul; Bernd Steinbach; Marek Perkowski
+Minimization of Partial Boolean Functions of Many Variables | Arkadij Zakrevskij
+SEPP: a New Compact Three Level Logic Form | Valentina Ciriani; Anna Bernasconi
+New Ways of Generating Large Realistic Benchmarks for Testing Synthesis Tools | Petr Fišer; Jan Schmidt
+A SOP Minimizer for Logic Functions Described by Many Product Terms Based on Ternary Trees | David Toman; Petr Fišer
+Walsh Functions in Rectangular Wave Frequency Multiplication | Edward Hrynkiewicz
+Representation of Bent Functions Using Walsh Decision Diagrams | Stanislav Stanković; Milena Stanković; Radomir S. Stanković; Jaakko Astola
+More on Complex Numbers in Finite Fields | Wolf-Michael Wendler
+Clifford Algebras in Finite Fields and their Application to Dirac's Equation | Wolf-Michael Wendler
+Algebraic, Geometric and Analytic Properties of Complex Transcendental Functions in Finite Fields | Wolf-Michael Wendler

@@ -1,0 +1,42 @@
+# IWSBP 2002 (5th)
+# source: table of contents of the proceedings "Boolean Problems: 5th International Workshop,
+#   September 19-20, 2002, Freiberg (Sachsen)", ed. B. Steinbach, ISBN 978-3-86012-180-1,
+#   scanned by the German National Library: https://d-nb.info/965199673/04 (read 2026-12-02)
+# GAP: the table of contents has no sessions, chairs or keynotes; only the papers of the proceedings.
+#   Names are printed with initials only.
+# Text recognition of the scan lost accents and letters; corrected:
+#   "Posthojf" -> Posthoff, "Perkowsk" -> Perkowski, "Casper son" -> Casperson, "Frohlich" -> Fröhlich,
+#   "Horeth" -> Höreth, "Fiser" -> Fišer, "Hlavicka" -> Hlavička, "Kubatova" -> Kubátová,
+#   "Becvar" -> Bečvář, "Negovetic" -> Negovetić, "Stankovic" -> Stanković, "mimimum" -> minimum.
+# The first paper prints "A. R. Brayton"; it is Robert K. Brayton (co-author of A. Mishchenko), written R. K. Brayton.
+A Theory of Non-Deterministic Networks | A. Mishchenko; R. K. Brayton
+Evolving quantum circuits and an FPGA-based Quantum Computing Emulator | G. Negovetić; M. Perkowski; M. Lukac; A. Buller
+Canonical Representations for Two-Valued Quantum Computing | A. N. Al-Rabadi; L. W. Casperson; M. Perkowski; X. Song
+Automated Synthesis of Generalized Reversible Cascades using Genetic Algorithms | M. Lukac; M. Pivtoraiko; A. Mishchenko; M. Perkowski
+On Universality of Binary Reversible Logic Gates | P. Kerntopf
+Relationships between Logic derivatives and Ternary Decision Diagrams | R. S. Stanković; J. T. Astola
+Functions Implicitly Defined by Logic Equations - Unique Solutions | Ch. Posthoff; B. Steinbach
+Reducing Search Trees to Accelerate Solving Large Systems of Boolean Equations | A. Zakrevskij; I. Vasilkova
+Complexity of Boolean function decomposition | J. C. Bioch
+A Flexible Minimization and Partitioning Method | P. Fišer; J. Hlavička
+Orthogonal Block Change & Block Building Using Ordered Lists of Ternary Vectors | Ch. Dorotska; B. Steinbach
+Generalized Shannon Expansion and Its Application for Multiplex Decomposition of Boolean Functions | Y. Pottosin; E. Shestakov; V. Tomashev
+FEL-Code: FSM Internal State Encoding Method | H. Kubátová; M. Bečvář
+Minimization of sequent automata implementing concurrent control algorithms | L. Cheremisinova
+Design Methods for Multi-Rail Cascades | T. Sasao
+2-SPP: a practical trade-off between SP and SPP synthesis | V. Ciriani; A. Bernasconi
+Algorithm to derive minimum ESOP for 6-variable function | A. Gaidukov
+Minimizing the Number of Paths in BDDs | G. Fey; R. Drechsler
+SSBDDs: Advantageous Model and Efficient Algorithms for Digital Circuit Modeling, Simulation & Test | A. Jutman; J. Raik; R. Ubar
+Rectangular Davio Lattice Structures | S. Guthridge; M. Perkowski
+Test Generation for Triangular Davio Lattice Structures | S. Guthridge; M. Perkowski
+A Simple Delay-Testable Design of Digital Summation Threshold Logic (DSTL) Array | H. Rahaman; D. K. Das; B. B. Bhattacharya
+Gatecomp: Equivalence Checking of Digital Circuits in an Industrial Environment | R. Drechsler; S. Höreth
+Use-Case Driven HW/SW-Partitioning of Dynamically Reconfigurable Systems | D. Fröhlich
+Local search for Boolean relations on the basis of unit propagation | Y. Novikov
+Classes of Operator Forms | A. S. Baluck; S. F. Vinokurov
+Logic Synthesis for Regular Layout using Satisfiability | M. Perkowski; A. Mishchenko
+Neural Networks - A Model of Boolean Functions | B. Steinbach; R. Kohut
+General Remarks on Lineal Binary System Theory | W.-M. Wendler
+Linear Binary Autonomous Systems | W.-M. Wendler
+A New Approach to Robot's Imitation of Behaviors by Decomposition of Multiple-Valued Relations | U. Wong; M. Perkowski

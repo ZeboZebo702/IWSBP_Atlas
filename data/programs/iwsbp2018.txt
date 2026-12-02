@@ -1,0 +1,30 @@
+# IWSBP 2018 (13th)
+# source: https://www.informatik.uni-bremen.de/iwsbp/2018/program.php (fetched 2026-12-02)
+# GAP: the page names no session chairs and no titles of the two keynotes.
+@session Session 1 |
+Derivative Operations for Classes CN of Boolean Functions | Bernd Steinbach; Christian Posthoff
+Towards the Structure of a Class of Permutation Matrices Associated With Bent Functions | Radomir Stanković; Milena Stanković; Jaakko Astola; Claudio Moraga
+Discovery of Bent Functions in Fixed Polarity Reed-Muller Domain Using Dual Polarity Route | Miloš Radmanović; Radomir Stanković
+@session Session 2 |
+A Complexity Analysis of the Cycles-based Synthesis of Ternary Reversible Circuits | Caroline Barbieri; Claudio Moraga
+Reversible Functions in Walsh Hadamard Domain | Krzysztof Podlaski
+Analysis of Quantum Circuits with Classical Boolean Logic | Martin Lukac; Bernd Steinbach
+@session Keynote 1 |
+@keynote Keynote (title not given on the page) | Görschwin Fey
+@session Session 3 |
+ConfidenceSAT: A Parallel SAT Solver with Conflict Clause Handling | Kenneth Schmitz; Oliver Keszocze; Jil Tietjen; Rolf Drechsler
+Synthesis of Majority Expressions through Primitive Function Manipulation | Evandro C. Ferraz; Jeferson de Lima Muniz; Alexandre C. R. da Silva; Gerhard Dueck
+Improving SAT solving using Monte Carlo Tree Search-based Clause Learning | Oliver Keszocze; Kenneth Schmitz; Jens Schloeter; Rolf Drechsler
+@session Session 4 |
+New Results on Reversible Boolean Functions Having Component Functions with Specified Properties | Pawel Kerntopf; Krzysztof Podlaski; Claudio Moraga; Radomir Stanković
+XOR-Based Synthesis: Does it Pay off? | Ivo Háleček; Petr Fišer; Jan Schmidt
+Exact Synthesis of ESOP Forms | Heinz Riener; Rüdiger Ehlers; Bruno De O. Schmitt; Giovanni De Micheli
+@session Session 5 |
+Efficient Hardware Realization of Arithmetic Operations for the Residue Number System by Boolean Minimization | Danila Gorodecky; Tiziano Villa
+Literal Selection in Switching Lattice Design | Anna Bernasconi; Fabrizio Luccio; Linda Pagli; Davide Rucci
+Construction of 1-Resilient Boolean Functions with Good Nonlinearity by Spectral Invariant Operations | Milena Stanković; Suzana Stojković; Radomir Stanković; Claudio Moraga
+@session Keynote 2 |
+@keynote Keynote (title not given on the page) | Tim Güneysu
+@session Session 6 |
+An Algorithm for Linear, Affine and Spectral Classification of Boolean Functions | D. Michael Miller; Mathias Soeken
+Generation of Binary Bent Functions by Walsh Spectral Invariant Operations Performed in Reed-Muller Domain | Suzana Stojković; Milena Stanković; Claudio Moraga; Radomir Stanković

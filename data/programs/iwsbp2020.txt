@@ -1,0 +1,17 @@
+# IWSBP 2020 (14th)
+# source: https://www.informatik.uni-bremen.de/iwsbp/2020/program.php (fetched 2026-12-02)
+# Held online (dates unchanged). Page typo "Caudio Moraga" -> Claudio Moraga.
+@session Keynote 1 | Daniel Große
+@keynote Formal Verification of Integer Multiplier Circuits using SAT and Computer Algebra | Daniela Kaufmann
+@session Session 1 | Gerhard Dueck
+Constant multiplication based on Boolean minimization | Danila Gorodecky; Petr Bibilo
+Fast Optimal Synthesis of Symmetric Index Generation Functions | Bernd Steinbach; Christian Posthoff
+The First-Order Theory of Boolean Differentiation | Felix Weitkämper
+Construction of Binary Bent Functions by FFT-like Permutation Algorithms | Radomir S. Stanković; Milena Stanković; Claudio Moraga; Jaakko Astola
+@session Keynote 2 | Rolf Drechsler
+@keynote Reliability Challenges in upcoming Sub-7nm Technologies and Future Computing in Emerging Technologies | Hussam Amrouch
+@session Session 2 | Oliver Keszocze
+Graph methods for extracting logical networks from transistor circuits | Dmitry Cheremisinov; Liudmila Cheremisinova
+Nonlinear codes for test patterns compression: the old school way | Jan Schmidt; Petr Fišer
+A Preliminary Study of Transformation Based Synthesis of Reversible Circuits with Positive and Negative Controls | Michael Miller; Gerhard Dueck
+Hybrid Control of Toffoli and Peres Gates | Claudio Moraga

@@ -1,0 +1,35 @@
+# IWSBP 2000 (4th)
+# source: table of contents of the proceedings "Boolean Problems: 4th International Workshop,
+#   September 21-22, 2000, Freiberg (Sachsen)", ed. B. Steinbach, ISBN 978-3-86012-124-5,
+#   scanned by the German National Library: https://d-nb.info/95976402X/04 (read 2026-12-02)
+# GAP: the table of contents has no sessions, chairs or keynotes; only the papers of the proceedings.
+#   Names are printed with initials only.
+# Text recognition of this scan is poor; corrected letter by letter:
+#   "IV. -M Wendler" -> W.-M. Wendler, "Stankuvic"/"Stankovic" -> Stanković, "./. As tola" -> J. Astola,
+#   "./. Rice, ./. C. Muzio" -> J. Rice; J. C. Muzio, "}'. Movikov" -> Y. Novikov,
+#   "I' Tomashau" -> V. Tomashau (the V. Tomashev of IWSBP 2002, Belarusian spelling; kept apart by spelling),
+#   "Vinokuror" -> Vinokurov, "A. I Gaidukov" -> A. I. Gaidukov, "Fiser" -> Fišer, "Hlavicka" -> Hlavička,
+#   "Tosic" -> Tošić, "Cay ley" -> Cayley, "Number o\' Paths" -> Number of Paths.
+Boolean problems that have real application in CAD for digital systems | M. Fujita
+Implicit Algorithms for Multi-Valued Input Support Minimization | A. Mishchenko; C. Files; M. Perkowski; B. Steinbach; Ch. Dorotska
+Reducing Large Systems of Boolean Equations | A. Zakrevskij; I. Vasilkova
+SAT Problems - Recent Findings | Ch. Posthoff; A. Mohais
+Elements of Linear Binary System Theory | W.-M. Wendler
+Boolean Representations for Functions in Fibonacci Interconnection Topologies | R. S. Stanković; M. Stanković; J. Astola; K. Egiazarian
+The Solution of Permutation-Dependent Problems by Evolutionary Algorithms | A. Mohais; Ch. Posthoff
+Operator Polynomial Expansions of Boolean Functions | A. I. Gaidukov; S. F. Vinokurov
+Methods for calculating autocorrelation coefficients | J. Rice; J. C. Muzio
+On Small-Depth Circuits | V. Tomashau
+An efficient learning procedure for multiple implication checks | Y. Novikov; E. Goldberg
+Efficient Minimization Method for Incompletely Defined Boolean Functions | P. Fišer; J. Hlavička
+Haar Spectral Transform Decision Diagrams with Exact Algorithm for Minimization of the Number of Paths | R. S. Stanković; M. Stanković; J. Astola; K. Egiazarian
+Boolean Differences and Discrete Dynamics | D. Bochmann
+State-of-the-Art of Logic Differential Calculus | D. Bochmann; Ch. Posthoff; V. Shmerko; S. Yanushkevich; R. Stanković; Z. Tošić
+Orthogonal Blockbuilding using ordered lists of Ternary vectors | B. Steinbach; Ch. Dorotska
+Decomposition of Systems of Completely Specified Boolean Functions Using Their Compact Table Representation | Y. Pottosin; E. Shestakov
+Boolean Algebraic Properties of Fault Behavior in Logic Circuits | D. K. Das; S. Chakraborty; B. B. Bhattacharya
+Parallel Automaton: Basic Model, Properties and Diagnostics | B. Steinbach; A. Zakrevskij
+Mirror Procedure for One-Shot-Coding of finite state machines | W. Eisele
+On Boolean Functions associated to Bipartite Cayley Graphs | A. Bernasconi; B. Codenotti
+Specialized Hardware for Implementation of Evolutionary Algorithms | T. Schubert; E. Mackensen; N. Drechsler; R. Drechsler; B. Becker
+A Concurrent and Distributed Model for Complex Boolean Calculations | B. Steinbach; T. Dobrev

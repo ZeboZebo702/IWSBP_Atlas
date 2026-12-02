@@ -1,0 +1,47 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+#
+# The build already joins spellings of one name ("R. Drechsler" = "Rolf Drechsler")
+# when there is only one way to do it. Here we write what the build cannot know.
+#
+# same:      these spellings are ONE person
+# different: these spellings are DIFFERENT people (the build must not join them)
+# info:      extra facts for one person (dblp page, ORCID, affiliations, display name)
+#
+# ids are "name:" + the folded name, as in data/authors.csv ("Görschwin Fey" -> name:gorschwin-fey).
+# confidence: high / medium / low.  evidence: what we checked, in one line.
+
+same:
+  - ids: [name:gorschwin-fey, name:goerschwin-fey, name:g-fey]
+    confidence: high
+    evidence: "'oe' is the German way to write 'ö'; G. Fey (2002, 2004) writes with R. Drechsler, as Görschwin Fey did in Bremen; the 2024 programme prints both spellings"
+  - ids: [name:oliver-keszocze, name:oliver-keszoecze]
+    confidence: high
+    evidence: "'oe' is the German way to write 'ö'; all papers from Bremen / Erlangen on SAT, approximate logic and HDLs"
+  - ids: [name:luca-muller, name:luca-mueller]
+    confidence: high
+    evidence: "'ue' is the German way to write 'ü'; both papers on SAT and verification with Rolf Drechsler (2024, 2026)"
+  - ids: [name:bhavani-sampathkumar, name:bhavani-priya-sampath-kumar]
+    confidence: high
+    evidence: "IWSBP 2026 prints both spellings in two papers with the same three co-authors (R. Das, P. Kalla, F. Enescu)"
+  - ids: [name:d-michael-miller, name:michael-miller]
+    confidence: high
+    evidence: "D. Michael Miller (University of Victoria) works on reversible circuits with Gerhard Dueck; the 2020 paper is with G. Dueck; the 2010 paper prints 'Michael D. Miller'"
+  - ids: [name:christian-posthoff, name:ch-posthoff]
+    confidence: high
+    evidence: "Ch. Posthoff (2000, 2002) writes with B. Steinbach on Boolean equations and SAT, like Christian Posthoff in every later year"
+  - ids: [name:yuri-pottosin, name:yu-v-pottosin, name:y-pottosin]
+    confidence: high
+    evidence: "Yuri (Yu. V.) Pottosin of the United Institute of Informatics Problems, Minsk: decomposition of Boolean function systems with E. Shestakov in 2000, 2002, 2004 and 2006"
+  - ids: [name:christina-dorotska, name:ch-dorotska]
+    confidence: high
+    evidence: "Ch. Dorotska (2000-2004) and Christina Dorotska (2006) write with B. Steinbach at TU Freiberg on ternary vectors and software models"
+
+info:
+  - id: name:gorschwin-fey
+    name: "Görschwin Fey"
+  - id: name:oliver-keszocze
+    name: "Oliver Keszöcze"
+  - id: name:luca-muller
+    name: "Luca Müller"
+  - id: name:d-michael-miller
+    name: "D. Michael Miller"
