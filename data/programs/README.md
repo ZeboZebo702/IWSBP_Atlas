@@ -2,8 +2,10 @@
 
 One text file per workshop, `iwsbp<year>.txt`, copied by hand:
 - IWSBP 2018-2026 from the programme page of that workshop on https://www.informatik.uni-bremen.de/iwsbp/;
-- IWSBP 1998-2016 from the table of contents of the printed proceedings, scanned by the German
-  National Library (d-nb.info) or by TIB Hannover (gbv.de). These have no sessions, chairs or talks.
+- IWSBP 1994, 1996, 2006, 2008, 2012 from the old pages of the workshop at TU Freiberg, read in the
+  copies kept by the Internet Archive (web.archive.org);
+- IWSBP 1998-2004, 2010, 2014, 2016 from the table of contents of the printed proceedings, scanned by
+  the German National Library (d-nb.info) or by TIB Hannover (gbv.de). These have no sessions, chairs or talks.
 The file is named in `data/workshops.yaml` (field `program`).
 
 ## Format

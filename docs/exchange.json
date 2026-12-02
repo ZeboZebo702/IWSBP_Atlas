@@ -13,18 +13,18 @@
   {
    "n": 1,
    "year": 1994,
-   "dates": "",
+   "dates": "October 7, 1994",
    "place": "Freiberg, Germany",
-   "web": "",
-   "programme": false
+   "web": "https://web.archive.org/web/2008/http://www.informatik.tu-freiberg.de/prof2/ws_bp1/INDEX.HTM",
+   "programme": true
   },
   {
    "n": 2,
    "year": 1996,
-   "dates": "",
+   "dates": "September 19-20, 1996",
    "place": "Freiberg, Germany",
-   "web": "",
-   "programme": false
+   "web": "https://web.archive.org/web/2016/http://www.informatik.tu-freiberg.de/prof2/ws_bp2/ws_bp2de.html",
+   "programme": true
   },
   {
    "n": 3,
@@ -63,16 +63,16 @@
    "year": 2006,
    "dates": "September 21-22, 2006",
    "place": "Freiberg, Germany",
-   "web": "https://d-nb.info/981877249",
-   "programme": false
+   "web": "https://web.archive.org/web/2016/http://www.informatik.tu-freiberg.de/prof2/ws_bp7/program_7.html",
+   "programme": true
   },
   {
    "n": 8,
    "year": 2008,
    "dates": "September 18-19, 2008",
    "place": "Freiberg, Germany",
-   "web": "https://d-nb.info/990743217",
-   "programme": false
+   "web": "https://web.archive.org/web/2009/http://www.informatik.tu-freiberg.de/prof2/ws_bp8/presentationen/abstracts.html",
+   "programme": true
   },
   {
    "n": 9,
@@ -85,10 +85,10 @@
   {
    "n": 10,
    "year": 2012,
-   "dates": "",
+   "dates": "September 19-21, 2012",
    "place": "Freiberg, Germany",
-   "web": "",
-   "programme": false
+   "web": "https://web.archive.org/web/2016/http://www.informatik.tu-freiberg.de/prof2/ws_bp10/index.html",
+   "programme": true
   },
   {
    "n": 11,
@@ -149,7 +149,7 @@
  ],
  "people": [
   {
-   "id": "name:b-steinbach",
+   "id": "name:bernd-steinbach",
    "name": "Bernd Steinbach",
    "aliases": [
     "B. Steinbach"
@@ -183,78 +183,6 @@
    "dblp": [],
    "orcid": "",
    "affiliations": [],
-   "confidence": "medium",
-   "why": "short spelling (initials) joined to the only matching full name; no shared co-author"
-  },
-  {
-   "id": "name:claudio-moraga",
-   "name": "Claudio Moraga",
-   "aliases": [],
-   "dblp": [],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:m-perkowski",
-   "name": "Marek Perkowski",
-   "aliases": [
-    "M. Perkowski"
-   ],
-   "dblp": [],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "short and full spellings of one name, with shared co-authors"
-  },
-  {
-   "id": "name:p-fiser",
-   "name": "Petr Fišer",
-   "aliases": [
-    "P. Fišer"
-   ],
-   "dblp": [],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "medium",
-   "why": "short spelling (initials) joined to the only matching full name; no shared co-author"
-  },
-  {
-   "id": "name:christian-posthoff",
-   "name": "Christian Posthoff",
-   "aliases": [
-    "Ch. Posthoff"
-   ],
-   "dblp": [],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "checked (same): Ch. Posthoff (2000, 2002) writes with B. Steinbach on Boolean equations and SAT, like Christian Posthoff in every later year"
-  },
-  {
-   "id": "name:j-astola",
-   "name": "Jaakko T. Astola",
-   "aliases": [
-    "Jaakko Astola",
-    "J. T. Astola",
-    "J. Astola"
-   ],
-   "dblp": [],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "short and full spellings of one name, with shared co-authors"
-  },
-  {
-   "id": "name:m-stankovic",
-   "name": "Milena Stanković",
-   "aliases": [
-    "M. Stanković"
-   ],
-   "dblp": [],
-   "orcid": "",
-   "affiliations": [],
    "confidence": "high",
    "why": "short and full spellings of one name, with shared co-authors"
   },
@@ -269,6 +197,67 @@
    "affiliations": [],
    "confidence": "medium",
    "why": "short spelling (initials) joined to the only matching full name; no shared co-author"
+  },
+  {
+   "id": "name:p-fiser",
+   "name": "Petr Fišer",
+   "aliases": [
+    "P. Fišer"
+   ],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "short and full spellings of one name, with shared co-authors"
+  },
+  {
+   "id": "name:christian-posthoff",
+   "name": "Christian Posthoff",
+   "aliases": [
+    "Ch. Posthoff"
+   ],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "checked (same): Ch. Posthoff (2000, 2002) writes with B. Steinbach on Boolean equations and SAT, like Christian Posthoff in every later year"
+  },
+  {
+   "id": "name:claudio-moraga",
+   "name": "Claudio Moraga",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:m-a-perkowski",
+   "name": "Marek Perkowski",
+   "aliases": [
+    "M.A. Perkowski",
+    "M. Perkowski"
+   ],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "short and full spellings of one name, with shared co-authors"
+  },
+  {
+   "id": "name:j-astola",
+   "name": "Jaakko T. Astola",
+   "aliases": [
+    "Jaakko Astola",
+    "J. T. Astola",
+    "J. Astola"
+   ],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "short and full spellings of one name, with shared co-authors"
   },
   {
    "id": "name:a-bernasconi",
@@ -293,16 +282,41 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:danila-a-gorodecky",
-   "name": "Danila A. Gorodecky",
+   "id": "name:m-stankovic",
+   "name": "Milena Stanković",
    "aliases": [
-    "Danila Gorodecky"
+    "M. Stanković"
    ],
    "dblp": [],
    "orcid": "",
    "affiliations": [],
-   "confidence": "medium",
-   "why": "short spelling (initials) joined to the only matching full name; no shared co-author"
+   "confidence": "high",
+   "why": "short and full spellings of one name, with shared co-authors"
+  },
+  {
+   "id": "name:a-d-zakrevskij",
+   "name": "Arkadij Zakrevskij",
+   "aliases": [
+    "A. D. Zakrevskij",
+    "A. Zakrevskij"
+   ],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "short and full spellings of one name, with shared co-authors"
+  },
+  {
+   "id": "name:v-ciriani",
+   "name": "Valentina Ciriani",
+   "aliases": [
+    "V. Ciriani"
+   ],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "short and full spellings of one name, with shared co-authors"
   },
   {
    "id": "name:g-dueck",
@@ -319,21 +333,20 @@
    "why": "short spelling (initials) joined to the only matching full name; no shared co-author"
   },
   {
-   "id": "name:a-zakrevskij",
-   "name": "Arkadij Zakrevskij",
-   "aliases": [
-    "A. Zakrevskij"
-   ],
+   "id": "name:osnat-keren",
+   "name": "Osnat Keren",
+   "aliases": [],
    "dblp": [],
    "orcid": "",
    "affiliations": [],
-   "confidence": "medium",
-   "why": "short spelling (initials) joined to the only matching full name; no shared co-author"
+   "confidence": "high",
+   "why": "one spelling of the name"
   },
   {
    "id": "name:p-kerntopf",
    "name": "Pawel Kerntopf",
    "aliases": [
+    "Paweł Kerntopf",
     "P. Kerntopf"
    ],
    "dblp": [],
@@ -343,29 +356,26 @@
    "why": "short spelling (initials) joined to the only matching full name; no shared co-author"
   },
   {
-   "id": "name:v-ciriani",
-   "name": "Valentina Ciriani",
+   "id": "name:danila-a-gorodecky",
+   "name": "Danila A. Gorodecky",
    "aliases": [
-    "V. Ciriani"
+    "Danila Gorodecky"
    ],
    "dblp": [],
    "orcid": "",
    "affiliations": [],
-   "confidence": "high",
-   "why": "short and full spellings of one name, with shared co-authors"
+   "confidence": "medium",
+   "why": "short spelling (initials) joined to the only matching full name; no shared co-author"
   },
   {
-   "id": "name:oliver-keszocze",
-   "name": "Oliver Keszöcze",
-   "aliases": [
-    "Oliver Keszoecze",
-    "Oliver Keszocze"
-   ],
+   "id": "name:ilya-levin",
+   "name": "Ilya Levin",
+   "aliases": [],
    "dblp": [],
    "orcid": "",
    "affiliations": [],
    "confidence": "high",
-   "why": "checked (same): 'oe' is the German way to write 'ö'; all papers from Bremen / Erlangen on SAT, approximate logic and HDLs"
+   "why": "one spelling of the name"
   },
   {
    "id": "name:gorschwin-fey",
@@ -381,14 +391,16 @@
    "why": "checked (same): 'oe' is the German way to write 'ö'; G. Fey (2002, 2004) writes with R. Drechsler, as Görschwin Fey did in Bremen; the 2024 programme prints both spellings"
   },
   {
-   "id": "name:k-egiazarian",
-   "name": "K. Egiazarian",
-   "aliases": [],
+   "id": "name:a-de-vos",
+   "name": "Alexis De Vos",
+   "aliases": [
+    "A. De Vos"
+   ],
    "dblp": [],
    "orcid": "",
    "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
+   "confidence": "medium",
+   "why": "short spelling (initials) joined to the only matching full name; no shared co-author"
   },
   {
    "id": "name:l-cheremisinova",
@@ -403,36 +415,42 @@
    "why": "short spelling (initials) joined to the only matching full name; no shared co-author"
   },
   {
-   "id": "name:m-lukac",
-   "name": "Martin Lukac",
+   "id": "name:oliver-keszocze",
+   "name": "Oliver Keszöcze",
    "aliases": [
-    "M. Lukac"
+    "Oliver Keszoecze",
+    "Oliver Keszocze"
    ],
    "dblp": [],
    "orcid": "",
    "affiliations": [],
    "confidence": "high",
-   "why": "short and full spellings of one name, with shared co-authors"
+   "why": "checked (same): 'oe' is the German way to write 'ö'; all papers from Bremen / Erlangen on SAT, approximate logic and HDLs"
   },
   {
-   "id": "name:a-mishchenko",
-   "name": "A. Mishchenko",
-   "aliases": [],
+   "id": "name:d-michael-miller",
+   "name": "D. Michael Miller",
+   "aliases": [
+    "Michael D. Miller",
+    "Michael Miller"
+   ],
    "dblp": [],
    "orcid": "",
    "affiliations": [],
    "confidence": "high",
-   "why": "one spelling of the name"
+   "why": "checked (same): D. Michael Miller (University of Victoria) works on reversible circuits with Gerhard Dueck; the 2020 paper is with G. Dueck; the 2010 paper prints 'Michael D. Miller'"
   },
   {
-   "id": "name:ch-dorotska",
-   "name": "Ch. Dorotska",
-   "aliases": [],
+   "id": "name:christina-dorotska",
+   "name": "Christina Dorotska",
+   "aliases": [
+    "Ch. Dorotska"
+   ],
    "dblp": [],
    "orcid": "",
    "affiliations": [],
    "confidence": "high",
-   "why": "one spelling of the name"
+   "why": "checked (same): Ch. Dorotska (2000-2004) and Christina Dorotska (2006) write with B. Steinbach at TU Freiberg on ternary vectors and software models"
   },
   {
    "id": "name:d-k-das",
@@ -447,6 +465,28 @@
    "why": "short spelling (initials) joined to the only matching full name; no shared co-author"
   },
   {
+   "id": "name:k-egiazarian",
+   "name": "K. Egiazarian",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:m-lukac",
+   "name": "Martin Lukac",
+   "aliases": [
+    "M. Lukac"
+   ],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "short and full spellings of one name, with shared co-authors"
+  },
+  {
    "id": "name:suzana-stojkovic",
    "name": "Suzana Stojković",
    "aliases": [],
@@ -457,34 +497,112 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:t-sasao",
-   "name": "Tsutomu Sasao",
-   "aliases": [
-    "T. Sasao"
-   ],
-   "dblp": [],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "medium",
-   "why": "short spelling (initials) joined to the only matching full name; no shared co-author"
-  },
-  {
-   "id": "name:y-pottosin",
+   "id": "name:yuri-pottosin",
    "name": "Yu.V. Pottosin",
    "aliases": [
+    "Yuri Pottosin",
     "Y. Pottosin"
    ],
    "dblp": [],
    "orcid": "",
    "affiliations": [],
+   "confidence": "high",
+   "why": "checked (same): Yuri (Yu. V.) Pottosin of the United Institute of Informatics Problems, Minsk: decomposition of Boolean function systems with E. Shestakov in 2000, 2002, 2004 and 2006"
+  },
+  {
+   "id": "name:a-mishchenko",
+   "name": "A. Mishchenko",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dieter-bochmann",
+   "name": "Dieter Bochmann",
+   "aliases": [
+    "D. Bochmann"
+   ],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
    "confidence": "medium",
    "why": "short spelling (initials) joined to the only matching full name; no shared co-author"
   },
   {
-   "id": "name:a-de-vos",
-   "name": "Alexis De Vos",
+   "id": "name:e-shestakov",
+   "name": "Eugeny Shestakov",
    "aliases": [
-    "A. De Vos"
+    "E. Shestakov"
+   ],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "short and full spellings of one name, with shared co-authors"
+  },
+  {
+   "id": "name:jon-t-butler",
+   "name": "Jon T. Butler",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kay-hesse",
+   "name": "Kay Hesse",
+   "aliases": [
+    "K. Hesse"
+   ],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "short spelling (initials) joined to the only matching full name; no shared co-author"
+  },
+  {
+   "id": "name:mathias-soeken",
+   "name": "Mathias Soeken",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rudolf-berghammer",
+   "name": "Rudolf Berghammer",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:s-n-yanushkevich",
+   "name": "Svetlana N. Yanushkevich",
+   "aliases": [
+    "S. N. Yanushkevich",
+    "S. Yanushkevich"
+   ],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "short spelling (initials) joined to the only matching full name; no shared co-author"
+  },
+  {
+   "id": "name:t-sasao",
+   "name": "Tsutomu Sasao",
+   "aliases": [
+    "T. Sasao"
    ],
    "dblp": [],
    "orcid": "",
@@ -505,37 +623,84 @@
    "why": "short spelling (initials) joined to the only matching full name; no shared co-author"
   },
   {
-   "id": "name:d-michael-miller",
-   "name": "D. Michael Miller",
+   "id": "name:c-files",
+   "name": "C. Files",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:c-lang",
+   "name": "C. Lang",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dietmar-muller",
+   "name": "Dietmar Müller",
    "aliases": [
-    "Michael D. Miller",
-    "Michael Miller"
+    "D. Müller"
    ],
    "dblp": [],
    "orcid": "",
    "affiliations": [],
    "confidence": "high",
-   "why": "checked (same): D. Michael Miller (University of Victoria) works on reversible circuits with Gerhard Dueck; the 2020 paper is with G. Dueck; the 2010 paper prints 'Michael D. Miller'"
+   "why": "short and full spellings of one name, with shared co-authors"
   },
   {
-   "id": "name:e-shestakov",
-   "name": "E. Shestakov",
-   "aliases": [],
+   "id": "name:d-frohlich",
+   "name": "Dominik Fröhlich",
+   "aliases": [
+    "D. Fröhlich"
+   ],
    "dblp": [],
    "orcid": "",
    "affiliations": [],
    "confidence": "high",
-   "why": "one spelling of the name"
+   "why": "short and full spellings of one name, with shared co-authors"
   },
   {
-   "id": "name:jon-t-butler",
-   "name": "Jon T. Butler",
-   "aliases": [],
+   "id": "name:fatima-hadjam",
+   "name": "Fatima Zohra Hadjam",
+   "aliases": [
+    "Fatima Hadjam"
+   ],
    "dblp": [],
    "orcid": "",
    "affiliations": [],
    "confidence": "high",
-   "why": "one spelling of the name"
+   "why": "one name, written with and without a middle name"
+  },
+  {
+   "id": "name:galina-kempe",
+   "name": "Galina Kempe",
+   "aliases": [
+    "G. Kempe"
+   ],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "short spelling (initials) joined to the only matching full name; no shared co-author"
+  },
+  {
+   "id": "name:h-kubatova",
+   "name": "Hana Kubátová",
+   "aliases": [
+    "H. Kubátová"
+   ],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "short and full spellings of one name, with shared co-authors"
   },
   {
    "id": "name:krzysztof-podlaski",
@@ -558,8 +723,18 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:mathias-soeken",
-   "name": "Mathias Soeken",
+   "id": "name:marek-szyprowski",
+   "name": "Marek Szyprowski",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:matthias-werner",
+   "name": "Matthias Werner",
    "aliases": [],
    "dblp": [],
    "orcid": "",
@@ -578,8 +753,8 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:rudolf-berghammer",
-   "name": "Rudolf Berghammer",
+   "id": "name:mitchell-a-thornton",
+   "name": "Mitchell A. Thornton",
    "aliases": [],
    "dblp": [],
    "orcid": "",
@@ -588,8 +763,76 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:rainer-r-barthel",
+   "name": "Rainer R. Barthel",
+   "aliases": [
+    "R. Barthel"
+   ],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "short spelling (initials) joined to the only matching full name; no shared co-author"
+  },
+  {
+   "id": "name:renatus-rohde",
+   "name": "Renatus Rohde",
+   "aliases": [
+    "R. Rohde"
+   ],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "short and full spellings of one name, with shared co-authors"
+  },
+  {
+   "id": "name:r-kohut",
+   "name": "Roman Kohut",
+   "aliases": [
+    "R. Kohut"
+   ],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "short and full spellings of one name, with shared co-authors"
+  },
+  {
+   "id": "name:stanislav-stankovic",
+   "name": "Stanislav Stanković",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:v-shmerko",
+   "name": "Vlad P. Shmerko",
+   "aliases": [
+    "V. Shmerko"
+   ],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "short spelling (initials) joined to the only matching full name; no shared co-author"
+  },
+  {
    "id": "name:y-novikov",
    "name": "Y. Novikov",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:daniel-grosse",
+   "name": "Daniel Große",
    "aliases": [],
    "dblp": [],
    "orcid": "",
@@ -606,6 +849,18 @@
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
+  },
+  {
+   "id": "name:r-ubar",
+   "name": "Raimund Ubar",
+   "aliases": [
+    "R. Ubar"
+   ],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "short spelling (initials) joined to the only matching full name; no shared co-author"
   },
   {
    "id": "name:a-i-gaidukov",
@@ -650,6 +905,28 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:a-fellah",
+   "name": "Abdelaziz Fellah",
+   "aliases": [
+    "A. Fellah"
+   ],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "short spelling (initials) joined to the only matching full name; no shared co-author"
+  },
+  {
+   "id": "name:b-becker",
+   "name": "B. Becker",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:bhavani-sampathkumar",
    "name": "Bhavani Priya Sampath Kumar",
    "aliases": [
@@ -662,8 +939,8 @@
    "why": "checked (same): IWSBP 2026 prints both spellings in two papers with the same three co-authors (R. Das, P. Kalla, F. Enescu)"
   },
   {
-   "id": "name:c-files",
-   "name": "C. Files",
+   "id": "name:david-toman",
+   "name": "David Toman",
    "aliases": [],
    "dblp": [],
    "orcid": "",
@@ -672,8 +949,8 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:c-lang",
-   "name": "C. Lang",
+   "id": "name:dmitry-cheremisinov",
+   "name": "Dmitry Cheremisinov",
    "aliases": [],
    "dblp": [],
    "orcid": "",
@@ -682,8 +959,8 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:d-bochmann",
-   "name": "D. Bochmann",
+   "id": "name:dmitry-novikov",
+   "name": "Dmitry Novikov",
    "aliases": [],
    "dblp": [],
    "orcid": "",
@@ -692,26 +969,14 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:d-frohlich",
-   "name": "D. Fröhlich",
+   "id": "name:fabrizio-luccio",
+   "name": "Fabrizio Luccio",
    "aliases": [],
    "dblp": [],
    "orcid": "",
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
-  },
-  {
-   "id": "name:fatima-hadjam",
-   "name": "Fatima Zohra Hadjam",
-   "aliases": [
-    "Fatima Hadjam"
-   ],
-   "dblp": [],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one name, written with and without a middle name"
   },
   {
    "id": "name:florian-enescu",
@@ -722,6 +987,18 @@
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gabriella-trucco",
+   "name": "Gabriella Trucco",
+   "aliases": [
+    "G. Trucco"
+   ],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "short and full spellings of one name, with shared co-authors"
   },
   {
    "id": "name:gianmarco-cuciniello",
@@ -746,16 +1023,6 @@
   {
    "id": "name:gurkan-uygur",
    "name": "Gürkan Uygur",
-   "aliases": [],
-   "dblp": [],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:h-kubatova",
-   "name": "H. Kubátová",
    "aliases": [],
    "dblp": [],
    "orcid": "",
@@ -834,6 +1101,16 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:linda-pagli",
+   "name": "Linda Pagli",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:luca-muller",
    "name": "Luca Müller",
    "aliases": [
@@ -846,14 +1123,36 @@
    "why": "checked (same): 'ue' is the German way to write 'ü'; both papers on SAT and verification with Rolf Drechsler (2024, 2026)"
   },
   {
-   "id": "name:matthias-werner",
-   "name": "Matthias Werner",
+   "id": "name:le-trung-quoc",
+   "name": "Lê Trung Quôc",
    "aliases": [],
    "dblp": [],
    "orcid": "",
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
+  },
+  {
+   "id": "name:md-mazder-rahman",
+   "name": "Md. Mazder Rahman",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:m-gossel",
+   "name": "Michael Gössel",
+   "aliases": [
+    "M. Gössel"
+   ],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "short spelling (initials) joined to the only matching full name; no shared co-author"
   },
   {
    "id": "name:michitaka-kameyama",
@@ -866,24 +1165,16 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:mitchell-a-thornton",
-   "name": "Mitchell A. Thornton",
-   "aliases": [],
+   "id": "name:n-toropov",
+   "name": "Nikolaj Toropov",
+   "aliases": [
+    "N. Toropov"
+   ],
    "dblp": [],
    "orcid": "",
    "affiliations": [],
    "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:osnat-keren",
-   "name": "Osnat Keren",
-   "aliases": [],
-   "dblp": [],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
+   "why": "short and full spellings of one name, with shared co-authors"
   },
   {
    "id": "name:p-bibilo",
@@ -918,28 +1209,18 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:r-kohut",
-   "name": "R. Kohut",
-   "aliases": [],
-   "dblp": [],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:r-ubar",
-   "name": "R. Ubar",
-   "aliases": [],
-   "dblp": [],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:ritaja-das",
    "name": "Ritaja Das",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:robert-wille",
+   "name": "Robert Wille",
    "aliases": [],
    "dblp": [],
    "orcid": "",
@@ -970,16 +1251,6 @@
   {
    "id": "name:s-ostanin",
    "name": "S. Ostanin",
-   "aliases": [],
-   "dblp": [],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:s-yanushkevich",
-   "name": "S. Yanushkevich",
    "aliases": [],
    "dblp": [],
    "orcid": "",
@@ -1020,8 +1291,50 @@
    "why": "short spelling (initials) joined to the only matching full name; no shared co-author"
   },
   {
-   "id": "name:v-shmerko",
-   "name": "V. Shmerko",
+   "id": "name:torsten-schleinig",
+   "name": "Torsten Schleinig",
+   "aliases": [
+    "T. Schleinig"
+   ],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "short and full spellings of one name, with shared co-authors"
+  },
+  {
+   "id": "name:v-yu-skobtsov",
+   "name": "V. Yu. Skobtsov",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vladimir-ostrovsky",
+   "name": "Vladimir Ostrovsky",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yu-a-skobtsov",
+   "name": "Yu. A. Skobtsov",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yvan-van-rentergem",
+   "name": "Yvan Van Rentergem",
    "aliases": [],
    "dblp": [],
    "orcid": "",
@@ -1052,8 +1365,8 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:daniel-grosse",
-   "name": "Daniel Große",
+   "id": "name:sebastian-huhn",
+   "name": "Sebastian Huhn",
    "aliases": [],
    "dblp": [],
    "orcid": "",
@@ -1062,8 +1375,8 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:sebastian-huhn",
-   "name": "Sebastian Huhn",
+   "id": "name:a-bockmayr",
+   "name": "A. Bockmayr",
    "aliases": [],
    "dblp": [],
    "orcid": "",
@@ -1082,8 +1395,18 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:a-fellah",
-   "name": "A. Fellah",
+   "id": "name:a-dmitiriev",
+   "name": "A. Dmitiriev",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:a-morozov",
+   "name": "A. Morozov",
    "aliases": [],
    "dblp": [],
    "orcid": "",
@@ -1122,8 +1445,28 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:a-reis",
+   "name": "A. Reis",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:a-s-baluck",
    "name": "A. S. Baluck",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:a-sarabi",
+   "name": "A. Sarabi",
    "aliases": [],
    "dblp": [],
    "orcid": "",
@@ -1162,6 +1505,16 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:alexander-barkalov",
+   "name": "Alexander Barkalov",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:alexander-finder",
    "name": "Alexander Finder",
    "aliases": [],
@@ -1192,6 +1545,16 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:andrei-karatkevich",
+   "name": "Andrei Karatkevich",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:annika-heil",
    "name": "Annika Heil",
    "aliases": [],
@@ -1204,6 +1567,26 @@
   {
    "id": "name:ansuman-banerjee",
    "name": "Ansuman Banerjee",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ariel-burg",
+   "name": "Ariel Burg",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:arne-meier",
+   "name": "Arne Meier",
    "aliases": [],
    "dblp": [],
    "orcid": "",
@@ -1242,16 +1625,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:b-becker",
-   "name": "B. Becker",
-   "aliases": [],
-   "dblp": [],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:b-codenotti",
    "name": "B. Codenotti",
    "aliases": [],
@@ -1262,8 +1635,38 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:b-stiefel",
+   "name": "B. Stiefel",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:ben-ruijl",
    "name": "Ben Ruijl",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bernd-straube",
+   "name": "Bernd Straube",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:bernd-stohr",
+   "name": "Bernd Stöhr",
    "aliases": [],
    "dblp": [],
    "orcid": "",
@@ -1332,6 +1735,36 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:colin-james",
+   "name": "Colin James",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:d-auvergne",
+   "name": "D. Auvergne",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:d-e-ivanov",
+   "name": "D. E. Ivanov",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:d-maslov",
    "name": "D. Maslov",
    "aliases": [],
@@ -1372,16 +1805,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:david-toman",
-   "name": "David Toman",
-   "aliases": [],
-   "dblp": [],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:davide-rucci",
    "name": "Davide Rucci",
    "aliases": [],
@@ -1404,26 +1827,6 @@
   {
    "id": "name:dirk-habich",
    "name": "Dirk Habich",
-   "aliases": [],
-   "dblp": [],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:dmitry-cheremisinov",
-   "name": "Dmitry Cheremisinov",
-   "aliases": [],
-   "dblp": [],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:dmitry-novikov",
-   "name": "Dmitry Novikov",
    "aliases": [],
    "dblp": [],
    "orcid": "",
@@ -1464,6 +1867,16 @@
   {
    "id": "name:e-goldberg",
    "name": "E. Goldberg",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:e-klein",
+   "name": "E. Klein",
    "aliases": [],
    "dblp": [],
    "orcid": "",
@@ -1532,16 +1945,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:fabrizio-luccio",
-   "name": "Fabrizio Luccio",
-   "aliases": [],
-   "dblp": [],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:felix-weitkamper",
    "name": "Felix Weitkämper",
    "aliases": [],
@@ -1582,16 +1985,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:g-kempe",
-   "name": "G. Kempe",
-   "aliases": [],
-   "dblp": [],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:g-negovetic",
    "name": "G. Negovetić",
    "aliases": [],
@@ -1622,8 +2015,18 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:g-trucco",
-   "name": "G. Trucco",
+   "id": "name:gabriel-shafat",
+   "name": "Gabriel Shafat",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:garry-goodwin",
+   "name": "Garry Goodwin",
    "aliases": [],
    "dblp": [],
    "orcid": "",
@@ -1642,8 +2045,28 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:george-kolotov",
+   "name": "George Kolotov",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:gianluca-martino",
    "name": "Gianluca Martino",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:grzegorz-abiak",
+   "name": "Grzegorz Łabiak",
    "aliases": [],
    "dblp": [],
    "orcid": "",
@@ -1682,6 +2105,26 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:h-wehlan",
+   "name": "H. Wehlan",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:h-j-brand",
+   "name": "H.-J. Brand",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:hadi-hosseini",
    "name": "Hadi Hosseini",
    "aliases": [],
@@ -1704,6 +2147,16 @@
   {
    "id": "name:helena-astola",
    "name": "Helena Astola",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hermann-meuth",
+   "name": "Hermann Meuth",
    "aliases": [],
    "dblp": [],
    "orcid": "",
@@ -1744,16 +2197,6 @@
   {
    "id": "name:i-tabus",
    "name": "I. Tabus",
-   "aliases": [],
-   "dblp": [],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:ilya-levin",
-   "name": "Ilya Levin",
    "aliases": [],
    "dblp": [],
    "orcid": "",
@@ -1882,6 +2325,16 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:jessica-schiffmann",
+   "name": "Jessica Schiffmann",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:jil-tietjen",
    "name": "Jil Tietjen",
    "aliases": [],
@@ -1894,16 +2347,6 @@
   {
    "id": "name:jos-vermaseren",
    "name": "Jos Vermaseren",
-   "aliases": [],
-   "dblp": [],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:k-hesse",
-   "name": "K. Hesse",
    "aliases": [],
    "dblp": [],
    "orcid": "",
@@ -1932,8 +2375,28 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:kai-lampka",
+   "name": "Kai Lampka",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:karsten-einwich",
    "name": "Karsten Einwich",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:katrin-tschirpke",
+   "name": "Katrin Tschirpke",
    "aliases": [],
    "dblp": [],
    "orcid": "",
@@ -1972,6 +2435,26 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:larysa-titarenko",
+   "name": "Larysa Titarenko",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:laura-tague",
+   "name": "Laura Tague",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:licia-monfrini",
    "name": "Licia Monfrini",
    "aliases": [],
@@ -1982,8 +2465,8 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:linda-pagli",
-   "name": "Linda Pagli",
+   "id": "name:lorenzo-lago",
+   "name": "Lorenzo Lago",
    "aliases": [],
    "dblp": [],
    "orcid": "",
@@ -2032,6 +2515,16 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:m-eric-mccay",
+   "name": "M. Eric McCay",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:m-fujita",
    "name": "M. Fujita",
    "aliases": [],
@@ -2052,8 +2545,38 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:m-groebel",
+   "name": "M. Groebel",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:m-pivtoraiko",
    "name": "M. Pivtoraiko",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:m-robert",
+   "name": "M. Robert",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:m-theobald",
+   "name": "M. Theobald",
    "aliases": [],
    "dblp": [],
    "orcid": "",
@@ -2074,16 +2597,6 @@
   {
    "id": "name:marcel-merten",
    "name": "Marcel Merten",
-   "aliases": [],
-   "dblp": [],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:marek-szyprowski",
-   "name": "Marek Szyprowski",
    "aliases": [],
    "dblp": [],
    "orcid": "",
@@ -2122,16 +2635,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:md-mazder-rahman",
-   "name": "Md. Mazder Rahman",
-   "aliases": [],
-   "dblp": [],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:micah-a-thornton",
    "name": "Micah A. Thornton",
    "aliases": [],
@@ -2142,8 +2645,8 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:michael-gossel",
-   "name": "Michael Gössel",
+   "id": "name:michael-lindig",
+   "name": "Michael Lindig",
    "aliases": [],
    "dblp": [],
    "orcid": "",
@@ -2192,8 +2695,8 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:n-toropov",
-   "name": "N. Toropov",
+   "id": "name:nabila-abdessaied",
+   "name": "Nabila Abdessaied",
    "aliases": [],
    "dblp": [],
    "orcid": "",
@@ -2202,8 +2705,8 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:nabila-abdessaied",
-   "name": "Nabila Abdessaied",
+   "id": "name:olena-hebda",
+   "name": "Olena Hebda",
    "aliases": [],
    "dblp": [],
    "orcid": "",
@@ -2222,8 +2725,28 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:p-barth",
+   "name": "P. Barth",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:pan-nguyen-thuy",
    "name": "Pan Nguyen Thuy",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:pantelimon-stanica",
+   "name": "Pantelimon Stănică",
    "aliases": [],
    "dblp": [],
    "orcid": "",
@@ -2252,8 +2775,8 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:r-barthel",
-   "name": "R. Barthel",
+   "id": "name:pavel-kubalik",
+   "name": "Pavel Kubalík",
    "aliases": [],
    "dblp": [],
    "orcid": "",
@@ -2282,8 +2805,28 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:r-rohde",
-   "name": "R. Rohde",
+   "id": "name:r-preussmann",
+   "name": "R. Preußmann",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:r-richter",
+   "name": "R. Richter",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:r-scheuring",
+   "name": "R. Scheuring",
    "aliases": [],
    "dblp": [],
    "orcid": "",
@@ -2294,6 +2837,16 @@
   {
    "id": "name:r-vasilyev",
    "name": "R. Vasilyev",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:raphael-van-laer",
+   "name": "Raphaël Van Laer",
    "aliases": [],
    "dblp": [],
    "orcid": "",
@@ -2344,6 +2897,16 @@
   {
    "id": "name:s-horeth",
    "name": "S. Höreth",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:s-ruppertz",
+   "name": "S. Ruppertz",
    "aliases": [],
    "dblp": [],
    "orcid": "",
@@ -2432,8 +2995,8 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:stanislav-stankovic",
-   "name": "Stanislav Stanković",
+   "id": "name:stelvio-cimato",
+   "name": "Stelvio Cimato",
    "aliases": [],
    "dblp": [],
    "orcid": "",
@@ -2442,8 +3005,8 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:stelvio-cimato",
-   "name": "Stelvio Cimato",
+   "id": "name:steven-vandenbrande",
+   "name": "Steven Vandenbrande",
    "aliases": [],
    "dblp": [],
    "orcid": "",
@@ -2464,6 +3027,16 @@
   {
    "id": "name:stuart-w-schneider",
    "name": "Stuart W. Schneider",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:subhrajit-sinha-roy",
+   "name": "Subhrajit Sinha Roy",
    "aliases": [],
    "dblp": [],
    "orcid": "",
@@ -2502,6 +3075,16 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:t-kasper",
+   "name": "T. Kasper",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:t-schubert",
    "name": "T. Schubert",
    "aliases": [],
@@ -2532,6 +3115,16 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:thomas-klotz",
+   "name": "Thomas Klotz",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:thomas-schlogl",
    "name": "Thomas Schlögl",
    "aliases": [],
@@ -2544,6 +3137,16 @@
   {
    "id": "name:till-kolditz",
    "name": "Till Kolditz",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tim-warode",
+   "name": "Tim Warode",
    "aliases": [],
    "dblp": [],
    "orcid": "",
@@ -2632,6 +3235,26 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:valery-p-suprun",
+   "name": "Valery P. Suprun",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:volker-zerbe",
+   "name": "Volker Zerbe",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:w-eisele",
    "name": "W. Eisele",
    "aliases": [],
@@ -2694,6 +3317,16 @@
   {
    "id": "name:z-tosic",
    "name": "Z. Tošić",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:z-zhang",
+   "name": "Z. Zhang",
    "aliases": [],
    "dblp": [],
    "orcid": "",
@@ -2850,9 +3483,561 @@
    "affiliations": [],
    "confidence": "medium",
    "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:vincent-c-gaudet",
+   "name": "Vincent C. Gaudet",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
+  {
+   "id": "iwsbp1994:000",
+   "edition": 1,
+   "year": 1994,
+   "kind": "paper",
+   "title": "Hochdimensionale Boolesche Probleme - eine Herausforderung für die Informatik",
+   "session": "",
+   "people": [
+    {
+     "id": "name:bernd-steinbach",
+     "as_printed": "Bernd Steinbach"
+    }
+   ]
+  },
+  {
+   "id": "iwsbp1994:001",
+   "edition": 1,
+   "year": 1994,
+   "kind": "paper",
+   "title": "Bearbeitung hochdimensionaler Boolescher Probleme auf Transputernetzen",
+   "session": "",
+   "people": [
+    {
+     "id": "name:kay-hesse",
+     "as_printed": "Kay Hesse"
+    }
+   ]
+  },
+  {
+   "id": "iwsbp1994:002",
+   "edition": 1,
+   "year": 1994,
+   "kind": "paper",
+   "title": "On the Computational Power of Ordered Kronecker Functional Decision Diagrams",
+   "session": "",
+   "people": [
+    {
+     "id": "name:r-drechsler",
+     "as_printed": "R. Drechsler"
+    },
+    {
+     "id": "name:m-theobald",
+     "as_printed": "M. Theobald"
+    },
+    {
+     "id": "name:b-becker",
+     "as_printed": "B. Becker"
+    },
+    {
+     "id": "name:a-sarabi",
+     "as_printed": "A. Sarabi"
+    },
+    {
+     "id": "name:m-a-perkowski",
+     "as_printed": "M.A. Perkowski"
+    }
+   ]
+  },
+  {
+   "id": "iwsbp1994:003",
+   "edition": 1,
+   "year": 1994,
+   "kind": "paper",
+   "title": "Vergleich der Darstellungen einer Booleschen Funktion als TVL und ROBDD",
+   "session": "",
+   "people": [
+    {
+     "id": "name:galina-kempe",
+     "as_printed": "Galina Kempe"
+    },
+    {
+     "id": "name:bernd-steinbach",
+     "as_printed": "Bernd Steinbach"
+    }
+   ]
+  },
+  {
+   "id": "iwsbp1994:004",
+   "edition": 1,
+   "year": 1994,
+   "kind": "paper",
+   "title": "Zur Effizienz der Behandlung Boolescher Probleme mit Ternärbäumen",
+   "session": "",
+   "people": [
+    {
+     "id": "name:renatus-rohde",
+     "as_printed": "Renatus Rohde"
+    },
+    {
+     "id": "name:rainer-r-barthel",
+     "as_printed": "Rainer R. Barthel"
+    }
+   ]
+  },
+  {
+   "id": "iwsbp1994:005",
+   "edition": 1,
+   "year": 1994,
+   "kind": "paper",
+   "title": "Zur Modellierung ereignisdiskreter Systeme mit dem Booleschen Differentialkalkül",
+   "session": "",
+   "people": [
+    {
+     "id": "name:dieter-bochmann",
+     "as_printed": "Dieter Bochmann"
+    }
+   ]
+  },
+  {
+   "id": "iwsbp1994:006",
+   "edition": 1,
+   "year": 1994,
+   "kind": "paper",
+   "title": "Ereignisdiskrete Modellierung verfahrenstechnischer Anlagen mit Hilfe des Booleschen Differentialkalküls",
+   "session": "",
+   "people": [
+    {
+     "id": "name:e-klein",
+     "as_printed": "E. Klein"
+    },
+    {
+     "id": "name:r-scheuring",
+     "as_printed": "R. Scheuring"
+    },
+    {
+     "id": "name:m-groebel",
+     "as_printed": "M. Groebel"
+    },
+    {
+     "id": "name:h-wehlan",
+     "as_printed": "H. Wehlan"
+    }
+   ]
+  },
+  {
+   "id": "iwsbp1994:007",
+   "edition": 1,
+   "year": 1994,
+   "kind": "paper",
+   "title": "Boolean Matching with Q-Transformation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:le-trung-quoc",
+     "as_printed": "Lê Trung Quôc"
+    }
+   ]
+  },
+  {
+   "id": "iwsbp1994:008",
+   "edition": 1,
+   "year": 1994,
+   "kind": "paper",
+   "title": "Ein neues Zeitmodell zur Lösung des false-path-Problems innerhalb der Timing Verifikation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:torsten-schleinig",
+     "as_printed": "Torsten Schleinig"
+    },
+    {
+     "id": "name:dietmar-muller",
+     "as_printed": "Dietmar Müller"
+    }
+   ]
+  },
+  {
+   "id": "iwsbp1994:009",
+   "edition": 1,
+   "year": 1994,
+   "kind": "paper",
+   "title": "Systematischer Entwurf paralleler, digitaler Systeme",
+   "session": "",
+   "people": [
+    {
+     "id": "name:volker-zerbe",
+     "as_printed": "Volker Zerbe"
+    }
+   ]
+  },
+  {
+   "id": "iwsbp1994:010",
+   "edition": 1,
+   "year": 1994,
+   "kind": "paper",
+   "title": "A-Dekomposition und ihre Anwendung bei der Synthese mehrstufiger Schaltungen",
+   "session": "",
+   "people": [
+    {
+     "id": "name:le-trung-quoc",
+     "as_printed": "Lê Trung Quôc"
+    }
+   ]
+  },
+  {
+   "id": "iwsbp1996:000",
+   "edition": 2,
+   "year": 1996,
+   "kind": "session",
+   "title": "Session 1",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "iwsbp1996:001",
+   "edition": 2,
+   "year": 1996,
+   "kind": "paper",
+   "title": "Ein graphischer Editor zur Beschreibung von komplexen Steuerwerken",
+   "session": "Session 1",
+   "people": [
+    {
+     "id": "name:bernd-stohr",
+     "as_printed": "Bernd Stöhr"
+    },
+    {
+     "id": "name:r-preussmann",
+     "as_printed": "R. Preußmann"
+    }
+   ]
+  },
+  {
+   "id": "iwsbp1996:002",
+   "edition": 2,
+   "year": 1996,
+   "kind": "paper",
+   "title": "Minimization of Networks with Complex Gates",
+   "session": "Session 1",
+   "people": [
+    {
+     "id": "name:c-files",
+     "as_printed": "C. Files"
+    },
+    {
+     "id": "name:m-a-perkowski",
+     "as_printed": "M. Perkowski"
+    },
+    {
+     "id": "name:a-reis",
+     "as_printed": "A. Reis"
+    },
+    {
+     "id": "name:m-robert",
+     "as_printed": "M. Robert"
+    },
+    {
+     "id": "name:d-auvergne",
+     "as_printed": "D. Auvergne"
+    }
+   ]
+  },
+  {
+   "id": "iwsbp1996:003",
+   "edition": 2,
+   "year": 1996,
+   "kind": "paper",
+   "title": "Hasarduntersuchung selbstsynchronisierender Grundelemente mit Hilfe des Booleschen Differentialkalküls",
+   "session": "Session 1",
+   "people": [
+    {
+     "id": "name:r-richter",
+     "as_printed": "R. Richter"
+    },
+    {
+     "id": "name:h-j-brand",
+     "as_printed": "H.-J. Brand"
+    },
+    {
+     "id": "name:dietmar-muller",
+     "as_printed": "D. Müller"
+    }
+   ]
+  },
+  {
+   "id": "iwsbp1996:004",
+   "edition": 2,
+   "year": 1996,
+   "kind": "session",
+   "title": "Session 2",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "iwsbp1996:005",
+   "edition": 2,
+   "year": 1996,
+   "kind": "paper",
+   "title": "Entwurf großer digitaler Schaltungen unter Nutzung von funktionellen und strukturellen Eigenschaften",
+   "session": "Session 2",
+   "people": [
+    {
+     "id": "name:bernd-steinbach",
+     "as_printed": "Bernd Steinbach"
+    },
+    {
+     "id": "name:kay-hesse",
+     "as_printed": "K. Hesse"
+    }
+   ]
+  },
+  {
+   "id": "iwsbp1996:006",
+   "edition": 2,
+   "year": 1996,
+   "kind": "paper",
+   "title": "Synthese vollständig testbarer, großer, partitionierter, kombinatorischer Schaltungen",
+   "session": "Session 2",
+   "people": [
+    {
+     "id": "name:bernd-steinbach",
+     "as_printed": "Bernd Steinbach"
+    },
+    {
+     "id": "name:z-zhang",
+     "as_printed": "Z. Zhang"
+    }
+   ]
+  },
+  {
+   "id": "iwsbp1996:007",
+   "edition": 2,
+   "year": 1996,
+   "kind": "paper",
+   "title": "Eignung eines Phasenlisten-Tupels als Datenmodell für eine Boolesche Funktion",
+   "session": "Session 2",
+   "people": [
+    {
+     "id": "name:galina-kempe",
+     "as_printed": "G. Kempe"
+    }
+   ]
+  },
+  {
+   "id": "iwsbp1996:008",
+   "edition": 2,
+   "year": 1996,
+   "kind": "session",
+   "title": "Session 3",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "iwsbp1996:009",
+   "edition": 2,
+   "year": 1996,
+   "kind": "paper",
+   "title": "Über einige neue Operationen des Booleschen Differentialkalküls",
+   "session": "Session 3",
+   "people": [
+    {
+     "id": "name:dieter-bochmann",
+     "as_printed": "D. Bochmann"
+    }
+   ]
+  },
+  {
+   "id": "iwsbp1996:010",
+   "edition": 2,
+   "year": 1996,
+   "kind": "paper",
+   "title": "Operationen des Booleschen Differentialkalküls auf BDDs",
+   "session": "Session 3",
+   "people": [
+    {
+     "id": "name:renatus-rohde",
+     "as_printed": "R. Rohde"
+    },
+    {
+     "id": "name:rainer-r-barthel",
+     "as_printed": "R. Barthel"
+    }
+   ]
+  },
+  {
+   "id": "iwsbp1996:011",
+   "edition": 2,
+   "year": 1996,
+   "kind": "paper",
+   "title": "Looking for shortest solutions of systems of linear logical equations: theory and applications in logic design",
+   "session": "Session 3",
+   "people": [
+    {
+     "id": "name:a-d-zakrevskij",
+     "as_printed": "A. D. Zakrevskij"
+    }
+   ]
+  },
+  {
+   "id": "iwsbp1996:012",
+   "edition": 2,
+   "year": 1996,
+   "kind": "session",
+   "title": "Session 4",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "iwsbp1996:013",
+   "edition": 2,
+   "year": 1996,
+   "kind": "paper",
+   "title": "Manipulation Algorithms for K*BMDs",
+   "session": "Session 4",
+   "people": [
+    {
+     "id": "name:r-drechsler",
+     "as_printed": "R. Drechsler"
+    },
+    {
+     "id": "name:s-ruppertz",
+     "as_printed": "S. Ruppertz"
+    }
+   ]
+  },
+  {
+   "id": "iwsbp1996:014",
+   "edition": 2,
+   "year": 1996,
+   "kind": "paper",
+   "title": "Prototyping of Learned (Fuzzy) Logic Structures Using (Fuzzy) Logic Equations",
+   "session": "Session 4",
+   "people": [
+    {
+     "id": "name:christian-posthoff",
+     "as_printed": "Ch. Posthoff"
+    }
+   ]
+  },
+  {
+   "id": "iwsbp1996:015",
+   "edition": 2,
+   "year": 1996,
+   "kind": "paper",
+   "title": "Lastausgleich in unvollständigen Hypercubes",
+   "session": "Session 4",
+   "people": [
+    {
+     "id": "name:kay-hesse",
+     "as_printed": "K. Hesse"
+    }
+   ]
+  },
+  {
+   "id": "iwsbp1996:016",
+   "edition": 2,
+   "year": 1996,
+   "kind": "session",
+   "title": "Session 5",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "iwsbp1996:017",
+   "edition": 2,
+   "year": 1996,
+   "kind": "paper",
+   "title": "Verifikation von Programmen unter Nutzung von Bibliotheken zur Lösung Boolescher Gleichungen",
+   "session": "Session 5",
+   "people": [
+    {
+     "id": "name:c-lang",
+     "as_printed": "C. Lang"
+    }
+   ]
+  },
+  {
+   "id": "iwsbp1996:018",
+   "edition": 2,
+   "year": 1996,
+   "kind": "paper",
+   "title": "Anwendung Boolescher Gleichungen in der Wissensverarbeitung",
+   "session": "Session 5",
+   "people": [
+    {
+     "id": "name:b-stiefel",
+     "as_printed": "B. Stiefel"
+    }
+   ]
+  },
+  {
+   "id": "iwsbp1996:019",
+   "edition": 2,
+   "year": 1996,
+   "kind": "paper",
+   "title": "Methoden und Werkzeuge für Pseudo-Boolesche Probleme",
+   "session": "Session 5",
+   "people": [
+    {
+     "id": "name:a-bockmayr",
+     "as_printed": "A. Bockmayr"
+    },
+    {
+     "id": "name:p-barth",
+     "as_printed": "P. Barth"
+    },
+    {
+     "id": "name:t-kasper",
+     "as_printed": "T. Kasper"
+    }
+   ]
+  },
+  {
+   "id": "iwsbp1996:020",
+   "edition": 2,
+   "year": 1996,
+   "kind": "session",
+   "title": "Session 6",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "iwsbp1996:021",
+   "edition": 2,
+   "year": 1996,
+   "kind": "paper",
+   "title": "Timing Verifikation unter Nutzung der Booleschen und zeitlichen Ableitung",
+   "session": "Session 6",
+   "people": [
+    {
+     "id": "name:torsten-schleinig",
+     "as_printed": "T. Schleinig"
+    },
+    {
+     "id": "name:dietmar-muller",
+     "as_printed": "D. Müller"
+    }
+   ]
+  },
+  {
+   "id": "iwsbp1996:022",
+   "edition": 2,
+   "year": 1996,
+   "kind": "paper",
+   "title": "Analogues of Boolean Differences and Differentials in Arithmetical Logic",
+   "session": "Session 6",
+   "people": [
+    {
+     "id": "name:s-n-yanushkevich",
+     "as_printed": "S. N. Yanushkevich"
+    }
+   ]
+  },
   {
    "id": "iwsbp1998:000",
    "edition": 3,
@@ -2866,7 +4051,7 @@
      "as_printed": "R. Malvi"
     },
     {
-     "id": "name:m-perkowski",
+     "id": "name:m-a-perkowski",
      "as_printed": "M. Perkowski"
     },
     {
@@ -2884,11 +4069,11 @@
    "session": "",
    "people": [
     {
-     "id": "name:b-steinbach",
+     "id": "name:bernd-steinbach",
      "as_printed": "B. Steinbach"
     },
     {
-     "id": "name:a-zakrevskij",
+     "id": "name:a-d-zakrevskij",
      "as_printed": "A. Zakrevskij"
     }
    ]
@@ -2906,7 +4091,7 @@
      "as_printed": "M. Burns"
     },
     {
-     "id": "name:m-perkowski",
+     "id": "name:m-a-perkowski",
      "as_printed": "M. Perkowski"
     },
     {
@@ -2928,7 +4113,7 @@
    "session": "",
    "people": [
     {
-     "id": "name:k-hesse",
+     "id": "name:kay-hesse",
      "as_printed": "K. Hesse"
     }
    ]
@@ -2942,7 +4127,7 @@
    "session": "",
    "people": [
     {
-     "id": "name:g-kempe",
+     "id": "name:galina-kempe",
      "as_printed": "G. Kempe"
     },
     {
@@ -2974,7 +4159,7 @@
    "session": "",
    "people": [
     {
-     "id": "name:b-steinbach",
+     "id": "name:bernd-steinbach",
      "as_printed": "B. Steinbach"
     },
     {
@@ -2992,7 +4177,7 @@
    "session": "",
    "people": [
     {
-     "id": "name:a-zakrevskij",
+     "id": "name:a-d-zakrevskij",
      "as_printed": "A. Zakrevskij"
     },
     {
@@ -3080,7 +4265,7 @@
      "as_printed": "V. Shmerko"
     },
     {
-     "id": "name:s-yanushkevich",
+     "id": "name:s-n-yanushkevich",
      "as_printed": "S. Yanushkevich"
     }
    ]
@@ -3098,11 +4283,11 @@
      "as_printed": "M. Baumann"
     },
     {
-     "id": "name:r-rohde",
+     "id": "name:renatus-rohde",
      "as_printed": "R. Rohde"
     },
     {
-     "id": "name:r-barthel",
+     "id": "name:rainer-r-barthel",
      "as_printed": "R. Barthel"
     }
    ]
@@ -3130,7 +4315,7 @@
    "session": "",
    "people": [
     {
-     "id": "name:m-perkowski",
+     "id": "name:m-a-perkowski",
      "as_printed": "M. Perkowski"
     },
     {
@@ -3156,7 +4341,7 @@
      "as_printed": "Pan Nguyen Thuy"
     },
     {
-     "id": "name:b-steinbach",
+     "id": "name:bernd-steinbach",
      "as_printed": "B. Steinbach"
     }
    ]
@@ -3192,15 +4377,15 @@
      "as_printed": "C. Files"
     },
     {
-     "id": "name:m-perkowski",
+     "id": "name:m-a-perkowski",
      "as_printed": "M. Perkowski"
     },
     {
-     "id": "name:b-steinbach",
+     "id": "name:bernd-steinbach",
      "as_printed": "B. Steinbach"
     },
     {
-     "id": "name:ch-dorotska",
+     "id": "name:christina-dorotska",
      "as_printed": "Ch. Dorotska"
     }
    ]
@@ -3214,7 +4399,7 @@
    "session": "",
    "people": [
     {
-     "id": "name:a-zakrevskij",
+     "id": "name:a-d-zakrevskij",
      "as_printed": "A. Zakrevskij"
     },
     {
@@ -3420,7 +4605,7 @@
    "session": "",
    "people": [
     {
-     "id": "name:d-bochmann",
+     "id": "name:dieter-bochmann",
      "as_printed": "D. Bochmann"
     }
    ]
@@ -3434,7 +4619,7 @@
    "session": "",
    "people": [
     {
-     "id": "name:d-bochmann",
+     "id": "name:dieter-bochmann",
      "as_printed": "D. Bochmann"
     },
     {
@@ -3446,7 +4631,7 @@
      "as_printed": "V. Shmerko"
     },
     {
-     "id": "name:s-yanushkevich",
+     "id": "name:s-n-yanushkevich",
      "as_printed": "S. Yanushkevich"
     },
     {
@@ -3468,11 +4653,11 @@
    "session": "",
    "people": [
     {
-     "id": "name:b-steinbach",
+     "id": "name:bernd-steinbach",
      "as_printed": "B. Steinbach"
     },
     {
-     "id": "name:ch-dorotska",
+     "id": "name:christina-dorotska",
      "as_printed": "Ch. Dorotska"
     }
    ]
@@ -3486,7 +4671,7 @@
    "session": "",
    "people": [
     {
-     "id": "name:y-pottosin",
+     "id": "name:yuri-pottosin",
      "as_printed": "Y. Pottosin"
     },
     {
@@ -3526,11 +4711,11 @@
    "session": "",
    "people": [
     {
-     "id": "name:b-steinbach",
+     "id": "name:bernd-steinbach",
      "as_printed": "B. Steinbach"
     },
     {
-     "id": "name:a-zakrevskij",
+     "id": "name:a-d-zakrevskij",
      "as_printed": "A. Zakrevskij"
     }
    ]
@@ -3606,7 +4791,7 @@
    "session": "",
    "people": [
     {
-     "id": "name:b-steinbach",
+     "id": "name:bernd-steinbach",
      "as_printed": "B. Steinbach"
     },
     {
@@ -3646,7 +4831,7 @@
      "as_printed": "G. Negovetić"
     },
     {
-     "id": "name:m-perkowski",
+     "id": "name:m-a-perkowski",
      "as_printed": "M. Perkowski"
     },
     {
@@ -3676,7 +4861,7 @@
      "as_printed": "L. W. Casperson"
     },
     {
-     "id": "name:m-perkowski",
+     "id": "name:m-a-perkowski",
      "as_printed": "M. Perkowski"
     },
     {
@@ -3706,7 +4891,7 @@
      "as_printed": "A. Mishchenko"
     },
     {
-     "id": "name:m-perkowski",
+     "id": "name:m-a-perkowski",
      "as_printed": "M. Perkowski"
     }
    ]
@@ -3756,7 +4941,7 @@
      "as_printed": "Ch. Posthoff"
     },
     {
-     "id": "name:b-steinbach",
+     "id": "name:bernd-steinbach",
      "as_printed": "B. Steinbach"
     }
    ]
@@ -3770,7 +4955,7 @@
    "session": "",
    "people": [
     {
-     "id": "name:a-zakrevskij",
+     "id": "name:a-d-zakrevskij",
      "as_printed": "A. Zakrevskij"
     },
     {
@@ -3820,11 +5005,11 @@
    "session": "",
    "people": [
     {
-     "id": "name:ch-dorotska",
+     "id": "name:christina-dorotska",
      "as_printed": "Ch. Dorotska"
     },
     {
-     "id": "name:b-steinbach",
+     "id": "name:bernd-steinbach",
      "as_printed": "B. Steinbach"
     }
    ]
@@ -3838,7 +5023,7 @@
    "session": "",
    "people": [
     {
-     "id": "name:y-pottosin",
+     "id": "name:yuri-pottosin",
      "as_printed": "Y. Pottosin"
     },
     {
@@ -3982,7 +5167,7 @@
      "as_printed": "S. Guthridge"
     },
     {
-     "id": "name:m-perkowski",
+     "id": "name:m-a-perkowski",
      "as_printed": "M. Perkowski"
     }
    ]
@@ -4000,7 +5185,7 @@
      "as_printed": "S. Guthridge"
     },
     {
-     "id": "name:m-perkowski",
+     "id": "name:m-a-perkowski",
      "as_printed": "M. Perkowski"
     }
    ]
@@ -4100,7 +5285,7 @@
    "session": "",
    "people": [
     {
-     "id": "name:m-perkowski",
+     "id": "name:m-a-perkowski",
      "as_printed": "M. Perkowski"
     },
     {
@@ -4118,7 +5303,7 @@
    "session": "",
    "people": [
     {
-     "id": "name:b-steinbach",
+     "id": "name:bernd-steinbach",
      "as_printed": "B. Steinbach"
     },
     {
@@ -4168,7 +5353,7 @@
      "as_printed": "U. Wong"
     },
     {
-     "id": "name:m-perkowski",
+     "id": "name:m-a-perkowski",
      "as_printed": "M. Perkowski"
     }
    ]
@@ -4182,7 +5367,7 @@
    "session": "",
    "people": [
     {
-     "id": "name:m-perkowski",
+     "id": "name:m-a-perkowski",
      "as_printed": "M. Perkowski"
     }
    ]
@@ -4272,7 +5457,7 @@
      "as_printed": "D. Fröhlich"
     },
     {
-     "id": "name:b-steinbach",
+     "id": "name:bernd-steinbach",
      "as_printed": "B. Steinbach"
     }
    ]
@@ -4384,7 +5569,7 @@
    "session": "",
    "people": [
     {
-     "id": "name:y-pottosin",
+     "id": "name:yuri-pottosin",
      "as_printed": "Y. Pottosin"
     },
     {
@@ -4474,7 +5659,7 @@
    "session": "",
    "people": [
     {
-     "id": "name:a-zakrevskij",
+     "id": "name:a-d-zakrevskij",
      "as_printed": "A. Zakrevskij"
     }
    ]
@@ -4492,7 +5677,7 @@
      "as_printed": "R. Kohut"
     },
     {
-     "id": "name:b-steinbach",
+     "id": "name:bernd-steinbach",
      "as_printed": "B. Steinbach"
     }
    ]
@@ -4618,7 +5803,7 @@
    "session": "",
    "people": [
     {
-     "id": "name:ch-dorotska",
+     "id": "name:christina-dorotska",
      "as_printed": "Ch. Dorotska"
     }
    ]
@@ -4698,6 +5883,806 @@
    ]
   },
   {
+   "id": "iwsbp2006:000",
+   "edition": 7,
+   "year": 2006,
+   "kind": "paper",
+   "title": "Combinatorial Methods of Solving Boolean Problems",
+   "session": "",
+   "people": [
+    {
+     "id": "name:a-d-zakrevskij",
+     "as_printed": "Arkadij Zakrevskij"
+    }
+   ]
+  },
+  {
+   "id": "iwsbp2006:001",
+   "edition": 7,
+   "year": 2006,
+   "kind": "paper",
+   "title": "Fourier Representations of Switching Functions for Circuit Design",
+   "session": "",
+   "people": [
+    {
+     "id": "name:r-s-stankovic",
+     "as_printed": "Radomir S. Stanković"
+    },
+    {
+     "id": "name:j-astola",
+     "as_printed": "Jaakko Astola"
+    }
+   ]
+  },
+  {
+   "id": "iwsbp2006:002",
+   "edition": 7,
+   "year": 2006,
+   "kind": "paper",
+   "title": "Adjacency Graph of the SNF as Source of Information",
+   "session": "",
+   "people": [
+    {
+     "id": "name:bernd-steinbach",
+     "as_printed": "Bernd Steinbach"
+    }
+   ]
+  },
+  {
+   "id": "iwsbp2006:003",
+   "edition": 7,
+   "year": 2006,
+   "kind": "paper",
+   "title": "Boolean Representation of Relationships Between Elements of a Software Model",
+   "session": "",
+   "people": [
+    {
+     "id": "name:christina-dorotska",
+     "as_printed": "Christina Dorotska"
+    },
+    {
+     "id": "name:bernd-steinbach",
+     "as_printed": "Bernd Steinbach"
+    }
+   ]
+  },
+  {
+   "id": "iwsbp2006:004",
+   "edition": 7,
+   "year": 2006,
+   "kind": "paper",
+   "title": "Abstract complex Numbers and Matrices",
+   "session": "",
+   "people": [
+    {
+     "id": "name:w-m-wendler",
+     "as_printed": "Wolf-Michael Wendler"
+    }
+   ]
+  },
+  {
+   "id": "iwsbp2006:005",
+   "edition": 7,
+   "year": 2006,
+   "kind": "paper",
+   "title": "A Multi-Processor Approach to SAT-Problems",
+   "session": "",
+   "people": [
+    {
+     "id": "name:christian-posthoff",
+     "as_printed": "Christian Posthoff"
+    },
+    {
+     "id": "name:bernd-steinbach",
+     "as_printed": "Bernd Steinbach"
+    }
+   ]
+  },
+  {
+   "id": "iwsbp2006:006",
+   "edition": 7,
+   "year": 2006,
+   "kind": "paper",
+   "title": "Reusing Learned Information in SAT-based ATPG",
+   "session": "",
+   "people": [
+    {
+     "id": "name:gorschwin-fey",
+     "as_printed": "Görschwin Fey"
+    },
+    {
+     "id": "name:tim-warode",
+     "as_printed": "Tim Warode"
+    },
+    {
+     "id": "name:r-drechsler",
+     "as_printed": "Rolf Drechsler"
+    }
+   ]
+  },
+  {
+   "id": "iwsbp2006:007",
+   "edition": 7,
+   "year": 2006,
+   "kind": "paper",
+   "title": "XSLT based method for automatic generation of a graphical representation of a decision diagram represented using XML",
+   "session": "",
+   "people": [
+    {
+     "id": "name:stanislav-stankovic",
+     "as_printed": "Stanislav Stanković"
+    },
+    {
+     "id": "name:j-astola",
+     "as_printed": "Jaakko Astola"
+    }
+   ]
+  },
+  {
+   "id": "iwsbp2006:008",
+   "edition": 7,
+   "year": 2006,
+   "kind": "paper",
+   "title": "Reduction of the Number of Paths in Binary Decision Diagrams by Linear Transformation of Variables",
+   "session": "",
+   "people": [
+    {
+     "id": "name:osnat-keren",
+     "as_printed": "Osnat Keren"
+    },
+    {
+     "id": "name:ilya-levin",
+     "as_printed": "Ilya Levin"
+    },
+    {
+     "id": "name:r-s-stankovic",
+     "as_printed": "Radomir S. Stanković"
+    }
+   ]
+  },
+  {
+   "id": "iwsbp2006:009",
+   "edition": 7,
+   "year": 2006,
+   "kind": "paper",
+   "title": "Group theory for reversible logic",
+   "session": "",
+   "people": [
+    {
+     "id": "name:a-de-vos",
+     "as_printed": "Alexis De Vos"
+    },
+    {
+     "id": "name:yvan-van-rentergem",
+     "as_printed": "Yvan Van Rentergem"
+    }
+   ]
+  },
+  {
+   "id": "iwsbp2006:010",
+   "edition": 7,
+   "year": 2006,
+   "kind": "paper",
+   "title": "Elements of Quantum Mechanics in Finite Fields",
+   "session": "",
+   "people": [
+    {
+     "id": "name:w-m-wendler",
+     "as_printed": "Wolf-Michael Wendler"
+    }
+   ]
+  },
+  {
+   "id": "iwsbp2006:011",
+   "edition": 7,
+   "year": 2006,
+   "kind": "paper",
+   "title": "Output Grouping Method Based on a Similarity of Boolean Functions",
+   "session": "",
+   "people": [
+    {
+     "id": "name:p-fiser",
+     "as_printed": "Petr Fišer"
+    },
+    {
+     "id": "name:pavel-kubalik",
+     "as_printed": "Pavel Kubalík"
+    },
+    {
+     "id": "name:h-kubatova",
+     "as_printed": "Hana Kubátová"
+    }
+   ]
+  },
+  {
+   "id": "iwsbp2006:012",
+   "edition": 7,
+   "year": 2006,
+   "kind": "paper",
+   "title": "Interconnect Analysis of Spatial Decomposition of Boolean Functions for Predictable Nanotechnologies",
+   "session": "",
+   "people": [
+    {
+     "id": "name:s-n-yanushkevich",
+     "as_printed": "Svetlana N. Yanushkevich"
+    },
+    {
+     "id": "name:bernd-steinbach",
+     "as_printed": "Bernd Steinbach"
+    },
+    {
+     "id": "name:v-shmerko",
+     "as_printed": "Vlad P. Shmerko"
+    }
+   ]
+  },
+  {
+   "id": "iwsbp2006:013",
+   "edition": 7,
+   "year": 2006,
+   "kind": "paper",
+   "title": "FPGA Implementation of Boolean Neural Networks using UML",
+   "session": "",
+   "people": [
+    {
+     "id": "name:r-kohut",
+     "as_printed": "Roman Kohut"
+    },
+    {
+     "id": "name:bernd-steinbach",
+     "as_printed": "Bernd Steinbach"
+    },
+    {
+     "id": "name:d-frohlich",
+     "as_printed": "Dominik Fröhlich"
+    }
+   ]
+  },
+  {
+   "id": "iwsbp2006:014",
+   "edition": 7,
+   "year": 2006,
+   "kind": "paper",
+   "title": "Concurrent Decomposition of Multiterminal BDDs",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ilya-levin",
+     "as_printed": "Ilya Levin"
+    },
+    {
+     "id": "name:osnat-keren",
+     "as_printed": "Osnat Keren"
+    },
+    {
+     "id": "name:vladimir-ostrovsky",
+     "as_printed": "Vladimir Ostrovsky"
+    },
+    {
+     "id": "name:george-kolotov",
+     "as_printed": "George Kolotov"
+    }
+   ]
+  },
+  {
+   "id": "iwsbp2006:015",
+   "edition": 7,
+   "year": 2006,
+   "kind": "paper",
+   "title": "Linearization of Functions Represented as a Set of Disjoint Cubes at the Autocorrelation Domain",
+   "session": "",
+   "people": [
+    {
+     "id": "name:osnat-keren",
+     "as_printed": "Osnat Keren"
+    },
+    {
+     "id": "name:ilya-levin",
+     "as_printed": "Ilya Levin"
+    },
+    {
+     "id": "name:r-s-stankovic",
+     "as_printed": "Radomir S. Stanković"
+    }
+   ]
+  },
+  {
+   "id": "iwsbp2006:016",
+   "edition": 7,
+   "year": 2006,
+   "kind": "paper",
+   "title": "Decomposition of a Boolean Function Using the Generalized Compact Table",
+   "session": "",
+   "people": [
+    {
+     "id": "name:yuri-pottosin",
+     "as_printed": "Yuri Pottosin"
+    },
+    {
+     "id": "name:e-shestakov",
+     "as_printed": "Eugeny Shestakov"
+    }
+   ]
+  },
+  {
+   "id": "iwsbp2006:017",
+   "edition": 7,
+   "year": 2006,
+   "kind": "paper",
+   "title": "The Attractor Structure of Rule 60 Cellular Automata",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jan-schmidt",
+     "as_printed": "Jan Schmidt"
+    }
+   ]
+  },
+  {
+   "id": "iwsbp2006:018",
+   "edition": 7,
+   "year": 2006,
+   "kind": "paper",
+   "title": "Generalized Timed Alternating Finite Automata",
+   "session": "",
+   "people": [
+    {
+     "id": "name:a-fellah",
+     "as_printed": "Abdelaziz Fellah"
+    }
+   ]
+  },
+  {
+   "id": "iwsbp2008:000",
+   "edition": 8,
+   "year": 2008,
+   "kind": "paper",
+   "title": "Decision Diagram Techniques for Reversible and Quantum Circuits",
+   "session": "",
+   "people": [
+    {
+     "id": "name:d-michael-miller",
+     "as_printed": "D. Michael Miller"
+    }
+   ]
+  },
+  {
+   "id": "iwsbp2008:001",
+   "edition": 8,
+   "year": 2008,
+   "kind": "paper",
+   "title": "Reversible Logic Synthesis with Output Permutation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:robert-wille",
+     "as_printed": "Robert Wille"
+    },
+    {
+     "id": "name:daniel-grosse",
+     "as_printed": "Daniel Große"
+    },
+    {
+     "id": "name:g-dueck",
+     "as_printed": "Gerhard W. Dueck"
+    },
+    {
+     "id": "name:r-drechsler",
+     "as_printed": "Rolf Drechsler"
+    }
+   ]
+  },
+  {
+   "id": "iwsbp2008:002",
+   "edition": 8,
+   "year": 2008,
+   "kind": "paper",
+   "title": "On Some Properties of Reversible Boolean Functions",
+   "session": "",
+   "people": [
+    {
+     "id": "name:p-kerntopf",
+     "as_printed": "Pawel Kerntopf"
+    },
+    {
+     "id": "name:marek-szyprowski",
+     "as_printed": "Marek Szyprowski"
+    }
+   ]
+  },
+  {
+   "id": "iwsbp2008:003",
+   "edition": 8,
+   "year": 2008,
+   "kind": "paper",
+   "title": "Networks for reversible logic",
+   "session": "",
+   "people": [
+    {
+     "id": "name:a-de-vos",
+     "as_printed": "Alexis De Vos"
+    },
+    {
+     "id": "name:yvan-van-rentergem",
+     "as_printed": "Yvan Van Rentergem"
+    }
+   ]
+  },
+  {
+   "id": "iwsbp2008:004",
+   "edition": 8,
+   "year": 2008,
+   "kind": "paper",
+   "title": "Sudoku Solutions Using Logic Equations",
+   "session": "",
+   "people": [
+    {
+     "id": "name:christian-posthoff",
+     "as_printed": "Christian Posthoff"
+    },
+    {
+     "id": "name:bernd-steinbach",
+     "as_printed": "Bernd Steinbach"
+    }
+   ]
+  },
+  {
+   "id": "iwsbp2008:005",
+   "edition": 8,
+   "year": 2008,
+   "kind": "paper",
+   "title": "SAT-Based Approach to Verification of Logical Descriptions with Functional Indeterminacy",
+   "session": "",
+   "people": [
+    {
+     "id": "name:l-cheremisinova",
+     "as_printed": "Liudmila Cheremisinova"
+    },
+    {
+     "id": "name:dmitry-novikov",
+     "as_printed": "Dmitry Novikov"
+    }
+   ]
+  },
+  {
+   "id": "iwsbp2008:006",
+   "edition": 8,
+   "year": 2008,
+   "kind": "paper",
+   "title": "Designing of QCA Schemes by Boundary Functions",
+   "session": "",
+   "people": [
+    {
+     "id": "name:vladimir-ostrovsky",
+     "as_printed": "Vladimir Ostrovsky"
+    },
+    {
+     "id": "name:ilya-levin",
+     "as_printed": "Ilya Levin"
+    },
+    {
+     "id": "name:osnat-keren",
+     "as_printed": "Osnat Keren"
+    }
+   ]
+  },
+  {
+   "id": "iwsbp2008:007",
+   "edition": 8,
+   "year": 2008,
+   "kind": "paper",
+   "title": "The Approach to Programming Agent-Based Systems",
+   "session": "",
+   "people": [
+    {
+     "id": "name:dmitry-cheremisinov",
+     "as_printed": "Dmitry Cheremisinov"
+    },
+    {
+     "id": "name:l-cheremisinova",
+     "as_printed": "Liudmila Cheremisinova"
+    }
+   ]
+  },
+  {
+   "id": "iwsbp2008:008",
+   "edition": 8,
+   "year": 2008,
+   "kind": "paper",
+   "title": "A Note on Complex Numbers in Finite Fields",
+   "session": "",
+   "people": [
+    {
+     "id": "name:w-m-wendler",
+     "as_printed": "Wolf-Michael Wendler"
+    }
+   ]
+  },
+  {
+   "id": "iwsbp2008:009",
+   "edition": 8,
+   "year": 2008,
+   "kind": "paper",
+   "title": "Geometry in Finite Fields: Conics and Spheres",
+   "session": "",
+   "people": [
+    {
+     "id": "name:w-m-wendler",
+     "as_printed": "Wolf-Michael Wendler"
+    }
+   ]
+  },
+  {
+   "id": "iwsbp2008:010",
+   "edition": 8,
+   "year": 2008,
+   "kind": "paper",
+   "title": "BoolTool: A Tool for Manipulation of Boolean Functions",
+   "session": "",
+   "people": [
+    {
+     "id": "name:p-fiser",
+     "as_printed": "Petr Fišer"
+    },
+    {
+     "id": "name:david-toman",
+     "as_printed": "David Toman"
+    }
+   ]
+  },
+  {
+   "id": "iwsbp2008:011",
+   "edition": 8,
+   "year": 2008,
+   "kind": "paper",
+   "title": "Former and Recent Work in Classification of Switching Functions",
+   "session": "",
+   "people": [
+    {
+     "id": "name:r-s-stankovic",
+     "as_printed": "Radomir S. Stanković"
+    },
+    {
+     "id": "name:j-astola",
+     "as_printed": "Jaakko Astola"
+    },
+    {
+     "id": "name:bernd-steinbach",
+     "as_printed": "Bernd Steinbach"
+    }
+   ]
+  },
+  {
+   "id": "iwsbp2008:012",
+   "edition": 8,
+   "year": 2008,
+   "kind": "paper",
+   "title": "The Shape of the SNF as a Source of Information",
+   "session": "",
+   "people": [
+    {
+     "id": "name:bernd-steinbach",
+     "as_printed": "Bernd Steinbach"
+    },
+    {
+     "id": "name:a-de-vos",
+     "as_printed": "Alexis De Vos"
+    }
+   ]
+  },
+  {
+   "id": "iwsbp2008:013",
+   "edition": 8,
+   "year": 2008,
+   "kind": "paper",
+   "title": "QMDD and Spectral Transformation of Binary and Multiple-Valued Functions",
+   "session": "",
+   "people": [
+    {
+     "id": "name:d-michael-miller",
+     "as_printed": "D. Michael Miller"
+    },
+    {
+     "id": "name:mitchell-a-thornton",
+     "as_printed": "Mitchell A. Thornton"
+    }
+   ]
+  },
+  {
+   "id": "iwsbp2008:014",
+   "edition": 8,
+   "year": 2008,
+   "kind": "paper",
+   "title": "Multi-rooted ZMTBDDs and the symbolic, quantitative verification of systems",
+   "session": "",
+   "people": [
+    {
+     "id": "name:kai-lampka",
+     "as_printed": "Kai Lampka"
+    }
+   ]
+  },
+  {
+   "id": "iwsbp2008:015",
+   "edition": 8,
+   "year": 2008,
+   "kind": "paper",
+   "title": "On the Use of Relation Algebra and the BDD-based Tool RelView in Formal Algorithm Development",
+   "session": "",
+   "people": [
+    {
+     "id": "name:rudolf-berghammer",
+     "as_printed": "Rudolf Berghammer"
+    }
+   ]
+  },
+  {
+   "id": "iwsbp2008:016",
+   "edition": 8,
+   "year": 2008,
+   "kind": "paper",
+   "title": "Split Multi-terminal Binary Decision Diagrams",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ilya-levin",
+     "as_printed": "Ilya Levin"
+    },
+    {
+     "id": "name:osnat-keren",
+     "as_printed": "Osnat Keren"
+    }
+   ]
+  },
+  {
+   "id": "iwsbp2008:017",
+   "edition": 8,
+   "year": 2008,
+   "kind": "paper",
+   "title": "A New Heuristic for DSOP Minimization",
+   "session": "",
+   "people": [
+    {
+     "id": "name:a-bernasconi",
+     "as_printed": "Anna Bernasconi"
+    },
+    {
+     "id": "name:v-ciriani",
+     "as_printed": "Valentina Ciriani"
+    },
+    {
+     "id": "name:fabrizio-luccio",
+     "as_printed": "Fabrizio Luccio"
+    },
+    {
+     "id": "name:linda-pagli",
+     "as_printed": "Linda Pagli"
+    }
+   ]
+  },
+  {
+   "id": "iwsbp2008:018",
+   "edition": 8,
+   "year": 2008,
+   "kind": "paper",
+   "title": "Minimization of Boolean Functions of Many Variables - Iterative Algorithm",
+   "session": "",
+   "people": [
+    {
+     "id": "name:a-d-zakrevskij",
+     "as_printed": "Arkadij Zakrevskij"
+    },
+    {
+     "id": "name:n-toropov",
+     "as_printed": "Nikolaj Toropov"
+    }
+   ]
+  },
+  {
+   "id": "iwsbp2008:019",
+   "edition": 8,
+   "year": 2008,
+   "kind": "paper",
+   "title": "Small but Nasty Logic Synthesis Examples",
+   "session": "",
+   "people": [
+    {
+     "id": "name:p-fiser",
+     "as_printed": "Petr Fišer"
+    },
+    {
+     "id": "name:jan-schmidt",
+     "as_printed": "Jan Schmidt"
+    }
+   ]
+  },
+  {
+   "id": "iwsbp2008:020",
+   "edition": 8,
+   "year": 2008,
+   "kind": "paper",
+   "title": "Elements of Differential and Integral Calculus in Finite Fields",
+   "session": "",
+   "people": [
+    {
+     "id": "name:w-m-wendler",
+     "as_printed": "Wolf-Michael Wendler"
+    }
+   ]
+  },
+  {
+   "id": "iwsbp2008:021",
+   "edition": 8,
+   "year": 2008,
+   "kind": "paper",
+   "title": "Fully-parallel linear error block coding and decoding - a Boolean approach",
+   "session": "",
+   "people": [
+    {
+     "id": "name:hermann-meuth",
+     "as_printed": "Hermann Meuth"
+    },
+    {
+     "id": "name:katrin-tschirpke",
+     "as_printed": "Katrin Tschirpke"
+    }
+   ]
+  },
+  {
+   "id": "iwsbp2008:022",
+   "edition": 8,
+   "year": 2008,
+   "kind": "paper",
+   "title": "Evolutionary distributed test generation methods for digital circuits",
+   "session": "",
+   "people": [
+    {
+     "id": "name:yu-a-skobtsov",
+     "as_printed": "Yu. A. Skobtsov"
+    },
+    {
+     "id": "name:v-yu-skobtsov",
+     "as_printed": "V. Yu. Skobtsov"
+    },
+    {
+     "id": "name:d-e-ivanov",
+     "as_printed": "D. E. Ivanov"
+    }
+   ]
+  },
+  {
+   "id": "iwsbp2008:023",
+   "edition": 8,
+   "year": 2008,
+   "kind": "paper",
+   "title": "Elementary Functions in Finite Fields",
+   "session": "",
+   "people": [
+    {
+     "id": "name:w-m-wendler",
+     "as_printed": "Wolf-Michael Wendler"
+    }
+   ]
+  },
+  {
+   "id": "iwsbp2008:024",
+   "edition": 8,
+   "year": 2008,
+   "kind": "paper",
+   "title": "Logical Foundations of Four Valued Bit Code (4VBC)",
+   "session": "",
+   "people": [
+    {
+     "id": "name:garry-goodwin",
+     "as_printed": "Garry Goodwin"
+    },
+    {
+     "id": "name:colin-james",
+     "as_printed": "Colin James"
+    }
+   ]
+  },
+  {
    "id": "iwsbp2010:000",
    "edition": 9,
    "year": 2010,
@@ -4742,7 +6727,7 @@
    "session": "",
    "people": [
     {
-     "id": "name:b-steinbach",
+     "id": "name:bernd-steinbach",
      "as_printed": "Bernd Steinbach"
     },
     {
@@ -4760,7 +6745,7 @@
    "session": "",
    "people": [
     {
-     "id": "name:b-steinbach",
+     "id": "name:bernd-steinbach",
      "as_printed": "Bernd Steinbach"
     },
     {
@@ -4854,7 +6839,7 @@
    "session": "",
    "people": [
     {
-     "id": "name:m-perkowski",
+     "id": "name:m-a-perkowski",
      "as_printed": "Marek Perkowski"
     },
     {
@@ -4980,7 +6965,7 @@
      "as_printed": "Martin Lukac"
     },
     {
-     "id": "name:m-perkowski",
+     "id": "name:m-a-perkowski",
      "as_printed": "Marek Perkowski"
     },
     {
@@ -5006,11 +6991,11 @@
      "as_printed": "Eric Paul"
     },
     {
-     "id": "name:b-steinbach",
+     "id": "name:bernd-steinbach",
      "as_printed": "Bernd Steinbach"
     },
     {
-     "id": "name:m-perkowski",
+     "id": "name:m-a-perkowski",
      "as_printed": "Marek Perkowski"
     }
    ]
@@ -5024,7 +7009,7 @@
    "session": "",
    "people": [
     {
-     "id": "name:a-zakrevskij",
+     "id": "name:a-d-zakrevskij",
      "as_printed": "Arkadij Zakrevskij"
     }
    ]
@@ -5166,6 +7151,596 @@
    ]
   },
   {
+   "id": "iwsbp2012:000",
+   "edition": 10,
+   "year": 2012,
+   "kind": "invited",
+   "title": "Topological Analysis of SSBDDs with Applications in Fault Diagnosis",
+   "session": "",
+   "people": [
+    {
+     "id": "name:r-ubar",
+     "as_printed": "Raimund Ubar"
+    }
+   ]
+  },
+  {
+   "id": "iwsbp2012:001",
+   "edition": 10,
+   "year": 2012,
+   "kind": "paper",
+   "title": "The crosstalk faults test generation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:v-yu-skobtsov",
+     "as_printed": "V. Yu. Skobtsov"
+    },
+    {
+     "id": "name:yu-a-skobtsov",
+     "as_printed": "Yu. A. Skobtsov"
+    }
+   ]
+  },
+  {
+   "id": "iwsbp2012:002",
+   "edition": 10,
+   "year": 2012,
+   "kind": "paper",
+   "title": "Functional Testing of Boolean Systems with Unknown Functionality",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ariel-burg",
+     "as_printed": "Ariel Burg"
+    },
+    {
+     "id": "name:osnat-keren",
+     "as_printed": "Osnat Keren"
+    },
+    {
+     "id": "name:ilya-levin",
+     "as_printed": "Ilya Levin"
+    }
+   ]
+  },
+  {
+   "id": "iwsbp2012:003",
+   "edition": 10,
+   "year": 2012,
+   "kind": "paper",
+   "title": "Constraint Don't cares for Optimizing Designs for Concurrent Checking by 1-out-of-3 Codes",
+   "session": "",
+   "people": [
+    {
+     "id": "name:d-k-das",
+     "as_printed": "Debesh K. Das"
+    },
+    {
+     "id": "name:subhrajit-sinha-roy",
+     "as_printed": "Subhrajit Sinha Roy"
+    },
+    {
+     "id": "name:a-dmitiriev",
+     "as_printed": "A. Dmitiriev"
+    },
+    {
+     "id": "name:a-morozov",
+     "as_printed": "A. Morozov"
+    },
+    {
+     "id": "name:m-gossel",
+     "as_printed": "M. Gössel"
+    }
+   ]
+  },
+  {
+   "id": "iwsbp2012:004",
+   "edition": 10,
+   "year": 2012,
+   "kind": "paper",
+   "title": "Utilization of BBDs for Test-Case-Specifications of GUI-Applications",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jessica-schiffmann",
+     "as_printed": "Jessica Schiffmann"
+    },
+    {
+     "id": "name:bernd-steinbach",
+     "as_printed": "Bernd Steinbach"
+    }
+   ]
+  },
+  {
+   "id": "iwsbp2012:005",
+   "edition": 10,
+   "year": 2012,
+   "kind": "paper",
+   "title": "Remarks on Beads and Shapes of Decision Diagrams for the Representation of Discrete Functions",
+   "session": "",
+   "people": [
+    {
+     "id": "name:stanislav-stankovic",
+     "as_printed": "Stanislav Stanković"
+    },
+    {
+     "id": "name:j-astola",
+     "as_printed": "Jaakko Astola"
+    },
+    {
+     "id": "name:r-s-stankovic",
+     "as_printed": "Radomir S. Stanković"
+    }
+   ]
+  },
+  {
+   "id": "iwsbp2012:006",
+   "edition": 10,
+   "year": 2012,
+   "kind": "paper",
+   "title": "Compact OBDDs for 2D-Reducible Functions",
+   "session": "",
+   "people": [
+    {
+     "id": "name:a-bernasconi",
+     "as_printed": "Anna Bernasconi"
+    },
+    {
+     "id": "name:v-ciriani",
+     "as_printed": "Valentina Ciriani"
+    },
+    {
+     "id": "name:lorenzo-lago",
+     "as_printed": "Lorenzo Lago"
+    }
+   ]
+  },
+  {
+   "id": "iwsbp2012:007",
+   "edition": 10,
+   "year": 2012,
+   "kind": "paper",
+   "title": "Conditions of SM-Coverability of Petri Nets",
+   "session": "",
+   "people": [
+    {
+     "id": "name:andrei-karatkevich",
+     "as_printed": "Andrei Karatkevich"
+    }
+   ]
+  },
+  {
+   "id": "iwsbp2012:008",
+   "edition": 10,
+   "year": 2012,
+   "kind": "paper",
+   "title": "Solving transition conflicts in hierarchical controllers by means of function predicates",
+   "session": "",
+   "people": [
+    {
+     "id": "name:grzegorz-abiak",
+     "as_printed": "Grzegorz Łabiak"
+    }
+   ]
+  },
+  {
+   "id": "iwsbp2012:009",
+   "edition": 10,
+   "year": 2012,
+   "kind": "paper",
+   "title": "Design of Moore FSM with decomposition of block of input memory functions",
+   "session": "",
+   "people": [
+    {
+     "id": "name:larysa-titarenko",
+     "as_printed": "Larysa Titarenko"
+    },
+    {
+     "id": "name:alexander-barkalov",
+     "as_printed": "Alexander Barkalov"
+    },
+    {
+     "id": "name:olena-hebda",
+     "as_printed": "Olena Hebda"
+    }
+   ]
+  },
+  {
+   "id": "iwsbp2012:010",
+   "edition": 10,
+   "year": 2012,
+   "kind": "paper",
+   "title": "Polynomial Factoring of Elementary Symmetric Boolean Functions",
+   "session": "",
+   "people": [
+    {
+     "id": "name:valery-p-suprun",
+     "as_printed": "Valery P. Suprun"
+    },
+    {
+     "id": "name:danila-a-gorodecky",
+     "as_printed": "Danila A. Gorodecky"
+    }
+   ]
+  },
+  {
+   "id": "iwsbp2012:011",
+   "edition": 10,
+   "year": 2012,
+   "kind": "invited",
+   "title": "A Tutorial on Low-Power Design Techniques for State-of-the-Art CMOS Technologies",
+   "session": "",
+   "people": [
+    {
+     "id": "name:vincent-c-gaudet",
+     "as_printed": "Vincent C. Gaudet"
+    }
+   ]
+  },
+  {
+   "id": "iwsbp2012:012",
+   "edition": 10,
+   "year": 2012,
+   "kind": "paper",
+   "title": "On Using Permutation of Variables to Improve the Iterative Power of Resynthesis",
+   "session": "",
+   "people": [
+    {
+     "id": "name:p-fiser",
+     "as_printed": "Petr Fišer"
+    },
+    {
+     "id": "name:jan-schmidt",
+     "as_printed": "Jan Schmidt"
+    }
+   ]
+  },
+  {
+   "id": "iwsbp2012:013",
+   "edition": 10,
+   "year": 2012,
+   "kind": "paper",
+   "title": "A Difficult Synthesis Example Or a Badly Represented One?",
+   "session": "",
+   "people": [
+    {
+     "id": "name:p-fiser",
+     "as_printed": "Petr Fišer"
+    },
+    {
+     "id": "name:jan-schmidt",
+     "as_printed": "Jan Schmidt"
+    }
+   ]
+  },
+  {
+   "id": "iwsbp2012:014",
+   "edition": 10,
+   "year": 2012,
+   "kind": "paper",
+   "title": "Weighted Don't Cares",
+   "session": "",
+   "people": [
+    {
+     "id": "name:v-ciriani",
+     "as_printed": "Valentina Ciriani"
+    },
+    {
+     "id": "name:a-bernasconi",
+     "as_printed": "Anna Bernasconi"
+    },
+    {
+     "id": "name:p-fiser",
+     "as_printed": "Petr Fišer"
+    },
+    {
+     "id": "name:gabriella-trucco",
+     "as_printed": "Gabriella Trucco"
+    }
+   ]
+  },
+  {
+   "id": "iwsbp2012:015",
+   "edition": 10,
+   "year": 2012,
+   "kind": "paper",
+   "title": "On double gates for reversible computing circuits",
+   "session": "",
+   "people": [
+    {
+     "id": "name:claudio-moraga",
+     "as_printed": "Claudio Moraga"
+    },
+    {
+     "id": "name:fatima-hadjam",
+     "as_printed": "Fatima Hadjam"
+    }
+   ]
+  },
+  {
+   "id": "iwsbp2012:016",
+   "edition": 10,
+   "year": 2012,
+   "kind": "paper",
+   "title": "Towards Embedding of Large Functions for Reversible Logic",
+   "session": "",
+   "people": [
+    {
+     "id": "name:mathias-soeken",
+     "as_printed": "Mathias Soeken"
+    },
+    {
+     "id": "name:robert-wille",
+     "as_printed": "Robert Wille"
+    },
+    {
+     "id": "name:laura-tague",
+     "as_printed": "Laura Tague"
+    },
+    {
+     "id": "name:d-michael-miller",
+     "as_printed": "D. Michael Miller"
+    },
+    {
+     "id": "name:r-drechsler",
+     "as_printed": "Rolf Drechsler"
+    }
+   ]
+  },
+  {
+   "id": "iwsbp2012:017",
+   "edition": 10,
+   "year": 2012,
+   "kind": "paper",
+   "title": "A Graph-theoretical Reduction Technique for Prime Implicant Tables",
+   "session": "",
+   "people": [
+    {
+     "id": "name:michael-lindig",
+     "as_printed": "Michael Lindig"
+    },
+    {
+     "id": "name:thomas-klotz",
+     "as_printed": "Thomas Klotz"
+    },
+    {
+     "id": "name:bernd-straube",
+     "as_printed": "Bernd Straube"
+    }
+   ]
+  },
+  {
+   "id": "iwsbp2012:018",
+   "edition": 10,
+   "year": 2012,
+   "kind": "paper",
+   "title": "Search Space Restriction for Maximal Rectangle-Free Grids",
+   "session": "",
+   "people": [
+    {
+     "id": "name:bernd-steinbach",
+     "as_printed": "Bernd Steinbach"
+    },
+    {
+     "id": "name:christian-posthoff",
+     "as_printed": "Christian Posthoff"
+    }
+   ]
+  },
+  {
+   "id": "iwsbp2012:019",
+   "edition": 10,
+   "year": 2012,
+   "kind": "paper",
+   "title": "Algorithmic Approaches for the Zarankiewicz Problem",
+   "session": "",
+   "people": [
+    {
+     "id": "name:matthias-werner",
+     "as_printed": "Matthias Werner"
+    }
+   ]
+  },
+  {
+   "id": "iwsbp2012:020",
+   "edition": 10,
+   "year": 2012,
+   "kind": "paper",
+   "title": "Cognitive Complexity of Boolean Problems",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ilya-levin",
+     "as_printed": "Ilya Levin"
+    },
+    {
+     "id": "name:gabriel-shafat",
+     "as_printed": "Gabriel Shafat"
+    },
+    {
+     "id": "name:osnat-keren",
+     "as_printed": "Osnat Keren"
+    }
+   ]
+  },
+  {
+   "id": "iwsbp2012:021",
+   "edition": 10,
+   "year": 2012,
+   "kind": "paper",
+   "title": "Generalized Complexity of ALC Subsumption",
+   "session": "",
+   "people": [
+    {
+     "id": "name:arne-meier",
+     "as_printed": "Arne Meier"
+    }
+   ]
+  },
+  {
+   "id": "iwsbp2012:022",
+   "edition": 10,
+   "year": 2012,
+   "kind": "paper",
+   "title": "Solutions of Exceptionally Complex Boolean Problems",
+   "session": "",
+   "people": [
+    {
+     "id": "name:bernd-steinbach",
+     "as_printed": "Bernd Steinbach"
+    },
+    {
+     "id": "name:christian-posthoff",
+     "as_printed": "Christian Posthoff"
+    }
+   ]
+  },
+  {
+   "id": "iwsbp2012:023",
+   "edition": 10,
+   "year": 2012,
+   "kind": "paper",
+   "title": "Computing Algebraic Immunity by Reconfigurable Computer",
+   "session": "",
+   "people": [
+    {
+     "id": "name:m-eric-mccay",
+     "as_printed": "M. Eric McCay"
+    },
+    {
+     "id": "name:jon-t-butler",
+     "as_printed": "Jon T. Butler"
+    },
+    {
+     "id": "name:pantelimon-stanica",
+     "as_printed": "Pantelimon Stănică"
+    }
+   ]
+  },
+  {
+   "id": "iwsbp2012:024",
+   "edition": 10,
+   "year": 2012,
+   "kind": "paper",
+   "title": "Determining Assignments of Incompletely Specified Boolean Functions for Compact Representations by Binary Decision Diagrams",
+   "session": "",
+   "people": [
+    {
+     "id": "name:suzana-stojkovic",
+     "as_printed": "Suzana Stojković"
+    },
+    {
+     "id": "name:m-stankovic",
+     "as_printed": "Milena Stanković"
+    },
+    {
+     "id": "name:r-s-stankovic",
+     "as_printed": "Radomir Stanković"
+    }
+   ]
+  },
+  {
+   "id": "iwsbp2012:025",
+   "edition": 10,
+   "year": 2012,
+   "kind": "paper",
+   "title": "Elements of Matrix Lie Groups and Algebras in Finite Fields",
+   "session": "",
+   "people": [
+    {
+     "id": "name:w-m-wendler",
+     "as_printed": "Wolf-Michael Wendler"
+    }
+   ]
+  },
+  {
+   "id": "iwsbp2012:026",
+   "edition": 10,
+   "year": 2012,
+   "kind": "paper",
+   "title": "The computational power of the square root of NOT",
+   "session": "",
+   "people": [
+    {
+     "id": "name:steven-vandenbrande",
+     "as_printed": "Steven Vandenbrande"
+    },
+    {
+     "id": "name:raphael-van-laer",
+     "as_printed": "Raphaël Van Laer"
+    },
+    {
+     "id": "name:a-de-vos",
+     "as_printed": "Alexis De Vos"
+    }
+   ]
+  },
+  {
+   "id": "iwsbp2012:027",
+   "edition": 10,
+   "year": 2012,
+   "kind": "paper",
+   "title": "Reducing Quantum Cost of Pairs of Multi-Control Toffoli Gates",
+   "session": "",
+   "people": [
+    {
+     "id": "name:marek-szyprowski",
+     "as_printed": "Marek Szyprowski"
+    },
+    {
+     "id": "name:p-kerntopf",
+     "as_printed": "Paweł Kerntopf"
+    }
+   ]
+  },
+  {
+   "id": "iwsbp2012:028",
+   "edition": 10,
+   "year": 2012,
+   "kind": "paper",
+   "title": "Low quantum cost realization of Toffoli gates with multiple mixed control signals",
+   "session": "",
+   "people": [
+    {
+     "id": "name:claudio-moraga",
+     "as_printed": "Claudio Moraga"
+    }
+   ]
+  },
+  {
+   "id": "iwsbp2012:029",
+   "edition": 10,
+   "year": 2012,
+   "kind": "paper",
+   "title": "Synthesis of Linear Nearest Neighbor Quantum Circuits",
+   "session": "",
+   "people": [
+    {
+     "id": "name:md-mazder-rahman",
+     "as_printed": "Md. Mazder Rahman"
+    },
+    {
+     "id": "name:g-dueck",
+     "as_printed": "Gerhard W. Dueck"
+    }
+   ]
+  },
+  {
+   "id": "iwsbp2012:030",
+   "edition": 10,
+   "year": 2012,
+   "kind": "paper",
+   "title": "The Matrix Exponential in Finite Fields",
+   "session": "",
+   "people": [
+    {
+     "id": "name:w-m-wendler",
+     "as_printed": "Wolf-Michael Wendler"
+    }
+   ]
+  },
+  {
    "id": "iwsbp2014:000",
    "edition": 11,
    "year": 2014,
@@ -5192,7 +7767,7 @@
      "as_printed": "Christian Posthoff"
     },
     {
-     "id": "name:b-steinbach",
+     "id": "name:bernd-steinbach",
      "as_printed": "Bernd Steinbach"
     }
    ]
@@ -5308,7 +7883,7 @@
    "session": "",
    "people": [
     {
-     "id": "name:b-steinbach",
+     "id": "name:bernd-steinbach",
      "as_printed": "Bernd Steinbach"
     },
     {
@@ -5494,7 +8069,7 @@
      "as_printed": "Thomas Kern"
     },
     {
-     "id": "name:michael-gossel",
+     "id": "name:m-gossel",
      "as_printed": "Michael Gössel"
     }
    ]
@@ -5552,7 +8127,7 @@
      "as_printed": "Chunhui Wu"
     },
     {
-     "id": "name:b-steinbach",
+     "id": "name:bernd-steinbach",
      "as_printed": "Bernd Steinbach"
     }
    ]
@@ -5884,7 +8459,7 @@
    "session": "",
    "people": [
     {
-     "id": "name:b-steinbach",
+     "id": "name:bernd-steinbach",
      "as_printed": "Bernd Steinbach"
     },
     {
@@ -5936,7 +8511,7 @@
      "as_printed": "Emanuel Popovici"
     },
     {
-     "id": "name:b-steinbach",
+     "id": "name:bernd-steinbach",
      "as_printed": "Bernd Steinbach"
     }
    ]
@@ -5998,7 +8573,7 @@
      "as_printed": "V. Ciriani"
     },
     {
-     "id": "name:g-trucco",
+     "id": "name:gabriella-trucco",
      "as_printed": "G. Trucco"
     },
     {
@@ -6158,7 +8733,7 @@
    "session": "",
    "people": [
     {
-     "id": "name:y-pottosin",
+     "id": "name:yuri-pottosin",
      "as_printed": "Yu.V. Pottosin"
     }
    ]
@@ -6176,7 +8751,7 @@
      "as_printed": "Christian Posthoff"
     },
     {
-     "id": "name:b-steinbach",
+     "id": "name:bernd-steinbach",
      "as_printed": "Bernd Steinbach"
     }
    ]
@@ -6199,7 +8774,7 @@
    "session": "Session 1",
    "people": [
     {
-     "id": "name:b-steinbach",
+     "id": "name:bernd-steinbach",
      "as_printed": "Bernd Steinbach"
     },
     {
@@ -6306,7 +8881,7 @@
      "as_printed": "Martin Lukac"
     },
     {
-     "id": "name:b-steinbach",
+     "id": "name:bernd-steinbach",
      "as_printed": "Bernd Steinbach"
     }
    ]
@@ -6730,7 +9305,7 @@
    "session": "Session 1",
    "people": [
     {
-     "id": "name:b-steinbach",
+     "id": "name:bernd-steinbach",
      "as_printed": "Bernd Steinbach"
     },
     {
@@ -7143,7 +9718,7 @@
    "session": "",
    "people": [
     {
-     "id": "name:b-steinbach",
+     "id": "name:bernd-steinbach",
      "as_printed": "Bernd Steinbach",
      "role": "chair"
     }
@@ -7209,7 +9784,7 @@
    "session": "Session 5: Emerging Applications",
    "people": [
     {
-     "id": "name:b-steinbach",
+     "id": "name:bernd-steinbach",
      "as_printed": "Bernd Steinbach"
     },
     {
@@ -7256,7 +9831,7 @@
    "session": "",
    "people": [
     {
-     "id": "name:b-steinbach",
+     "id": "name:bernd-steinbach",
      "as_printed": "Bernd Steinbach",
      "role": "chair"
     }
@@ -7514,7 +10089,7 @@
    "session": "Session 3: Games",
    "people": [
     {
-     "id": "name:b-steinbach",
+     "id": "name:bernd-steinbach",
      "as_printed": "Bernd Steinbach"
     }
    ]
@@ -7744,7 +10319,7 @@
    "session": "Session 2",
    "people": [
     {
-     "id": "name:b-steinbach",
+     "id": "name:bernd-steinbach",
      "as_printed": "Bernd Steinbach"
     }
    ]
@@ -7850,7 +10425,7 @@
    "session": "",
    "people": [
     {
-     "id": "name:b-steinbach",
+     "id": "name:bernd-steinbach",
      "as_printed": "Bernd Steinbach",
      "role": "chair"
     }

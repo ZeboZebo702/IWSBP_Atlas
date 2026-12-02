@@ -1,0 +1,31 @@
+# IWSBP 2008 (8th)
+# source: https://web.archive.org/web/20090606144342/http://www.informatik.tu-freiberg.de/prof2/ws_bp8/presentationen/abstracts.html
+#   (archived copy of the workshop's own page of abstracts at TU Freiberg; read 2026-12-02)
+# GAP: the page lists the 25 talks with their abstracts; no sessions, chairs or keynotes.
+# Spelling without accents on the page restored: "Fiser" -> Fišer, "Stankovic" -> Stanković.
+#   "Yu.A.Skobtsov, V.Yu.Skobtsov, D.E.Ivanov" written with spaces after the dots.
+Decision Diagram Techniques for Reversible and Quantum Circuits | D. Michael Miller
+Reversible Logic Synthesis with Output Permutation | Robert Wille; Daniel Große; Gerhard W. Dueck; Rolf Drechsler
+On Some Properties of Reversible Boolean Functions | Pawel Kerntopf; Marek Szyprowski
+Networks for reversible logic | Alexis De Vos; Yvan Van Rentergem
+Sudoku Solutions Using Logic Equations | Christian Posthoff; Bernd Steinbach
+SAT-Based Approach to Verification of Logical Descriptions with Functional Indeterminacy | Liudmila Cheremisinova; Dmitry Novikov
+Designing of QCA Schemes by Boundary Functions | Vladimir Ostrovsky; Ilya Levin; Osnat Keren
+The Approach to Programming Agent-Based Systems | Dmitry Cheremisinov; Liudmila Cheremisinova
+A Note on Complex Numbers in Finite Fields | Wolf-Michael Wendler
+Geometry in Finite Fields: Conics and Spheres | Wolf-Michael Wendler
+BoolTool: A Tool for Manipulation of Boolean Functions | Petr Fišer; David Toman
+Former and Recent Work in Classification of Switching Functions | Radomir S. Stanković; Jaakko Astola; Bernd Steinbach
+The Shape of the SNF as a Source of Information | Bernd Steinbach; Alexis De Vos
+QMDD and Spectral Transformation of Binary and Multiple-Valued Functions | D. Michael Miller; Mitchell A. Thornton
+Multi-rooted ZMTBDDs and the symbolic, quantitative verification of systems | Kai Lampka
+On the Use of Relation Algebra and the BDD-based Tool RelView in Formal Algorithm Development | Rudolf Berghammer
+Split Multi-terminal Binary Decision Diagrams | Ilya Levin; Osnat Keren
+A New Heuristic for DSOP Minimization | Anna Bernasconi; Valentina Ciriani; Fabrizio Luccio; Linda Pagli
+Minimization of Boolean Functions of Many Variables - Iterative Algorithm | Arkadij Zakrevskij; Nikolaj Toropov
+Small but Nasty Logic Synthesis Examples | Petr Fišer; Jan Schmidt
+Elements of Differential and Integral Calculus in Finite Fields | Wolf-Michael Wendler
+Fully-parallel linear error block coding and decoding - a Boolean approach | Hermann Meuth; Katrin Tschirpke
+Evolutionary distributed test generation methods for digital circuits | Yu. A. Skobtsov; V. Yu. Skobtsov; D. E. Ivanov
+Elementary Functions in Finite Fields | Wolf-Michael Wendler
+Logical Foundations of Four Valued Bit Code (4VBC) | Garry Goodwin; Colin James

@@ -154,8 +154,9 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
   const MULTI = CONFS.length > 1;
   const cOf = x => CONFS[x.c || 0];
   const Ed = M.edition_word || "workshop", Eds = Ed.charAt(0).toUpperCase() + Ed.slice(1) + "s";
+  const AT = MULTI ? "these conferences" : M.short;     // "at IWLS", or "at these conferences"
   const T = {
-    en: { title: `${M.short} Authors Atlas`, find: "Find an author or a paper…", years: "Years", color: "Colour",
+    en: { title: MULTI ? M.name : `${M.short} Authors Atlas`, find: "Find an author or a paper…", years: "Years", color: "Colour",
           big: "only the largest group", solo: "hide authors without co-authors",
           group: "group", first: MULTI ? "first year" : `first ${M.short}`, conf: "confidence", cfr: "conference",
           stats: (a, p, s, k) => `${a} people · ${p} papers${k ? ` + ${k} talks` : ""} · ${s} ${Ed}s · click a circle`,
@@ -166,17 +167,17 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
           role: { moderator: "panel moderator", organizer: "panel organizer", chair: "session chair" },
           papersShort: "papers", talksShort: "talks",
           talksNote: M.talks_note,
-          person: "author", participant: "participant", papers: `${M.short} papers`, back: "Only this author and the co-authors are bright. Click an empty spot, press Esc or ⌂ to see everyone again.", coauthors: "Co-authors", also: "Also written as",
+          person: "author", participant: "participant", papers: MULTI ? "Papers" : `${M.short} papers`, back: "Only this author and the co-authors are bright. Click an empty spot, press Esc or ⌂ to see everyone again.", coauthors: "Co-authors", also: "Also written as",
           sure: { high: "sure", medium: "check", low: "unsure" }, why: "How sure",
           whyText: {},
           intro: M.intro,
           gaps: M.gaps,
           about: "How it is made, the data files and how to correct a name: ",
           kAuthors: "authors", kPapers: "papers", kLinks: "co-author links", kGroups: "separate groups", kBig: "in the largest group", kSym: `${Ed}s with data`,
-          top: `Most ${M.short} papers`, topCo: "Most co-authors", sym: Eds, n: "No.", year: "Year", place: "Place", np: "Papers", cn: "Conf.", inConf: "Took part in",
+          top: MULTI ? "Most papers" : `Most ${M.short} papers`, topCo: "Most co-authors", sym: Eds, n: "No.", year: "Year", place: "Place", np: "Papers", cn: "Conf.", inConf: "Took part in",
           missing: "programme not found yet", upcoming: "upcoming", matches: "Matches",
           legendConf: ["sure", "check (short spelling or speaker only)", "unsure"], legendGroup: ["largest group", "2nd", "3rd", "4th", "5th", "6th", "other"],
-          group_of: (r, n) => r < 0 ? `spoke or chaired a session at ${M.short}, no paper` : r === 0 ? `In the largest group: ${n} people linked by chains of co-authors (a co-author of a co-author, and so on)` : (n === 1 ? `No co-authors at ${M.short}` : `In group no. ${r + 1}: ${n} people linked by chains of co-authors`) },
+          group_of: (r, n) => r < 0 ? `spoke or chaired a session at ${AT}, no paper` : r === 0 ? `In the largest group: ${n} people linked by chains of co-authors (a co-author of a co-author, and so on)` : (n === 1 ? `No co-authors at ${AT}` : `In group no. ${r + 1}: ${n} people linked by chains of co-authors`) },
   };
   const lang = "en";
   const t = () => T[lang];

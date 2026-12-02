@@ -11,13 +11,13 @@ intro: >-
   International Workshop on Boolean Problems (IWSBP), held every two years since 1994: in Freiberg
   (Saxony) until 2016 and in Bremen since 2018. A line joins two people who wrote a paper together;
   a thicker line means more joint papers. Circles that touch nothing are authors who wrote alone at IWSBP.
-  The data come from the programme pages of IWSBP 2018 to 2026 at the University of Bremen and, for
-  1998 to 2016, from the tables of contents of the printed proceedings, scanned by the German National
-  Library and by TIB Hannover.
+  The data come from the programme pages of IWSBP 2018 to 2026 at the University of Bremen; from copies
+  of the old workshop pages of TU Freiberg kept by the Internet Archive (1994, 1996, 2006, 2008, 2012);
+  and from the tables of contents of the printed proceedings, scanned by the German National Library and
+  by TIB Hannover (1998 to 2004, 2010, 2014, 2016).
 gaps: >-
-  Not complete yet: no programme found for IWSBP 1994, 1996, 2006, 2008 and 2012; for 1998 to 2016 only
-  the papers of the proceedings are known (no keynotes, sessions or chairs), and before 2010 names are
-  printed with initials only.
+  Not complete yet: before 2018 keynotes, sessions and chairs are mostly unknown (the sources list only
+  the papers), and until 2010 many names are printed with initials only.
 talks_note: >-
   Besides papers, the IWSBP programme has keynotes and other talks, and from 2020 it names the chair
   of every session. They are shown with a label and counted apart; turn them off with the box

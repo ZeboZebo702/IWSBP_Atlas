@@ -1,0 +1,24 @@
+# IWSBP 2006 (7th)
+# source: https://web.archive.org/web/20160827221800/http://www.informatik.tu-freiberg.de/prof2/ws_bp7/program_7.html
+#   (archived copy of the workshop's own programme page at TU Freiberg; read 2026-12-02)
+# GAP: the page gives the talks in order, with no sessions, chairs or keynotes.
+# Page typo "Stanislav Stankovi´c" -> Stanković; footnote numbers after names left out.
+Combinatorial Methods of Solving Boolean Problems | Arkadij Zakrevskij
+Fourier Representations of Switching Functions for Circuit Design | Radomir S. Stanković; Jaakko Astola
+Adjacency Graph of the SNF as Source of Information | Bernd Steinbach
+Boolean Representation of Relationships Between Elements of a Software Model | Christina Dorotska; Bernd Steinbach
+Abstract complex Numbers and Matrices | Wolf-Michael Wendler
+A Multi-Processor Approach to SAT-Problems | Christian Posthoff; Bernd Steinbach
+Reusing Learned Information in SAT-based ATPG | Görschwin Fey; Tim Warode; Rolf Drechsler
+XSLT based method for automatic generation of a graphical representation of a decision diagram represented using XML | Stanislav Stanković; Jaakko Astola
+Reduction of the Number of Paths in Binary Decision Diagrams by Linear Transformation of Variables | Osnat Keren; Ilya Levin; Radomir S. Stanković
+Group theory for reversible logic | Alexis De Vos; Yvan Van Rentergem
+Elements of Quantum Mechanics in Finite Fields | Wolf-Michael Wendler
+Output Grouping Method Based on a Similarity of Boolean Functions | Petr Fišer; Pavel Kubalík; Hana Kubátová
+Interconnect Analysis of Spatial Decomposition of Boolean Functions for Predictable Nanotechnologies | Svetlana N. Yanushkevich; Bernd Steinbach; Vlad P. Shmerko
+FPGA Implementation of Boolean Neural Networks using UML | Roman Kohut; Bernd Steinbach; Dominik Fröhlich
+Concurrent Decomposition of Multiterminal BDDs | Ilya Levin; Osnat Keren; Vladimir Ostrovsky; George Kolotov
+Linearization of Functions Represented as a Set of Disjoint Cubes at the Autocorrelation Domain | Osnat Keren; Ilya Levin; Radomir S. Stanković
+Decomposition of a Boolean Function Using the Generalized Compact Table | Yuri Pottosin; Eugeny Shestakov
+The Attractor Structure of Rule 60 Cellular Automata | Jan Schmidt
+Generalized Timed Alternating Finite Automata | Abdelaziz Fellah

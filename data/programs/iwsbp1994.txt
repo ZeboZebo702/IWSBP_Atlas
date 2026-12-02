@@ -1,0 +1,16 @@
+# IWSBP 1994 (1st, "1. Workshop Boolesche Probleme", one day, October 7, 1994)
+# source: https://web.archive.org/web/20081010202316/http://www.informatik.tu-freiberg.de/prof2/ws_bp1/abs.htm
+#   (archived copy of the list of talks ("Beiträge") of the workshop, TU Freiberg; read 2026-12-02)
+# GAP: the list has no sessions or chairs. Titles are in German or English, as printed.
+# Page typo "Dieter Bochmannn" -> Bochmann.
+Hochdimensionale Boolesche Probleme - eine Herausforderung für die Informatik | Bernd Steinbach
+Bearbeitung hochdimensionaler Boolescher Probleme auf Transputernetzen | Kay Hesse
+On the Computational Power of Ordered Kronecker Functional Decision Diagrams | R. Drechsler; M. Theobald; B. Becker; A. Sarabi; M.A. Perkowski
+Vergleich der Darstellungen einer Booleschen Funktion als TVL und ROBDD | Galina Kempe; Bernd Steinbach
+Zur Effizienz der Behandlung Boolescher Probleme mit Ternärbäumen | Renatus Rohde; Rainer R. Barthel
+Zur Modellierung ereignisdiskreter Systeme mit dem Booleschen Differentialkalkül | Dieter Bochmann
+Ereignisdiskrete Modellierung verfahrenstechnischer Anlagen mit Hilfe des Booleschen Differentialkalküls | E. Klein; R. Scheuring; M. Groebel; H. Wehlan
+Boolean Matching with Q-Transformation | Lê Trung Quôc
+Ein neues Zeitmodell zur Lösung des false-path-Problems innerhalb der Timing Verifikation | Torsten Schleinig; Dietmar Müller
+Systematischer Entwurf paralleler, digitaler Systeme | Volker Zerbe
+A-Dekomposition und ihre Anwendung bei der Synthese mehrstufiger Schaltungen | Lê Trung Quôc

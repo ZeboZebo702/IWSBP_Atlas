@@ -29,6 +29,12 @@ same:
   - ids: [name:christian-posthoff, name:ch-posthoff]
     confidence: high
     evidence: "Ch. Posthoff (2000, 2002) writes with B. Steinbach on Boolean equations and SAT, like Christian Posthoff in every later year"
+  - ids: [name:yuri-pottosin, name:yu-v-pottosin, name:y-pottosin]
+    confidence: high
+    evidence: "Yuri (Yu. V.) Pottosin of the United Institute of Informatics Problems, Minsk: decomposition of Boolean function systems with E. Shestakov in 2000, 2002, 2004 and 2006"
+  - ids: [name:christina-dorotska, name:ch-dorotska]
+    confidence: high
+    evidence: "Ch. Dorotska (2000-2004) and Christina Dorotska (2006) write with B. Steinbach at TU Freiberg on ternary vectors and software models"
 
 info:
   - id: name:gorschwin-fey

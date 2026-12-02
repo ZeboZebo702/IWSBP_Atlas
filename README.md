@@ -17,12 +17,12 @@ Type a name or a word of a title in the search box.
 
 | | |
 |---|---|
-| Workshops with a programme | 12 of 17 (IWSBP 1994 to 2026) |
-| Papers | 229 |
-| Keynotes and other talks | 12 |
-| Authors of papers | 249 |
-| Speakers and session chairs without a paper | 14 |
-| Co-author links | 375 |
+| Workshops with a programme | 17 of 17 (IWSBP 1994 to 2026) |
+| Papers | 330 |
+| Keynotes, invited and other talks | 14 |
+| Authors of papers | 308 |
+| Speakers and session chairs without a paper | 15 |
+| Co-author links | 482 |
 
 The exact numbers of the current build are in [`data/stats.json`](data/stats.json).
 
@@ -31,10 +31,12 @@ The exact numbers of the current build are in [`data/stats.json`](data/stats.jso
 Only from **public pages**:
 - IWSBP 2018-2026: the programme pages of the workshop at the University of Bremen
   (https://www.informatik.uni-bremen.de/iwsbp/);
-- IWSBP 1998-2016: the tables of contents of the printed proceedings ("Boolean Problems",
-  edited by Bernd Steinbach, Freiberg University of Mining and Technology), scanned by the
-  German National Library (d-nb.info) and by TIB Hannover (gbv.de). The old web pages of these
-  workshops at TU Freiberg are no longer online.
+- IWSBP 1994, 1996, 2006, 2008, 2012: the old pages of the workshop at TU Freiberg
+  (informatik.tu-freiberg.de/prof2/ws_bp<n>/), which are no longer online, read in the copies
+  kept by the Internet Archive (web.archive.org);
+- IWSBP 1998, 2000, 2002, 2004, 2010, 2014, 2016: the tables of contents of the printed proceedings
+  ("Boolean Problems", edited by Bernd Steinbach, Freiberg University of Mining and Technology),
+  scanned by the German National Library (d-nb.info) and by TIB Hannover (gbv.de).
 
 Each programme was copied by hand into a small text file in [`data/programs/`](data/programs/);
 the first lines of every file say which page it was copied from, when, and which typos
@@ -43,10 +45,8 @@ Dates and places of the workshops are in [`data/workshops.yaml`](data/workshops.
 
 ## What is missing
 
-- **IWSBP 1994 and 1996** (the first two, German "Workshop Boolesche Probleme"): no list of papers found.
-- **IWSBP 2006, 2008, 2012**: the proceedings exist, but no table of contents was found online.
-- **IWSBP 1998-2016**: only the papers of the proceedings are known; keynotes, sessions and
-  chairs are not. Until 2010 names are printed with initials only ("B. Steinbach").
+- **IWSBP 1994-2016**: the sources list the papers only; keynotes, sessions and chairs are mostly
+  unknown. The 2012 list is the *preliminary* programme. Until 2010 many names are printed with initials only.
 - **IWSBP 2018**: the programme names no session chairs and no keynote titles.
 - Affiliations are not recorded.
 

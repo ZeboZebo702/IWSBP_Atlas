@@ -1,0 +1,29 @@
+# IWSBP 1996 (2nd, "2. Workshop Boolesche Probleme", September 19-20, 1996)
+# source: https://web.archive.org/web/20160719193702/http://www.informatik.tu-freiberg.de/prof2/ws_bp2/abs_de.html
+#   (archived copy of the list of talks of the workshop, TU Freiberg; read 2026-12-02)
+# GAP: sessions are numbered, with no titles and no chairs. Titles are in German or English, as printed.
+# Titles of persons ("Prof. Dr.-Ing.") left out. Page typos: "Learnd" -> Learned,
+#   "selbstsynchonisierender" -> selbstsynchronisierender.
+@session Session 1 |
+Ein graphischer Editor zur Beschreibung von komplexen Steuerwerken | Bernd Stöhr; R. Preußmann
+Minimization of Networks with Complex Gates | C. Files; M. Perkowski; A. Reis; M. Robert; D. Auvergne
+Hasarduntersuchung selbstsynchronisierender Grundelemente mit Hilfe des Booleschen Differentialkalküls | R. Richter; H.-J. Brand; D. Müller
+@session Session 2 |
+Entwurf großer digitaler Schaltungen unter Nutzung von funktionellen und strukturellen Eigenschaften | Bernd Steinbach; K. Hesse
+Synthese vollständig testbarer, großer, partitionierter, kombinatorischer Schaltungen | Bernd Steinbach; Z. Zhang
+Eignung eines Phasenlisten-Tupels als Datenmodell für eine Boolesche Funktion | G. Kempe
+@session Session 3 |
+Über einige neue Operationen des Booleschen Differentialkalküls | D. Bochmann
+Operationen des Booleschen Differentialkalküls auf BDDs | R. Rohde; R. Barthel
+Looking for shortest solutions of systems of linear logical equations: theory and applications in logic design | A. D. Zakrevskij
+@session Session 4 |
+Manipulation Algorithms for K*BMDs | R. Drechsler; S. Ruppertz
+Prototyping of Learned (Fuzzy) Logic Structures Using (Fuzzy) Logic Equations | Ch. Posthoff
+Lastausgleich in unvollständigen Hypercubes | K. Hesse
+@session Session 5 |
+Verifikation von Programmen unter Nutzung von Bibliotheken zur Lösung Boolescher Gleichungen | C. Lang
+Anwendung Boolescher Gleichungen in der Wissensverarbeitung | B. Stiefel
+Methoden und Werkzeuge für Pseudo-Boolesche Probleme | A. Bockmayr; P. Barth; T. Kasper
+@session Session 6 |
+Timing Verifikation unter Nutzung der Booleschen und zeitlichen Ableitung | T. Schleinig; D. Müller
+Analogues of Boolean Differences and Differentials in Arithmetical Logic | S. N. Yanushkevich

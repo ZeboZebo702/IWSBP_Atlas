@@ -10,18 +10,19 @@
 #
 # IWSBP 1-12 (1994-2016) were organised by Bernd Steinbach at the Freiberg University of Mining and
 # Technology; the first two were German workshops ("Workshop Boolesche Probleme"). Their web pages
-# (informatik.tu-freiberg.de/prof2/ws_bp<n>/) are gone. Since 2018 the workshop is at the University of Bremen.
+# (informatik.tu-freiberg.de/prof2/ws_bp<n>/) are gone; copies kept by the Internet Archive (web.archive.org)
+# give the talks of 1994, 1996, 2006, 2008 and 2012. Since 2018 the workshop is at the University of Bremen.
 
-- {n: 1,  year: 1994, dates: "", place: "Freiberg, Germany", web: "", program: "", checked: false}
-- {n: 2,  year: 1996, dates: "", place: "Freiberg, Germany", web: "", program: "", checked: false}
+- {n: 1,  year: 1994, dates: "October 7, 1994", place: "Freiberg, Germany", web: "https://web.archive.org/web/2008/http://www.informatik.tu-freiberg.de/prof2/ws_bp1/INDEX.HTM", program: iwsbp1994.txt, checked: true}
+- {n: 2,  year: 1996, dates: "September 19-20, 1996", place: "Freiberg, Germany", web: "https://web.archive.org/web/2016/http://www.informatik.tu-freiberg.de/prof2/ws_bp2/ws_bp2de.html", program: iwsbp1996.txt, checked: true}
 - {n: 3,  year: 1998, dates: "September 17-18, 1998", place: "Freiberg, Germany", web: "http://www.gbv.de/dms/tib-ub-hannover/250622602.pdf", program: iwsbp1998.txt, checked: true}
 - {n: 4,  year: 2000, dates: "September 21-22, 2000", place: "Freiberg, Germany", web: "https://d-nb.info/95976402X/04", program: iwsbp2000.txt, checked: true}
 - {n: 5,  year: 2002, dates: "September 19-20, 2002", place: "Freiberg, Germany", web: "https://d-nb.info/965199673/04", program: iwsbp2002.txt, checked: true}
 - {n: 6,  year: 2004, dates: "September 23-24, 2004", place: "Freiberg, Germany", web: "https://d-nb.info/972697578/04", program: iwsbp2004.txt, checked: true}
-- {n: 7,  year: 2006, dates: "September 21-22, 2006", place: "Freiberg, Germany", web: "https://d-nb.info/981877249", program: "", checked: true}
-- {n: 8,  year: 2008, dates: "September 18-19, 2008", place: "Freiberg, Germany", web: "https://d-nb.info/990743217", program: "", checked: true}
+- {n: 7,  year: 2006, dates: "September 21-22, 2006", place: "Freiberg, Germany", web: "https://web.archive.org/web/2016/http://www.informatik.tu-freiberg.de/prof2/ws_bp7/program_7.html", program: iwsbp2006.txt, checked: true}
+- {n: 8,  year: 2008, dates: "September 18-19, 2008", place: "Freiberg, Germany", web: "https://web.archive.org/web/2009/http://www.informatik.tu-freiberg.de/prof2/ws_bp8/presentationen/abstracts.html", program: iwsbp2008.txt, checked: true}
 - {n: 9,  year: 2010, dates: "September 16-17, 2010", place: "Freiberg, Germany", web: "http://www.gbv.de/dms/tib-ub-hannover/639431860.pdf", program: iwsbp2010.txt, checked: true}
-- {n: 10, year: 2012, dates: "", place: "Freiberg, Germany", web: "", program: "", checked: false}
+- {n: 10, year: 2012, dates: "September 19-21, 2012", place: "Freiberg, Germany", web: "https://web.archive.org/web/2016/http://www.informatik.tu-freiberg.de/prof2/ws_bp10/index.html", program: iwsbp2012.txt, checked: true}
 - {n: 11, year: 2014, dates: "September 17-19, 2014", place: "Freiberg, Germany", web: "https://d-nb.info/1063207460/04", program: iwsbp2014.txt, checked: true}
 - {n: 12, year: 2016, dates: "September 22-23, 2016", place: "Freiberg, Germany", web: "https://d-nb.info/1118628713/04", program: iwsbp2016.txt, checked: true}
 - {n: 13, year: 2018, dates: "September 19-21, 2018", place: "Bremen, Germany", web: "https://www.informatik.uni-bremen.de/iwsbp/2018/", program: iwsbp2018.txt, checked: true}
