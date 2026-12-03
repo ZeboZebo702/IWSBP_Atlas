@@ -15,6 +15,9 @@ intro: >-
   of the old workshop pages of TU Freiberg kept by the Internet Archive (1994, 1996, 2006, 2008, 2012);
   and from the tables of contents of the printed proceedings, scanned by the German National Library and
   by TIB Hannover (1998 to 2004, 2010, 2014, 2016).
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
 gaps: >-
   Not complete yet: before 2018 keynotes, sessions and chairs are mostly unknown (the sources list only
   the papers), and until 2010 many names are printed with initials only.
