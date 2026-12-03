@@ -62,7 +62,7 @@ IWSBP papers are not listed in dblp, so a person is found **by the name as print
 3. Cases that a computer cannot decide were checked by hand (co-authors, topic, university)
    and written in [`data/people.yaml`](data/people.yaml) with the evidence:
    `same` joins spellings ("Görschwin Fey" = "Goerschwin Fey"), `different` keeps them apart.
-4. What may still need a look is listed in [`data/name-review.md`](data/name-review.md).
+4. Names that may still need a look are written by the build to `data/name-review.md`, a working list kept out of this repository.
 
 Every person has a label **"How sure"**:
 - **sure**: one spelling, or short and long spellings that share co-authors, or checked by hand;
