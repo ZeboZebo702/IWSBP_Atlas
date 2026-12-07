@@ -50,21 +50,21 @@ edition,year,kind,title,people,session,programme
 3,1998,paper,Minimization of Sum of Continuous-Input And/Or Implicant Expressions for Data Mining Applications,Marek Perkowski; L. Jóźwiak; C. Files,,iwsbp1998.txt
 3,1998,paper,KTS - a Software Tool for Education in the Subject Logic Design in Vietnam,Pan Nguyen Thuy; Bernd Steinbach,,iwsbp1998.txt
 4,2000,paper,Boolean problems that have real application in CAD for digital systems,M. Fujita,,iwsbp2000.txt
-4,2000,paper,Implicit Algorithms for Multi-Valued Input Support Minimization,A. Mishchenko; C. Files; Marek Perkowski; Bernd Steinbach; Christina Dorotska,,iwsbp2000.txt
+4,2000,paper,Implicit Algorithms for Multi-Valued Input Support Minimization,A. Mishchenko; C. Files; Marek Perkowski; Bernd Steinbach; Ch. Dorotska,,iwsbp2000.txt
 4,2000,paper,Reducing Large Systems of Boolean Equations,Arkadij Zakrevskij; I. Vasilkova,,iwsbp2000.txt
 4,2000,paper,SAT Problems - Recent Findings,Christian Posthoff; A. Mohais,,iwsbp2000.txt
 4,2000,paper,Elements of Linear Binary System Theory,Wolf-Michael Wendler,,iwsbp2000.txt
-4,2000,paper,Boolean Representations for Functions in Fibonacci Interconnection Topologies,Radomir S. Stanković; Milena Stanković; Jaakko T. Astola; K. Egiazarian,,iwsbp2000.txt
+4,2000,paper,Boolean Representations for Functions in Fibonacci Interconnection Topologies,Radomir S. Stanković; Milena Stanković; Jaakko Astola; K. Egiazarian,,iwsbp2000.txt
 4,2000,paper,The Solution of Permutation-Dependent Problems by Evolutionary Algorithms,A. Mohais; Christian Posthoff,,iwsbp2000.txt
 4,2000,paper,Operator Polynomial Expansions of Boolean Functions,A. I. Gaidukov; S. F. Vinokurov,,iwsbp2000.txt
 4,2000,paper,Methods for calculating autocorrelation coefficients,J. Rice; J. C. Muzio,,iwsbp2000.txt
 4,2000,paper,On Small-Depth Circuits,V. Tomashau,,iwsbp2000.txt
 4,2000,paper,An efficient learning procedure for multiple implication checks,Y. Novikov; E. Goldberg,,iwsbp2000.txt
 4,2000,paper,Efficient Minimization Method for Incompletely Defined Boolean Functions,Petr Fišer; J. Hlavička,,iwsbp2000.txt
-4,2000,paper,Haar Spectral Transform Decision Diagrams with Exact Algorithm for Minimization of the Number of Paths,Radomir S. Stanković; Milena Stanković; Jaakko T. Astola; K. Egiazarian,,iwsbp2000.txt
+4,2000,paper,Haar Spectral Transform Decision Diagrams with Exact Algorithm for Minimization of the Number of Paths,Radomir S. Stanković; Milena Stanković; Jaakko Astola; K. Egiazarian,,iwsbp2000.txt
 4,2000,paper,Boolean Differences and Discrete Dynamics,Dieter Bochmann,,iwsbp2000.txt
 4,2000,paper,State-of-the-Art of Logic Differential Calculus,Dieter Bochmann; Christian Posthoff; Vlad P. Shmerko; Svetlana N. Yanushkevich; Radomir S. Stanković; Z. Tošić,,iwsbp2000.txt
-4,2000,paper,Orthogonal Blockbuilding using ordered lists of Ternary vectors,Bernd Steinbach; Christina Dorotska,,iwsbp2000.txt
+4,2000,paper,Orthogonal Blockbuilding using ordered lists of Ternary vectors,Bernd Steinbach; Ch. Dorotska,,iwsbp2000.txt
 4,2000,paper,Decomposition of Systems of Completely Specified Boolean Functions Using Their Compact Table Representation,Yu.V. Pottosin; Eugeny Shestakov,,iwsbp2000.txt
 4,2000,paper,Boolean Algebraic Properties of Fault Behavior in Logic Circuits,Debesh K. Das; S. Chakraborty; Bhargab B. Bhattacharya,,iwsbp2000.txt
 4,2000,paper,"Parallel Automaton: Basic Model, Properties and Diagnostics",Bernd Steinbach; Arkadij Zakrevskij,,iwsbp2000.txt
@@ -77,12 +77,12 @@ edition,year,kind,title,people,session,programme
 5,2002,paper,Canonical Representations for Two-Valued Quantum Computing,A. N. Al-Rabadi; L. W. Casperson; Marek Perkowski; X. Song,,iwsbp2002.txt
 5,2002,paper,Automated Synthesis of Generalized Reversible Cascades using Genetic Algorithms,Martin Lukac; M. Pivtoraiko; A. Mishchenko; Marek Perkowski,,iwsbp2002.txt
 5,2002,paper,On Universality of Binary Reversible Logic Gates,Pawel Kerntopf,,iwsbp2002.txt
-5,2002,paper,Relationships between Logic derivatives and Ternary Decision Diagrams,Radomir S. Stanković; Jaakko T. Astola,,iwsbp2002.txt
+5,2002,paper,Relationships between Logic derivatives and Ternary Decision Diagrams,Radomir S. Stanković; Jaakko Astola,,iwsbp2002.txt
 5,2002,paper,Functions Implicitly Defined by Logic Equations - Unique Solutions,Christian Posthoff; Bernd Steinbach,,iwsbp2002.txt
 5,2002,paper,Reducing Search Trees to Accelerate Solving Large Systems of Boolean Equations,Arkadij Zakrevskij; I. Vasilkova,,iwsbp2002.txt
 5,2002,paper,Complexity of Boolean function decomposition,J. C. Bioch,,iwsbp2002.txt
 5,2002,paper,A Flexible Minimization and Partitioning Method,Petr Fišer; J. Hlavička,,iwsbp2002.txt
-5,2002,paper,Orthogonal Block Change & Block Building Using Ordered Lists of Ternary Vectors,Christina Dorotska; Bernd Steinbach,,iwsbp2002.txt
+5,2002,paper,Orthogonal Block Change & Block Building Using Ordered Lists of Ternary Vectors,Ch. Dorotska; Bernd Steinbach,,iwsbp2002.txt
 5,2002,paper,Generalized Shannon Expansion and Its Application for Multiplex Decomposition of Boolean Functions,Yu.V. Pottosin; Eugeny Shestakov; V. Tomashev,,iwsbp2002.txt
 5,2002,paper,FEL-Code: FSM Internal State Encoding Method,Hana Kubátová; M. Bečvář,,iwsbp2002.txt
 5,2002,paper,Minimization of sequent automata implementing concurrent control algorithms,Liudmila Cheremisinova,,iwsbp2002.txt
@@ -113,9 +113,9 @@ edition,year,kind,title,people,session,programme
 6,2004,paper,On Deterministic Timed Alternating Finite Automata,Abdelaziz Fellah,,iwsbp2004.txt
 6,2004,paper,Experimental Studies on Test Pattern Generation for BDD Circuits,J. Shi; Görschwin Fey; Rolf Drechsler,,iwsbp2004.txt
 6,2004,paper,Efficient Reprogrammable Architecture for Boolean Functions and Cellular Automata,H. Richter; Ch. Siemers,,iwsbp2004.txt
-6,2004,paper,Remarks on Symmetric Binary and Multiple-Valued Logic Functions,Radomir S. Stanković; Jaakko T. Astola; K. Egiazarian,,iwsbp2004.txt
+6,2004,paper,Remarks on Symmetric Binary and Multiple-Valued Logic Functions,Radomir S. Stanković; Jaakko Astola; K. Egiazarian,,iwsbp2004.txt
 6,2004,paper,Minimization of Multi-Valued Functions in Decomposition of a System of Completely Specified Boolean Functions,Yu.V. Pottosin; Eugeny Shestakov; D. Sadnikov,,iwsbp2004.txt
-6,2004,paper,Relation between Boolean functions and spreading sequences for MC-CDMA transmission,E. Pogossova; K. Egiazarian; Jaakko T. Astola,,iwsbp2004.txt
+6,2004,paper,Relation between Boolean functions and spreading sequences for MC-CDMA transmission,E. Pogossova; K. Egiazarian; Jaakko Astola,,iwsbp2004.txt
 6,2004,paper,Foundations of Hierarchical SAT-Solving,Y. Novikov; R. Brinkmann,,iwsbp2004.txt
 6,2004,paper,Jordan Normal Form of Boolean Matrices,Wolf-Michael Wendler,,iwsbp2004.txt
 6,2004,paper,Binary Maxwellian Equations,Wolf-Michael Wendler,,iwsbp2004.txt
@@ -127,18 +127,18 @@ edition,year,kind,title,people,session,programme
 6,2004,paper,A Novel Method for Minimization of Boolean Functions using Gray Code and development of a Parallel Algorithm,S. Verma; K. Permar,,iwsbp2004.txt
 6,2004,paper,Easy testable combinational circuit design,A. Matrosova; S. Ostanin; V. Andreeva,,iwsbp2004.txt
 6,2004,paper,Simple folding of array-based VLSI structures,Liudmila Cheremisinova,,iwsbp2004.txt
-6,2004,paper,Generation of test case templates using the Boolean representation of software model,Christina Dorotska,,iwsbp2004.txt
+6,2004,paper,Generation of test case templates using the Boolean representation of software model,Ch. Dorotska,,iwsbp2004.txt
 6,2004,paper,Strengthening Semantic-tree Method in evaluating QBFs,M. GhasemZadeh; V. Klotz; Ch. Meinel,,iwsbp2004.txt
-6,2004,paper,Variable Ordering in SBDD Considering Function in Spectral Domain,Milena Stanković; Jaakko T. Astola; K. Egiazarian,,iwsbp2004.txt
+6,2004,paper,Variable Ordering in SBDD Considering Function in Spectral Domain,Milena Stanković; Jaakko Astola; K. Egiazarian,,iwsbp2004.txt
 6,2004,paper,Structurally synthesized binary decision diagrams,A. Jutman; A. Peder; J. Raik; M. Tombak; Raimund Ubar,,iwsbp2004.txt
 7,2006,paper,Combinatorial Methods of Solving Boolean Problems,Arkadij Zakrevskij,,iwsbp2006.txt
-7,2006,paper,Fourier Representations of Switching Functions for Circuit Design,Radomir S. Stanković; Jaakko T. Astola,,iwsbp2006.txt
+7,2006,paper,Fourier Representations of Switching Functions for Circuit Design,Radomir S. Stanković; Jaakko Astola,,iwsbp2006.txt
 7,2006,paper,Adjacency Graph of the SNF as Source of Information,Bernd Steinbach,,iwsbp2006.txt
-7,2006,paper,Boolean Representation of Relationships Between Elements of a Software Model,Christina Dorotska; Bernd Steinbach,,iwsbp2006.txt
+7,2006,paper,Boolean Representation of Relationships Between Elements of a Software Model,Ch. Dorotska; Bernd Steinbach,,iwsbp2006.txt
 7,2006,paper,Abstract complex Numbers and Matrices,Wolf-Michael Wendler,,iwsbp2006.txt
 7,2006,paper,A Multi-Processor Approach to SAT-Problems,Christian Posthoff; Bernd Steinbach,,iwsbp2006.txt
 7,2006,paper,Reusing Learned Information in SAT-based ATPG,Görschwin Fey; Tim Warode; Rolf Drechsler,,iwsbp2006.txt
-7,2006,paper,XSLT based method for automatic generation of a graphical representation of a decision diagram represented using XML,Stanislav Stanković; Jaakko T. Astola,,iwsbp2006.txt
+7,2006,paper,XSLT based method for automatic generation of a graphical representation of a decision diagram represented using XML,Stanislav Stanković; Jaakko Astola,,iwsbp2006.txt
 7,2006,paper,Reduction of the Number of Paths in Binary Decision Diagrams by Linear Transformation of Variables,Osnat Keren; Ilya Levin; Radomir S. Stanković,,iwsbp2006.txt
 7,2006,paper,Group theory for reversible logic,Alexis De Vos; Yvan Van Rentergem,,iwsbp2006.txt
 7,2006,paper,Elements of Quantum Mechanics in Finite Fields,Wolf-Michael Wendler,,iwsbp2006.txt
@@ -161,7 +161,7 @@ edition,year,kind,title,people,session,programme
 8,2008,paper,A Note on Complex Numbers in Finite Fields,Wolf-Michael Wendler,,iwsbp2008.txt
 8,2008,paper,Geometry in Finite Fields: Conics and Spheres,Wolf-Michael Wendler,,iwsbp2008.txt
 8,2008,paper,BoolTool: A Tool for Manipulation of Boolean Functions,Petr Fišer; David Toman,,iwsbp2008.txt
-8,2008,paper,Former and Recent Work in Classification of Switching Functions,Radomir S. Stanković; Jaakko T. Astola; Bernd Steinbach,,iwsbp2008.txt
+8,2008,paper,Former and Recent Work in Classification of Switching Functions,Radomir S. Stanković; Jaakko Astola; Bernd Steinbach,,iwsbp2008.txt
 8,2008,paper,The Shape of the SNF as a Source of Information,Bernd Steinbach; Alexis De Vos,,iwsbp2008.txt
 8,2008,paper,QMDD and Spectral Transformation of Binary and Multiple-Valued Functions,D. Michael Miller; Mitchell A. Thornton,,iwsbp2008.txt
 8,2008,paper,"Multi-rooted ZMTBDDs and the symbolic, quantitative verification of systems",Kai Lampka,,iwsbp2008.txt
@@ -176,7 +176,7 @@ edition,year,kind,title,people,session,programme
 8,2008,paper,Elementary Functions in Finite Fields,Wolf-Michael Wendler,,iwsbp2008.txt
 8,2008,paper,Logical Foundations of Four Valued Bit Code (4VBC),Garry Goodwin; Colin James,,iwsbp2008.txt
 9,2010,paper,Bent Function Discovery by Reconfigurable Computer,Jon T. Butler,,iwsbp2010.txt
-9,2010,paper,Representations of Boolean Functions in Redundant Bases,Radomir S. Stanković; Jaakko T. Astola; Helena Astola,,iwsbp2010.txt
+9,2010,paper,Representations of Boolean Functions in Redundant Bases,Radomir S. Stanković; Jaakko Astola; Helena Astola,,iwsbp2010.txt
 9,2010,paper,New Results for Sets of Boolean Functions,Bernd Steinbach; Christian Posthoff,,iwsbp2010.txt
 9,2010,paper,New Results Based on Boolean Models,Bernd Steinbach; Christian Posthoff,,iwsbp2010.txt
 9,2010,paper,Improving the NCV Realization of Multiple Control Toffoli Gates,D. Michael Miller; Zahra Sasanian,,iwsbp2010.txt
@@ -197,7 +197,7 @@ edition,year,kind,title,people,session,programme
 9,2010,paper,New Ways of Generating Large Realistic Benchmarks for Testing Synthesis Tools,Petr Fišer; Jan Schmidt,,iwsbp2010.txt
 9,2010,paper,A SOP Minimizer for Logic Functions Described by Many Product Terms Based on Ternary Trees,David Toman; Petr Fišer,,iwsbp2010.txt
 9,2010,paper,Walsh Functions in Rectangular Wave Frequency Multiplication,Edward Hrynkiewicz,,iwsbp2010.txt
-9,2010,paper,Representation of Bent Functions Using Walsh Decision Diagrams,Stanislav Stanković; Milena Stanković; Radomir S. Stanković; Jaakko T. Astola,,iwsbp2010.txt
+9,2010,paper,Representation of Bent Functions Using Walsh Decision Diagrams,Stanislav Stanković; Milena Stanković; Radomir S. Stanković; Jaakko Astola,,iwsbp2010.txt
 9,2010,paper,More on Complex Numbers in Finite Fields,Wolf-Michael Wendler,,iwsbp2010.txt
 9,2010,paper,Clifford Algebras in Finite Fields and their Application to Dirac's Equation,Wolf-Michael Wendler,,iwsbp2010.txt
 9,2010,paper,"Algebraic, Geometric and Analytic Properties of Complex Transcendental Functions in Finite Fields",Wolf-Michael Wendler,,iwsbp2010.txt
@@ -206,17 +206,17 @@ edition,year,kind,title,people,session,programme
 10,2012,paper,Functional Testing of Boolean Systems with Unknown Functionality,Ariel Burg; Osnat Keren; Ilya Levin,,iwsbp2012.txt
 10,2012,paper,Constraint Don't cares for Optimizing Designs for Concurrent Checking by 1-out-of-3 Codes,Debesh K. Das; Subhrajit Sinha Roy; A. Dmitiriev; A. Morozov; Michael Gössel,,iwsbp2012.txt
 10,2012,paper,Utilization of BBDs for Test-Case-Specifications of GUI-Applications,Jessica Schiffmann; Bernd Steinbach,,iwsbp2012.txt
-10,2012,paper,Remarks on Beads and Shapes of Decision Diagrams for the Representation of Discrete Functions,Stanislav Stanković; Jaakko T. Astola; Radomir S. Stanković,,iwsbp2012.txt
+10,2012,paper,Remarks on Beads and Shapes of Decision Diagrams for the Representation of Discrete Functions,Stanislav Stanković; Jaakko Astola; Radomir S. Stanković,,iwsbp2012.txt
 10,2012,paper,Compact OBDDs for 2D-Reducible Functions,Anna Bernasconi; Valentina Ciriani; Lorenzo Lago,,iwsbp2012.txt
 10,2012,paper,Conditions of SM-Coverability of Petri Nets,Andrei Karatkevich,,iwsbp2012.txt
 10,2012,paper,Solving transition conflicts in hierarchical controllers by means of function predicates,Grzegorz Łabiak,,iwsbp2012.txt
 10,2012,paper,Design of Moore FSM with decomposition of block of input memory functions,Larysa Titarenko; Alexander Barkalov; Olena Hebda,,iwsbp2012.txt
-10,2012,paper,Polynomial Factoring of Elementary Symmetric Boolean Functions,Valery P. Suprun; Danila A. Gorodecky,,iwsbp2012.txt
+10,2012,paper,Polynomial Factoring of Elementary Symmetric Boolean Functions,Valery P. Suprun; Danila Gorodecky,,iwsbp2012.txt
 10,2012,invited,A Tutorial on Low-Power Design Techniques for State-of-the-Art CMOS Technologies,Vincent C. Gaudet,,iwsbp2012.txt
 10,2012,paper,On Using Permutation of Variables to Improve the Iterative Power of Resynthesis,Petr Fišer; Jan Schmidt,,iwsbp2012.txt
 10,2012,paper,A Difficult Synthesis Example Or a Badly Represented One?,Petr Fišer; Jan Schmidt,,iwsbp2012.txt
 10,2012,paper,Weighted Don't Cares,Valentina Ciriani; Anna Bernasconi; Petr Fišer; Gabriella Trucco,,iwsbp2012.txt
-10,2012,paper,On double gates for reversible computing circuits,Claudio Moraga; Fatima Zohra Hadjam,,iwsbp2012.txt
+10,2012,paper,On double gates for reversible computing circuits,Claudio Moraga; Fatima Hadjam,,iwsbp2012.txt
 10,2012,paper,Towards Embedding of Large Functions for Reversible Logic,Mathias Soeken; Robert Wille; Laura Tague; D. Michael Miller; Rolf Drechsler,,iwsbp2012.txt
 10,2012,paper,A Graph-theoretical Reduction Technique for Prime Implicant Tables,Michael Lindig; Thomas Klotz; Bernd Straube,,iwsbp2012.txt
 10,2012,paper,Search Space Restriction for Maximal Rectangle-Free Grids,Bernd Steinbach; Christian Posthoff,,iwsbp2012.txt
@@ -242,7 +242,7 @@ edition,year,kind,title,people,session,programme
 11,2014,paper,XBOOLE-CUDA Fast Boolean Operations on the GPU,Bernd Steinbach; Matthias Werner,,iwsbp2014.txt
 11,2014,paper,Remarks on Efficient Computing of the Gibbs Dyadic Derivatives,Radomir S. Stanković; Dušan Gajić; Suzana Stojković; Miloš Radmanović,,iwsbp2014.txt
 11,2014,paper,HEPGAME and the Simplification of Expressions,Ben Ruijl; Jos Vermaseren; Aske Plaat; Jaap van den Herik,,iwsbp2014.txt
-11,2014,paper,Symbolic Calculations in Reversible CNQ Sub-Circuits,Claudio Moraga; Fatima Zohra Hadjam,,iwsbp2014.txt
+11,2014,paper,Symbolic Calculations in Reversible CNQ Sub-Circuits,Claudio Moraga; Fatima Hadjam,,iwsbp2014.txt
 11,2014,paper,Gate Count Minimal Reversible Circuits for Two Infinite Sequences of Self-Inverse Functions,Jerzy Jegier; Pawel Kerntopf,,iwsbp2014.txt
 11,2014,paper,A framework for reversible circuit complexity,Mathias Soeken; Nabila Abdessaied; Rolf Drechsler,,iwsbp2014.txt
 11,2014,paper,The synthesis of a quantum circuit,Alexis De Vos; Stijn De Baerdemacker,,iwsbp2014.txt
@@ -253,18 +253,18 @@ edition,year,kind,title,people,session,programme
 11,2014,paper,On Regular Expression Matching Methods for Fast Network Intrusion Detection Systems with High Maintainability,Shinobu Nagayama; Shin'ichi Wakabayashi,,iwsbp2014.txt
 11,2014,paper,Applications of Boolean Functions in Cryptography,Chunhui Wu; Bernd Steinbach,,iwsbp2014.txt
 11,2014,paper,A Fault Attack and DPA Resistant Deterministic Random Number Generator,E. Böhl,,iwsbp2014.txt
-11,2014,paper,Combinatorial Method of Polynomial Expansion of Symmetric Boolean Functions,Danila A. Gorodecky,,iwsbp2014.txt
+11,2014,paper,Combinatorial Method of Polynomial Expansion of Symmetric Boolean Functions,Danila Gorodecky,,iwsbp2014.txt
 11,2014,paper,A Novel Algorithm for Interconnect-aware Two-level Optimization of Multi-output SOP functions,Paramik Dasgupta; Parthasarathi Dasgupta; Debesh K. Das,,iwsbp2014.txt
 11,2014,paper,On the Theory of Complex Functions in Finite Fields,Wolf-Michael Wendler,,iwsbp2014.txt
 11,2014,paper,Elementary Differential Geometry in Finite Fields,Wolf-Michael Wendler,,iwsbp2014.txt
 12,2016,paper,Graph Based Template Matching for Reversible Logic Synthesis,Gerhard W. Dueck,,iwsbp2016.txt
 12,2016,paper,Procedure for FDD-based reversible synthesis by levels,Suzana Stojković; Milena Stanković; Claudio Moraga; Radomir S. Stanković,,iwsbp2016.txt
-12,2016,paper,Distributed RIMEP2: a Comparative Study between a Hierarchical Model and the Islands Model in the context of reversible circuits design,Fatima Zohra Hadjam; Claudio Moraga,,iwsbp2016.txt
+12,2016,paper,Distributed RIMEP2: a Comparative Study between a Hierarchical Model and the Islands Model in the context of reversible circuits design,Fatima Hadjam; Claudio Moraga,,iwsbp2016.txt
 12,2016,paper,Towards Classification of Reversible Functions with Homogeneous Component Functions,Pawel Kerntopf; Claudio Moraga; Krzysztof Podlaski; Radomir S. Stanković,,iwsbp2016.txt
 12,2016,paper,The CfF logic gates derived from CfNOT gates,Martin Lukac; Claudio Moraga; Michitaka Kameyama,,iwsbp2016.txt
 12,2016,paper,Analysis of the Number of Variables to Represent Index Generation Functions,Jon T. Butler; Tsutomu Sasao,,iwsbp2016.txt
 12,2016,paper,Computing and Visualising Finite Topologies using Relation Algebra and the BDD-based Tool RelView,Rudolf Berghammer,,iwsbp2016.txt
-12,2016,paper,Spectral Techniques for Boolean Problems Origins and Applications,Radomir S. Stanković; Jaakko T. Astola; Claudio Moraga,,iwsbp2016.txt
+12,2016,paper,Spectral Techniques for Boolean Problems Origins and Applications,Radomir S. Stanković; Jaakko Astola; Claudio Moraga,,iwsbp2016.txt
 12,2016,paper,A Real-World Model of Partially Defined Logic,Gürkan Uygur; Sebastian M. Sattler,,iwsbp2016.txt
 12,2016,paper,Low Complexity High Rate Robust Codes Derived from the Quadratic-Sum Code,Hila Rabii; Yaara Neumeier; Osnat Keren,,iwsbp2016.txt
 12,2016,paper,On the computational complexity of error metrics in approximate computing,Oliver Keszöcze; Mathias Soeken; Rolf Drechsler,,iwsbp2016.txt
@@ -275,18 +275,18 @@ edition,year,kind,title,people,session,programme
 12,2016,paper,Boolean Discrete Event Modeling and Composition of Circuit Structures,Gürkan Uygur; Sebastian M. Sattler,,iwsbp2016.txt
 12,2016,paper,A Prudent Approach to Benchmark Collection,Jan Schmidt; Petr Fišer,,iwsbp2016.txt
 12,2016,paper,Complemented circuits,Anna Bernasconi; R. K. Brayton; Valentina Ciriani; Gabriella Trucco; Tiziano Villa,,iwsbp2016.txt
-12,2016,paper,Multipliers Design Technique Based on Disjunctive Normal Form Minimization and Fourier Transformation,Danila A. Gorodecky,,iwsbp2016.txt
+12,2016,paper,Multipliers Design Technique Based on Disjunctive Normal Form Minimization and Fourier Transformation,Danila Gorodecky,,iwsbp2016.txt
 12,2016,paper,A Comprehensive Set of Logic Synthesis and Optimization Examples,Petr Fišer; Jan Schmidt,,iwsbp2016.txt
 12,2016,paper,Bent Function Enumeration by a Circular Pipeline Implemented on an FPGA,Stuart W. Schneider; Jon T. Butler,,iwsbp2016.txt
 12,2016,paper,Efficient Random Generation of Bent Functions Using GPU Platform,Miloš Radmanović,,iwsbp2016.txt
 12,2016,paper,Orthogonalization of DNF in TVL-Arithmetic,Yavuz Can; Hassen Kassim; Georg Fischer,,iwsbp2016.txt
 12,2016,paper,Multi-GPU Approximation Methods for Silent Data Corruption of AN Codes,Matthias Werner; Till Kolditz; Tomas Karnagel; Dirk Habich; Wolfgang Lehner,,iwsbp2016.txt
-12,2016,paper,On Linearization of Partially Defined Boolean Functions and its Applications,Jaakko T. Astola; P. Astola; Radomir S. Stanković; I. Tabus,,iwsbp2016.txt
+12,2016,paper,On Linearization of Partially Defined Boolean Functions and its Applications,Jaakko Astola; P. Astola; Radomir S. Stanković; I. Tabus,,iwsbp2016.txt
 12,2016,paper,Low Power Race-Free State Assignment of Asynchronous Automata Minimizing the Switching Activity of Memory Elements,Yu.V. Pottosin,,iwsbp2016.txt
 12,2016,paper,NP-Problems and Boolean Equations,Christian Posthoff; Bernd Steinbach,,iwsbp2016.txt
 13,2018,session,Session 1,,,iwsbp2018.txt
 13,2018,paper,Derivative Operations for Classes CN of Boolean Functions,Bernd Steinbach; Christian Posthoff,Session 1,iwsbp2018.txt
-13,2018,paper,Towards the Structure of a Class of Permutation Matrices Associated With Bent Functions,Radomir S. Stanković; Milena Stanković; Jaakko T. Astola; Claudio Moraga,Session 1,iwsbp2018.txt
+13,2018,paper,Towards the Structure of a Class of Permutation Matrices Associated With Bent Functions,Radomir S. Stanković; Milena Stanković; Jaakko Astola; Claudio Moraga,Session 1,iwsbp2018.txt
 13,2018,paper,Discovery of Bent Functions in Fixed Polarity Reed-Muller Domain Using Dual Polarity Route,Miloš Radmanović; Radomir S. Stanković,Session 1,iwsbp2018.txt
 13,2018,session,Session 2,,,iwsbp2018.txt
 13,2018,paper,A Complexity Analysis of the Cycles-based Synthesis of Ternary Reversible Circuits,Caroline Barbieri; Claudio Moraga,Session 2,iwsbp2018.txt
@@ -303,7 +303,7 @@ edition,year,kind,title,people,session,programme
 13,2018,paper,XOR-Based Synthesis: Does it Pay off?,Ivo Háleček; Petr Fišer; Jan Schmidt,Session 4,iwsbp2018.txt
 13,2018,paper,Exact Synthesis of ESOP Forms,Heinz Riener; Rüdiger Ehlers; Bruno De O. Schmitt; Giovanni De Micheli,Session 4,iwsbp2018.txt
 13,2018,session,Session 5,,,iwsbp2018.txt
-13,2018,paper,Efficient Hardware Realization of Arithmetic Operations for the Residue Number System by Boolean Minimization,Danila A. Gorodecky; Tiziano Villa,Session 5,iwsbp2018.txt
+13,2018,paper,Efficient Hardware Realization of Arithmetic Operations for the Residue Number System by Boolean Minimization,Danila Gorodecky; Tiziano Villa,Session 5,iwsbp2018.txt
 13,2018,paper,Literal Selection in Switching Lattice Design,Anna Bernasconi; Fabrizio Luccio; Linda Pagli; Davide Rucci,Session 5,iwsbp2018.txt
 13,2018,paper,Construction of 1-Resilient Boolean Functions with Good Nonlinearity by Spectral Invariant Operations,Milena Stanković; Suzana Stojković; Radomir S. Stanković; Claudio Moraga,Session 5,iwsbp2018.txt
 13,2018,session,Keynote 2,,,iwsbp2018.txt
@@ -314,10 +314,10 @@ edition,year,kind,title,people,session,programme
 14,2020,session,Keynote 1,Daniel Große,,iwsbp2020.txt
 14,2020,keynote,Formal Verification of Integer Multiplier Circuits using SAT and Computer Algebra,Daniela Kaufmann,Keynote 1,iwsbp2020.txt
 14,2020,session,Session 1,Gerhard W. Dueck,,iwsbp2020.txt
-14,2020,paper,Constant multiplication based on Boolean minimization,Danila A. Gorodecky; Petr Bibilo,Session 1,iwsbp2020.txt
+14,2020,paper,Constant multiplication based on Boolean minimization,Danila Gorodecky; Petr Bibilo,Session 1,iwsbp2020.txt
 14,2020,paper,Fast Optimal Synthesis of Symmetric Index Generation Functions,Bernd Steinbach; Christian Posthoff,Session 1,iwsbp2020.txt
 14,2020,paper,The First-Order Theory of Boolean Differentiation,Felix Weitkämper,Session 1,iwsbp2020.txt
-14,2020,paper,Construction of Binary Bent Functions by FFT-like Permutation Algorithms,Radomir S. Stanković; Milena Stanković; Claudio Moraga; Jaakko T. Astola,Session 1,iwsbp2020.txt
+14,2020,paper,Construction of Binary Bent Functions by FFT-like Permutation Algorithms,Radomir S. Stanković; Milena Stanković; Claudio Moraga; Jaakko Astola,Session 1,iwsbp2020.txt
 14,2020,session,Keynote 2,Rolf Drechsler,,iwsbp2020.txt
 14,2020,keynote,Reliability Challenges in upcoming Sub-7nm Technologies and Future Computing in Emerging Technologies,Hussam Amrouch,Keynote 2,iwsbp2020.txt
 14,2020,session,Session 2,Oliver Keszöcze,,iwsbp2020.txt
@@ -339,7 +339,7 @@ edition,year,kind,title,people,session,programme
 15,2022,session,Keynote 2,Sebastian Huhn,,iwsbp2022.txt
 15,2022,keynote,"Should we apply brute force techniques to boost your developer profile? Yes, we should!",Stefan Frehse,Keynote 2,iwsbp2022.txt
 15,2022,session,Session 4: Algebraic Structures,Bernd Steinbach,,iwsbp2022.txt
-15,2022,paper,Modular Multiplication Based on Boolean Representations,Danila A. Gorodecky; Leonel Sousa,Session 4: Algebraic Structures,iwsbp2022.txt
+15,2022,paper,Modular Multiplication Based on Boolean Representations,Danila Gorodecky; Leonel Sousa,Session 4: Algebraic Structures,iwsbp2022.txt
 15,2022,session,Session 5: Emerging Applications,Payam Habiby,,iwsbp2022.txt
 15,2022,paper,Low Latency Real-Time Inference for Multilayer Perceptrons on FPGAs,Ahmad Al-Zoubi; Görschwin Fey,Session 5: Emerging Applications,iwsbp2022.txt
 15,2022,paper,Thirty-six Officers of Euler - New Insights Computed Using the XBOOLE-Monitor XBM 2,Bernd Steinbach; Christian Posthoff,Session 5: Emerging Applications,iwsbp2022.txt
@@ -348,7 +348,7 @@ edition,year,kind,title,people,session,programme
 16,2024,session,Session 1: Logic Synthesis,Bernd Steinbach,,iwsbp2024.txt
 16,2024,paper,On Structural Bias of Two-Level Multi-Output Minimization,Petr Fišer; Jan Schmidt,Session 1: Logic Synthesis,iwsbp2024.txt
 16,2024,paper,PSOP Decomposition for EXOR-Based Synthesis,Anna Bernasconi; Valentina Ciriani; Gianmarco Cuciniello; Asma Taheri Monfared,Session 1: Logic Synthesis,iwsbp2024.txt
-16,2024,session,Session 2: Approximate Circuits,Danila A. Gorodecky,,iwsbp2024.txt
+16,2024,session,Session 2: Approximate Circuits,Danila Gorodecky,,iwsbp2024.txt
 16,2024,paper,Approximate LUT Count Reduction via Probabilistic Error Propagation,Thomas Schlögl; Oliver Keszöcze,Session 2: Approximate Circuits,iwsbp2024.txt
 16,2024,paper,EnR: Extend and Reduce Methodology to Enable Formal Verification of Truncated Adders,Chandan Kumar Jha; Khushboo Qayyum; Muhammad Hassan; Rolf Drechsler,Session 2: Approximate Circuits,iwsbp2024.txt
 16,2024,paper,Detailed Insight into Approximate Circuits with Error-Responsive Information Flow Tracking,Lutz Schammer; Gianluca Martino; Amir Najafi; Alberto Garcia-Ortiz; Görschwin Fey,Session 2: Approximate Circuits,iwsbp2024.txt
@@ -362,7 +362,7 @@ edition,year,kind,title,people,session,programme
 16,2024,paper,Rectangle-free Four-colored Square Grids Realized by Cyclic-rotated Reusable Patterns,Bernd Steinbach,Session 3: Games,iwsbp2024.txt
 16,2024,paper,Why Less is Sometimes More - Using Boolean Literals to Solve 2048,Bernhard J. Berger; Christina Plump; Rolf Drechsler,Session 3: Games,iwsbp2024.txt
 16,2024,session,Session 4: Design & Verification,Bernhard J. Berger,,iwsbp2024.txt
-16,2024,paper,Two Approaches for Multipliers Design,Danila A. Gorodecky,Session 4: Design & Verification,iwsbp2024.txt
+16,2024,paper,Two Approaches for Multipliers Design,Danila Gorodecky,Session 4: Design & Verification,iwsbp2024.txt
 16,2024,paper,SAT can Ensure Polynomial Bounds for the Verification of Circuits with Limited Cutwidth,Luca Müller; Rolf Drechsler,Session 4: Design & Verification,iwsbp2024.txt
 17,2026,session,Keynote 1,Chandan Kumar Jha,,iwsbp2026.txt
 17,2026,keynote,Resilience of Cyber-physical Systems,Frank Sill Torres,Keynote 1,iwsbp2026.txt
@@ -380,5 +380,5 @@ edition,year,kind,title,people,session,programme
 17,2026,keynote,SiLago - A Lego Inspired Design Framework for CMOS and Beyond CMOS,Ahmed Hemani,Keynote 2,iwsbp2026.txt
 17,2026,session,Session 4,Bernd Steinbach,,iwsbp2026.txt
 17,2026,paper,Adaptable Mealy Machine Models for Self-Explainable Systems,Franziska-Sophie Göttsch; Görschwin Fey,Session 4,iwsbp2026.txt
-17,2026,paper,Evaluation of Hardware Multiplier Families for Modulo 3329 Multiplication,Danila A. Gorodecky; Tsutomu Sasao; Leonel Sousa,Session 4,iwsbp2026.txt
+17,2026,paper,Evaluation of Hardware Multiplier Families for Modulo 3329 Multiplication,Danila Gorodecky; Tsutomu Sasao; Leonel Sousa,Session 4,iwsbp2026.txt
 17,2026,paper,Low-level optimizations in high-level HDLs: Is there a benefit?,Oliver Keszöcze; Tjark Petersen; Arved Friedemann; Matthias Bo Stuart,Session 4,iwsbp2026.txt
