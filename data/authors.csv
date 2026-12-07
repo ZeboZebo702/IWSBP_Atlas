@@ -1,324 +1,324 @@
-person_id,name,other_spellings,papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
-name:bernd-steinbach,Bernd Steinbach,B. Steinbach,42,0,3,1994,2026,1994 1996 1998 2000 2002 2004 2006 2008 2010 2012 2014 2016 2018 2020 2022 2024 2026,27,0,high,"short and full spellings of one name, with shared co-authors"
-name:r-s-stankovic,Radomir S. Stanković,Radomir Stanković; R. S. Stanković; R. Stanković,26,0,0,2000,2022,2000 2002 2004 2006 2008 2010 2012 2014 2016 2018 2020 2022,21,0,high,"short and full spellings of one name, with shared co-authors"
-name:r-drechsler,Rolf Drechsler,R. Drechsler,21,0,5,1994,2026,1994 1996 1998 2000 2002 2004 2006 2008 2012 2014 2016 2018 2020 2022 2024 2026,37,0,high,"short and full spellings of one name, with shared co-authors"
-name:w-m-wendler,Wolf-Michael Wendler,W.-M. Wendler,19,0,0,2000,2014,2000 2002 2004 2006 2008 2010 2012 2014,0,50,medium,short spelling (initials) joined to the only matching full name; no shared co-author
-name:p-fiser,Petr Fišer,P. Fišer,18,0,1,2000,2026,2000 2002 2004 2006 2008 2010 2012 2014 2016 2018 2020 2024 2026,11,0,high,"short and full spellings of one name, with shared co-authors"
-name:claudio-moraga,Claudio Moraga,,17,0,0,2012,2022,2012 2014 2016 2018 2020 2022,10,0,high,one spelling of the name
-name:m-a-perkowski,Marek Perkowski,M.A. Perkowski; M. Perkowski,17,0,0,1994,2010,1994 1996 1998 2000 2002 2004 2010,29,0,high,"short and full spellings of one name, with shared co-authors"
-name:christian-posthoff,Christian Posthoff,Ch. Posthoff,16,0,0,1996,2022,1996 2000 2002 2006 2008 2010 2012 2014 2016 2018 2020 2022,7,0,high,"checked (same): Ch. Posthoff (2000, 2002) writes with B. Steinbach on Boolean equations and SAT, like Christian Posthoff in every later year"
-name:j-astola,Jaakko T. Astola,Jaakko Astola; J. T. Astola; J. Astola,16,0,0,2000,2020,2000 2002 2004 2006 2008 2010 2012 2016 2018 2020,10,0,high,"short and full spellings of one name, with shared co-authors"
-name:a-bernasconi,Anna Bernasconi,A. Bernasconi,12,0,0,1998,2026,1998 2000 2002 2008 2010 2012 2016 2018 2022 2024 2026,13,0,high,"short and full spellings of one name, with shared co-authors"
-name:jan-schmidt,Jan Schmidt,,12,0,0,2006,2026,2006 2008 2010 2012 2014 2016 2018 2020 2024 2026,4,0,high,one spelling of the name
-name:m-stankovic,Milena Stanković,M. Stanković,12,0,0,2000,2022,2000 2004 2010 2012 2014 2016 2018 2020 2022,6,0,high,"short and full spellings of one name, with shared co-authors"
-name:a-d-zakrevskij,Arkadij Zakrevskij,A. D. Zakrevskij; A. Zakrevskij,10,0,0,1996,2010,1996 1998 2000 2002 2004 2006 2008 2010,3,0,high,"short and full spellings of one name, with shared co-authors"
-name:v-ciriani,Valentina Ciriani,V. Ciriani,10,0,0,2002,2026,2002 2008 2010 2012 2014 2016 2022 2024 2026,13,0,high,"short and full spellings of one name, with shared co-authors"
-name:g-dueck,Gerhard W. Dueck,Gerhard Dueck; G. W. Dueck; G. Dueck,9,0,1,1998,2020,1998 2004 2008 2010 2012 2014 2016 2018 2020,15,0,medium,short spelling (initials) joined to the only matching full name; no shared co-author
-name:osnat-keren,Osnat Keren,,9,0,0,2006,2016,2006 2008 2010 2012 2016,8,0,high,one spelling of the name
-name:p-kerntopf,Pawel Kerntopf,Paweł Kerntopf; P. Kerntopf,9,0,0,2002,2018,2002 2004 2008 2010 2012 2014 2016 2018,8,0,medium,short spelling (initials) joined to the only matching full name; no shared co-author
-name:danila-a-gorodecky,Danila A. Gorodecky,Danila Gorodecky,8,0,1,2012,2026,2012 2014 2016 2018 2020 2022 2024 2026,5,0,medium,short spelling (initials) joined to the only matching full name; no shared co-author
-name:ilya-levin,Ilya Levin,,8,0,0,2006,2012,2006 2008 2010 2012,6,0,high,one spelling of the name
-name:gorschwin-fey,Görschwin Fey,Goerschwin Fey; G. Fey,7,1,2,2002,2026,2002 2004 2006 2010 2018 2022 2024 2026,10,0,high,"checked (same): 'oe' is the German way to write 'ö'; G. Fey (2002, 2004) writes with R. Drechsler, as Görschwin Fey did in Bremen; the 2024 programme prints both spellings"
-name:a-de-vos,Alexis De Vos,A. De Vos,7,0,0,2004,2014,2004 2006 2008 2010 2012 2014,8,0,medium,short spelling (initials) joined to the only matching full name; no shared co-author
-name:l-cheremisinova,Liudmila Cheremisinova,L. Cheremisinova,7,0,0,2002,2020,2002 2004 2008 2010 2020,2,16,medium,short spelling (initials) joined to the only matching full name; no shared co-author
-name:oliver-keszocze,Oliver Keszöcze,Oliver Keszoecze; Oliver Keszocze,6,0,4,2016,2026,2016 2018 2020 2022 2024 2026,10,0,high,"checked (same): 'oe' is the German way to write 'ö'; all papers from Bremen / Erlangen on SAT, approximate logic and HDLs"
-name:d-michael-miller,D. Michael Miller,Michael D. Miller; Michael Miller,6,0,0,2008,2020,2008 2010 2012 2018 2020,7,0,high,checked (same): D. Michael Miller (University of Victoria) works on reversible circuits with Gerhard Dueck; the 2020 paper is with G. Dueck; the 2010 paper prints 'Michael D. Miller'
-name:christina-dorotska,Christina Dorotska,Ch. Dorotska,5,0,0,2000,2006,2000 2002 2004 2006,4,0,high,checked (same): Ch. Dorotska (2000-2004) and Christina Dorotska (2006) write with B. Steinbach at TU Freiberg on ternary vectors and software models
-name:d-k-das,Debesh K. Das,D. K. Das,5,0,0,2000,2016,2000 2002 2012 2014 2016,11,0,medium,short spelling (initials) joined to the only matching full name; no shared co-author
-name:k-egiazarian,K. Egiazarian,,5,0,0,2000,2004,2000 2004,4,0,high,one spelling of the name
-name:m-lukac,Martin Lukac,M. Lukac,5,0,0,2002,2018,2002 2010 2016 2018,9,0,high,"short and full spellings of one name, with shared co-authors"
-name:suzana-stojkovic,Suzana Stojković,,5,0,0,2012,2018,2012 2014 2016 2018,5,0,high,one spelling of the name
-name:yuri-pottosin,Yu.V. Pottosin,Yuri Pottosin; Y. Pottosin,5,0,0,2000,2016,2000 2002 2004 2006 2016,3,5,high,"checked (same): Yuri (Yu. V.) Pottosin of the United Institute of Informatics Problems, Minsk: decomposition of Boolean function systems with E. Shestakov in 2000, 2002, 2004 and 2006"
-name:a-mishchenko,A. Mishchenko,,4,0,0,2000,2002,2000 2002,7,0,high,one spelling of the name
-name:dieter-bochmann,Dieter Bochmann,D. Bochmann,4,0,0,1994,2000,1994 1996 2000,5,0,medium,short spelling (initials) joined to the only matching full name; no shared co-author
-name:e-shestakov,Eugeny Shestakov,E. Shestakov,4,0,0,2000,2006,2000 2002 2004 2006,3,5,high,"short and full spellings of one name, with shared co-authors"
-name:jon-t-butler,Jon T. Butler,,4,0,0,2010,2016,2010 2012 2016,4,0,high,one spelling of the name
-name:kay-hesse,Kay Hesse,K. Hesse,4,0,0,1994,1998,1994 1996 1998,1,0,medium,short spelling (initials) joined to the only matching full name; no shared co-author
-name:mathias-soeken,Mathias Soeken,,4,0,0,2012,2018,2012 2014 2016 2018,6,0,high,one spelling of the name
-name:rudolf-berghammer,Rudolf Berghammer,,4,0,0,2008,2016,2008 2010 2014 2016,1,31,high,one spelling of the name
-name:s-n-yanushkevich,Svetlana N. Yanushkevich,S. N. Yanushkevich; S. Yanushkevich,4,0,0,1996,2006,1996 1998 2000 2006,9,0,medium,short spelling (initials) joined to the only matching full name; no shared co-author
-name:t-sasao,Tsutomu Sasao,T. Sasao,4,0,0,2002,2026,2002 2016 2026,6,0,medium,short spelling (initials) joined to the only matching full name; no shared co-author
-name:b-b-bhattacharya,Bhargab B. Bhattacharya,B. B. Bhattacharya,3,0,0,2000,2016,2000 2002 2016,5,0,medium,short spelling (initials) joined to the only matching full name; no shared co-author
-name:c-files,C. Files,,3,0,0,1996,2000,1996 1998 2000,8,0,high,one spelling of the name
-name:c-lang,C. Lang,,3,0,0,1996,1998,1996 1998,2,0,high,one spelling of the name
-name:dietmar-muller,Dietmar Müller,D. Müller,3,0,0,1994,1996,1994 1996,3,6,high,"short and full spellings of one name, with shared co-authors"
-name:d-frohlich,Dominik Fröhlich,D. Fröhlich,3,0,0,2002,2006,2002 2004 2006,3,0,high,"short and full spellings of one name, with shared co-authors"
-name:fatima-hadjam,Fatima Zohra Hadjam,Fatima Hadjam,3,0,0,2012,2016,2012 2014 2016,1,0,high,"one name, written with and without a middle name"
-name:galina-kempe,Galina Kempe,G. Kempe,3,0,0,1994,1998,1994 1996 1998,2,0,medium,short spelling (initials) joined to the only matching full name; no shared co-author
-name:h-kubatova,Hana Kubátová,H. Kubátová,3,0,0,2002,2006,2002 2004 2006,3,0,high,"short and full spellings of one name, with shared co-authors"
-name:krzysztof-podlaski,Krzysztof Podlaski,,3,0,0,2016,2018,2016 2018,3,0,high,one spelling of the name
-name:l-jozwiak,L. Jóźwiak,,3,0,0,1998,1998,1998,5,0,high,one spelling of the name
-name:marek-szyprowski,Marek Szyprowski,,3,0,0,2008,2012,2008 2010 2012,1,0,high,one spelling of the name
-name:matthias-werner,Matthias Werner,,3,0,0,2012,2016,2012 2014 2016,5,0,high,one spelling of the name
-name:milos-radmanovic,Miloš Radmanović,,3,0,0,2014,2018,2014 2016 2018,3,0,high,one spelling of the name
-name:mitchell-a-thornton,Mitchell A. Thornton,,3,0,0,2008,2014,2008 2014,2,0,high,one spelling of the name
-name:rainer-r-barthel,Rainer R. Barthel,R. Barthel,3,0,0,1994,1998,1994 1996 1998,2,20,medium,short spelling (initials) joined to the only matching full name; no shared co-author
-name:renatus-rohde,Renatus Rohde,R. Rohde,3,0,0,1994,1998,1994 1996 1998,2,20,high,"short and full spellings of one name, with shared co-authors"
-name:r-kohut,Roman Kohut,R. Kohut,3,0,0,2002,2006,2002 2004 2006,2,0,high,"short and full spellings of one name, with shared co-authors"
-name:stanislav-stankovic,Stanislav Stanković,,3,0,0,2006,2012,2006 2010 2012,3,0,high,one spelling of the name
-name:v-shmerko,Vlad P. Shmerko,V. Shmerko,3,0,0,1998,2006,1998 2000 2006,9,0,medium,short spelling (initials) joined to the only matching full name; no shared co-author
-name:y-novikov,Y. Novikov,,3,0,0,2000,2004,2000 2002 2004,2,21,high,one spelling of the name
-name:daniel-grosse,Daniel Große,,2,0,1,2008,2022,2008 2020 2022,6,0,high,one spelling of the name
-name:muhammad-hassan,Muhammad Hassan,,2,0,1,2022,2024,2022 2024,6,0,high,one spelling of the name
-name:r-ubar,Raimund Ubar,R. Ubar,2,1,0,2002,2012,2002 2004 2012,4,1,medium,short spelling (initials) joined to the only matching full name; no shared co-author
-name:a-i-gaidukov,A. I. Gaidukov,A. Gaidukov,2,0,0,2000,2002,2000 2002,1,10,medium,short spelling (initials) joined to the only matching full name; no shared co-author
-name:a-jutman,A. Jutman,,2,0,0,2002,2004,2002 2004,4,1,high,one spelling of the name
-name:a-matrosova,A. Matrosova,,2,0,0,2004,2014,2004 2014,3,3,high,one spelling of the name
-name:a-mohais,A. Mohais,,2,0,0,2000,2000,2000,1,0,high,one spelling of the name
-name:a-fellah,Abdelaziz Fellah,A. Fellah,2,0,0,2004,2006,2004 2006,0,33,medium,short spelling (initials) joined to the only matching full name; no shared co-author
-name:b-becker,B. Becker,,2,0,0,1994,2000,1994 2000,7,0,high,one spelling of the name
-name:bhavani-sampathkumar,Bhavani Priya Sampath Kumar,Bhavani Sampathkumar,2,0,0,2026,2026,2026,3,8,high,"checked (same): IWSBP 2026 prints both spellings in two papers with the same three co-authors (R. Das, P. Kalla, F. Enescu)"
-name:david-toman,David Toman,,2,0,0,2008,2010,2008 2010,1,0,high,one spelling of the name
-name:dmitry-cheremisinov,Dmitry Cheremisinov,,2,0,0,2008,2020,2008 2020,1,16,high,one spelling of the name
-name:dmitry-novikov,Dmitry Novikov,,2,0,0,2008,2010,2008 2010,1,16,high,one spelling of the name
-name:fabrizio-luccio,Fabrizio Luccio,,2,0,0,2008,2018,2008 2018,4,0,high,one spelling of the name
-name:florian-enescu,Florian Enescu,,2,0,0,2026,2026,2026,3,8,high,one spelling of the name
-name:gabriella-trucco,Gabriella Trucco,G. Trucco,2,0,0,2012,2016,2012 2016,5,0,high,"short and full spellings of one name, with shared co-authors"
-name:gianmarco-cuciniello,Gianmarco Cuciniello,,2,0,0,2024,2026,2024 2026,3,0,high,one spelling of the name
-name:giovanni-de-micheli,Giovanni De Micheli,,2,0,0,2018,2022,2018 2022,4,2,high,one spelling of the name
-name:gurkan-uygur,Gürkan Uygur,,2,0,0,2016,2016,2016,1,27,high,one spelling of the name
-name:heinz-riener,Heinz Riener,,2,0,0,2018,2022,2018 2022,4,2,high,one spelling of the name
-name:i-vasilkova,I. Vasilkova,,2,0,0,2000,2002,2000 2002,1,0,high,one spelling of the name
-name:j-hlavicka,J. Hlavička,,2,0,0,2000,2002,2000 2002,1,0,high,one spelling of the name
-name:j-raik,J. Raik,,2,0,0,2002,2004,2002 2004,4,1,high,one spelling of the name
-name:j-silva,J. Silva,,2,0,0,1998,1998,1998,2,19,high,one spelling of the name
-name:kenneth-schmitz,Kenneth Schmitz,,2,0,0,2018,2018,2018,4,0,high,one spelling of the name
-name:leonel-sousa,Leonel Sousa,,2,0,0,2022,2026,2022 2026,2,0,high,one spelling of the name
-name:linda-pagli,Linda Pagli,,2,0,0,2008,2018,2008 2018,4,0,high,one spelling of the name
-name:luca-muller,Luca Müller,Luca Mueller,2,0,0,2024,2026,2024 2026,2,0,high,"checked (same): 'ue' is the German way to write 'ü'; both papers on SAT and verification with Rolf Drechsler (2024, 2026)"
-name:le-trung-quoc,Lê Trung Quôc,,2,0,0,1994,1994,1994,0,43,high,one spelling of the name
-name:md-mazder-rahman,Md. Mazder Rahman,,2,0,0,2012,2014,2012 2014,1,0,high,one spelling of the name
-name:m-gossel,Michael Gössel,M. Gössel,2,0,0,2012,2014,2012 2014,6,0,medium,short spelling (initials) joined to the only matching full name; no shared co-author
-name:michitaka-kameyama,Michitaka Kameyama,,2,0,0,2010,2016,2010 2016,4,0,high,one spelling of the name
-name:n-toropov,Nikolaj Toropov,N. Toropov,2,0,0,1998,2008,1998 2008,1,0,high,"short and full spellings of one name, with shared co-authors"
-name:p-bibilo,Petr Bibilo,P. Bibilo,2,0,0,1998,2020,1998 2020,1,0,medium,short spelling (initials) joined to the only matching full name; no shared co-author
-name:priyank-kalla,Priyank Kalla,,2,0,0,2026,2026,2026,3,8,high,one spelling of the name
-name:r-k-brayton,R. K. Brayton,,2,0,0,2002,2016,2002 2016,5,0,high,one spelling of the name
-name:ritaja-das,Ritaja Das,,2,0,0,2026,2026,2026,3,8,high,one spelling of the name
-name:robert-wille,Robert Wille,,2,0,0,2008,2012,2008 2012,6,0,high,one spelling of the name
-name:s-f-vinokurov,S. F. Vinokurov,,2,0,0,2000,2002,2000 2002,2,10,high,one spelling of the name
-name:s-guthridge,S. Guthridge,,2,0,0,2002,2002,2002,1,0,high,one spelling of the name
-name:s-ostanin,S. Ostanin,,2,0,0,2004,2014,2004 2014,3,3,high,one spelling of the name
-name:sebastian-m-sattler,Sebastian M. Sattler,,2,0,0,2016,2016,2016,1,27,high,one spelling of the name
-name:stefan-bolus,Stefan Bolus,,2,0,0,2010,2014,2010 2014,1,31,high,one spelling of the name
-name:t-villa,Tiziano Villa,T. Villa,2,0,0,2016,2018,2016 2018,5,0,medium,short spelling (initials) joined to the only matching full name; no shared co-author
-name:torsten-schleinig,Torsten Schleinig,T. Schleinig,2,0,0,1994,1996,1994 1996,1,6,high,"short and full spellings of one name, with shared co-authors"
-name:v-yu-skobtsov,V. Yu. Skobtsov,,2,0,0,2008,2012,2008 2012,2,15,high,one spelling of the name
-name:vladimir-ostrovsky,Vladimir Ostrovsky,,2,0,0,2006,2008,2006 2008,3,0,high,one spelling of the name
-name:yu-a-skobtsov,Yu. A. Skobtsov,,2,0,0,2008,2012,2008 2012,2,15,high,one spelling of the name
-name:yvan-van-rentergem,Yvan Van Rentergem,,2,0,0,2006,2008,2006 2008,1,0,high,one spelling of the name
-name:bernhard-j-berger,Bernhard J. Berger,Bernhard Berger,1,0,2,2024,2026,2024 2026,2,0,medium,short spelling (initials) joined to the only matching full name; no shared co-author
-name:chandan-kumar-jha,Chandan Kumar Jha,,1,0,1,2024,2026,2024 2026,3,0,high,one spelling of the name
-name:sebastian-huhn,Sebastian Huhn,,1,0,1,2022,2022,2022,3,0,high,one spelling of the name
-name:a-bockmayr,A. Bockmayr,,1,0,0,1996,1996,1996,2,9,high,one spelling of the name
-name:a-buller,A. Buller,,1,0,0,2002,2002,2002,3,0,high,one spelling of the name
-name:a-dmitiriev,A. Dmitiriev,,1,0,0,2012,2012,2012,4,0,high,one spelling of the name
-name:a-morozov,A. Morozov,,1,0,0,2012,2012,2012,4,0,high,one spelling of the name
-name:a-n-al-rabadi,A. N. Al-Rabadi,,1,0,0,2002,2002,2002,3,0,high,one spelling of the name
-name:a-oliveira,A. Oliveira,,1,0,0,1998,1998,1998,2,19,high,one spelling of the name
-name:a-peder,A. Peder,,1,0,0,2004,2004,2004,4,1,high,one spelling of the name
-name:a-reis,A. Reis,,1,0,0,1996,1996,1996,4,0,high,one spelling of the name
-name:a-s-baluck,A. S. Baluck,,1,0,0,2002,2002,2002,1,10,high,one spelling of the name
-name:a-sarabi,A. Sarabi,,1,0,0,1994,1994,1994,4,0,high,one spelling of the name
-name:a-sudnitson,A. Sudnitson,,1,0,0,2004,2004,2004,2,11,high,one spelling of the name
-name:ahmad-al-zoubi,Ahmad Al-Zoubi,,1,0,0,2022,2022,2022,1,0,high,one spelling of the name
-name:alberto-garcia-ortiz,Alberto Garcia-Ortiz,,1,0,0,2024,2024,2024,4,0,high,one spelling of the name
-name:alexander-barkalov,Alexander Barkalov,,1,0,0,2012,2012,2012,2,12,high,one spelling of the name
-name:alexander-finder,Alexander Finder,,1,0,0,2010,2010,2010,1,0,high,one spelling of the name
-name:alexandre-c-r-da-silva,Alexandre C. R. da Silva,,1,0,0,2018,2018,2018,3,0,high,one spelling of the name
-name:amir-najafi,Amir Najafi,,1,0,0,2024,2024,2024,4,0,high,one spelling of the name
-name:andrei-karatkevich,Andrei Karatkevich,,1,0,0,2012,2012,2012,0,34,high,one spelling of the name
-name:annika-heil,Annika Heil,,1,0,0,2022,2022,2022,1,0,high,one spelling of the name
-name:ansuman-banerjee,Ansuman Banerjee,,1,0,0,2026,2026,2026,1,22,high,one spelling of the name
-name:ariel-burg,Ariel Burg,,1,0,0,2012,2012,2012,2,0,high,one spelling of the name
-name:arne-meier,Arne Meier,,1,0,0,2012,2012,2012,0,35,high,one spelling of the name
-name:arved-friedemann,Arved Friedemann,,1,0,0,2026,2026,2026,3,0,high,one spelling of the name
-name:aske-plaat,Aske Plaat,,1,0,0,2014,2014,2014,3,4,high,one spelling of the name
-name:asma-taheri-monfared,Asma Taheri Monfared,,1,0,0,2024,2024,2024,3,0,high,one spelling of the name
-name:b-codenotti,B. Codenotti,,1,0,0,2000,2000,2000,1,0,high,one spelling of the name
-name:b-stiefel,B. Stiefel,,1,0,0,1996,1996,1996,0,36,high,one spelling of the name
-name:ben-ruijl,Ben Ruijl,,1,0,0,2014,2014,2014,3,4,high,one spelling of the name
-name:bernd-straube,Bernd Straube,,1,0,0,2012,2012,2012,2,13,high,one spelling of the name
-name:bernd-stohr,Bernd Stöhr,,1,0,0,1996,1996,1996,1,23,high,one spelling of the name
-name:bruno-de-o-schmitt,Bruno De O. Schmitt,,1,0,0,2018,2018,2018,3,2,high,one spelling of the name
-name:caroline-barbieri,Caroline Barbieri,,1,0,0,2018,2018,2018,1,0,high,one spelling of the name
-name:ch-meinel,Ch. Meinel,,1,0,0,2004,2004,2004,2,14,high,one spelling of the name
-name:ch-siemers,Ch. Siemers,,1,0,0,2004,2004,2004,1,24,high,one spelling of the name
-name:christina-plump,Christina Plump,,1,0,0,2024,2024,2024,2,0,high,one spelling of the name
-name:chunhui-wu,Chunhui Wu,,1,0,0,2014,2014,2014,1,0,high,one spelling of the name
-name:colin-james,Colin James,,1,0,0,2008,2008,2008,1,25,high,one spelling of the name
-name:d-auvergne,D. Auvergne,,1,0,0,1996,1996,1996,4,0,high,one spelling of the name
-name:d-e-ivanov,D. E. Ivanov,,1,0,0,2008,2008,2008,2,15,high,one spelling of the name
-name:d-maslov,D. Maslov,,1,0,0,2004,2004,2004,2,0,high,one spelling of the name
-name:d-sadnikov,D. Sadnikov,,1,0,0,2004,2004,2004,2,5,high,one spelling of the name
-name:d-voudouris,D. Voudouris,,1,0,0,2004,2004,2004,1,26,high,one spelling of the name
-name:daniel-rodas-bautista,Daniel Rodas Bautista,,1,0,0,2016,2016,2016,2,0,high,one spelling of the name
-name:davide-rucci,Davide Rucci,,1,0,0,2018,2018,2018,3,0,high,one spelling of the name
-name:debabani-chowdhury,Debabani Chowdhury,,1,0,0,2016,2016,2016,3,0,high,one spelling of the name
-name:dirk-habich,Dirk Habich,,1,0,0,2016,2016,2016,4,0,high,one spelling of the name
-name:dusan-gajic,Dušan Gajić,,1,0,0,2014,2014,2014,3,0,high,one spelling of the name
-name:e-bohl,E. Böhl,,1,0,0,2014,2014,2014,0,37,high,one spelling of the name
-name:e-fomina,E. Fomina,,1,0,0,2004,2004,2004,2,11,high,one spelling of the name
-name:e-goldberg,E. Goldberg,,1,0,0,2000,2000,2000,1,21,high,one spelling of the name
-name:e-klein,E. Klein,,1,0,0,1994,1994,1994,3,7,high,one spelling of the name
-name:e-mackensen,E. Mackensen,,1,0,0,2000,2000,2000,4,0,high,one spelling of the name
-name:e-pogossova,E. Pogossova,,1,0,0,2004,2004,2004,2,0,high,one spelling of the name
-name:edward-hrynkiewicz,Edward Hrynkiewicz,,1,0,0,2010,2010,2010,0,38,high,one spelling of the name
-name:emanuel-popovici,Emanuel Popovici,,1,0,0,2016,2016,2016,2,0,high,one spelling of the name
-name:eric-paul,Eric Paul,,1,0,0,2010,2010,2010,2,0,high,one spelling of the name
-name:evandro-c-ferraz,Evandro C. Ferraz,,1,0,0,2018,2018,2018,3,0,high,one spelling of the name
-name:felix-weitkamper,Felix Weitkämper,,1,0,0,2020,2020,2020,0,39,high,one spelling of the name
-name:franklin-zhao,Franklin Zhao,,1,0,0,2010,2010,2010,2,0,high,one spelling of the name
-name:franziska-sophie-gottsch,Franziska-Sophie Göttsch,,1,0,0,2026,2026,2026,1,0,high,one spelling of the name
-name:g-holowinski,G. Holowinski,,1,0,0,1998,1998,1998,4,0,high,one spelling of the name
-name:g-negovetic,G. Negovetić,,1,0,0,2002,2002,2002,3,0,high,one spelling of the name
-name:g-papakonstantinou,G. Papakonstantinou,,1,0,0,2004,2004,2004,1,26,high,one spelling of the name
-name:g-r-pogosyan,G. R. Pogosyan,,1,0,0,2004,2004,2004,2,17,high,one spelling of the name
-name:gabriel-shafat,Gabriel Shafat,,1,0,0,2012,2012,2012,2,0,high,one spelling of the name
-name:garry-goodwin,Garry Goodwin,,1,0,0,2008,2008,2008,1,25,high,one spelling of the name
-name:georg-fischer,Georg Fischer,,1,0,0,2016,2016,2016,2,18,high,one spelling of the name
-name:george-kolotov,George Kolotov,,1,0,0,2006,2006,2006,3,0,high,one spelling of the name
-name:gianluca-martino,Gianluca Martino,,1,0,0,2024,2024,2024,4,0,high,one spelling of the name
-name:grzegorz-abiak,Grzegorz Łabiak,,1,0,0,2012,2012,2012,0,40,high,one spelling of the name
-name:gunther-niess,Günther Nieß,,1,0,0,2014,2014,2014,2,0,high,one spelling of the name
-name:h-rahaman,H. Rahaman,,1,0,0,2002,2002,2002,2,0,high,one spelling of the name
-name:h-richter,H. Richter,,1,0,0,2004,2004,2004,1,24,high,one spelling of the name
-name:h-wehlan,H. Wehlan,,1,0,0,1994,1994,1994,3,7,high,one spelling of the name
-name:h-j-brand,H.-J. Brand,,1,0,0,1996,1996,1996,2,6,high,one spelling of the name
-name:hadi-hosseini,Hadi Hosseini,,1,0,0,2010,2010,2010,1,0,high,one spelling of the name
-name:hassen-kassim,Hassen Kassim,,1,0,0,2016,2016,2016,2,18,high,one spelling of the name
-name:helena-astola,Helena Astola,,1,0,0,2010,2010,2010,2,0,high,one spelling of the name
-name:hermann-meuth,Hermann Meuth,,1,0,0,2008,2008,2008,1,28,high,one spelling of the name
-name:hila-rabii,Hila Rabii,,1,0,0,2016,2016,2016,2,0,high,one spelling of the name
-name:i-g-rosenberg,I. G. Rosenberg,,1,0,0,2004,2004,2004,2,17,high,one spelling of the name
-name:i-kirienko,I. Kirienko,,1,0,0,2014,2014,2014,2,3,high,one spelling of the name
-name:i-tabus,I. Tabus,,1,0,0,2016,2016,2016,3,0,high,one spelling of the name
-name:ivo-halecek,Ivo Háleček,,1,0,0,2018,2018,2018,2,0,high,one spelling of the name
-name:j-c-bioch,J. C. Bioch,,1,0,0,2002,2002,2002,0,41,high,one spelling of the name
-name:j-c-muzio,J. C. Muzio,,1,0,0,2000,2000,2000,1,29,high,one spelling of the name
-name:j-r-dick,J. R. Dick,,1,0,0,2004,2004,2004,2,0,high,one spelling of the name
-name:j-rice,J. Rice,,1,0,0,2000,2000,2000,1,29,high,one spelling of the name
-name:j-shi,J. Shi,,1,0,0,2004,2004,2004,2,0,high,one spelling of the name
-name:jaap-van-den-herik,Jaap van den Herik,,1,0,0,2014,2014,2014,3,4,high,one spelling of the name
-name:jan-de-beule,Jan De Beule,,1,0,0,2010,2010,2010,2,0,high,one spelling of the name
-name:jannis-stoppe,Jannis Stoppe,,1,0,0,2016,2016,2016,1,0,high,one spelling of the name
-name:jeferson-de-lima-muniz,Jeferson de Lima Muniz,,1,0,0,2018,2018,2018,3,0,high,one spelling of the name
-name:jens-schloeter,Jens Schloeter,,1,0,0,2018,2018,2018,3,0,high,one spelling of the name
-name:jerzy-jegier,Jerzy Jegier,,1,0,0,2014,2014,2014,1,0,high,one spelling of the name
-name:jessica-schiffmann,Jessica Schiffmann,,1,0,0,2012,2012,2012,1,0,high,one spelling of the name
-name:jil-tietjen,Jil Tietjen,,1,0,0,2018,2018,2018,3,0,high,one spelling of the name
-name:jos-vermaseren,Jos Vermaseren,,1,0,0,2014,2014,2014,3,4,high,one spelling of the name
-name:k-malecki,K. Malecki,,1,0,0,1998,1998,1998,4,0,high,one spelling of the name
-name:k-permar,K. Permar,,1,0,0,2004,2004,2004,1,30,high,one spelling of the name
-name:kai-lampka,Kai Lampka,,1,0,0,2008,2008,2008,0,42,high,one spelling of the name
-name:karsten-einwich,Karsten Einwich,,1,0,0,2022,2022,2022,4,0,high,one spelling of the name
-name:katrin-tschirpke,Katrin Tschirpke,,1,0,0,2008,2008,2008,1,28,high,one spelling of the name
-name:khushboo-qayyum,Khushboo Qayyum,,1,0,0,2024,2024,2024,3,0,high,one spelling of the name
-name:l-storme,L. Storme,,1,0,0,2004,2004,2004,1,0,high,one spelling of the name
-name:l-w-casperson,L. W. Casperson,,1,0,0,2002,2002,2002,3,0,high,one spelling of the name
-name:larysa-titarenko,Larysa Titarenko,,1,0,0,2012,2012,2012,2,12,high,one spelling of the name
-name:laura-tague,Laura Tague,,1,0,0,2012,2012,2012,4,0,high,one spelling of the name
-name:licia-monfrini,Licia Monfrini,,1,0,0,2022,2022,2022,2,0,high,one spelling of the name
-name:lorenzo-lago,Lorenzo Lago,,1,0,0,2012,2012,2012,2,0,high,one spelling of the name
-name:lutz-schammer,Lutz Schammer,,1,0,0,2024,2024,2024,4,0,high,one spelling of the name
-name:m-baumann,M. Baumann,,1,0,0,1998,1998,1998,2,20,high,one spelling of the name
-name:m-becvar,M. Bečvář,,1,0,0,2002,2002,2002,1,0,high,one spelling of the name
-name:m-burns,M. Burns,,1,0,0,1998,1998,1998,3,0,high,one spelling of the name
-name:m-eric-mccay,M. Eric McCay,,1,0,0,2012,2012,2012,2,0,high,one spelling of the name
-name:m-fujita,M. Fujita,,1,0,0,2000,2000,2000,0,44,high,one spelling of the name
-name:m-ghasemzadeh,M. GhasemZadeh,,1,0,0,2004,2004,2004,2,14,high,one spelling of the name
-name:m-groebel,M. Groebel,,1,0,0,1994,1994,1994,3,7,high,one spelling of the name
-name:m-pivtoraiko,M. Pivtoraiko,,1,0,0,2002,2002,2002,3,0,high,one spelling of the name
-name:m-robert,M. Robert,,1,0,0,1996,1996,1996,4,0,high,one spelling of the name
-name:m-theobald,M. Theobald,,1,0,0,1994,1994,1994,4,0,high,one spelling of the name
-name:m-tombak,M. Tombak,,1,0,0,2004,2004,2004,4,1,high,one spelling of the name
-name:marcel-merten,Marcel Merten,,1,0,0,2022,2022,2022,3,0,high,one spelling of the name
-name:marten-gollucke,Marten Gollücke,,1,0,0,2026,2026,2026,2,0,high,one spelling of the name
-name:matteo-moroni,Matteo Moroni,,1,0,0,2014,2014,2014,2,0,high,one spelling of the name
-name:matthias-bo-stuart,Matthias Bo Stuart,,1,0,0,2026,2026,2026,3,0,high,one spelling of the name
-name:micah-a-thornton,Micah A. Thornton,,1,0,0,2014,2014,2014,1,0,high,one spelling of the name
-name:michael-lindig,Michael Lindig,,1,0,0,2012,2012,2012,2,13,high,one spelling of the name
-name:michal-zacek,Michal Žáček,,1,0,0,2026,2026,2026,2,0,high,one spelling of the name
-name:michiel-boes,Michiel Boes,,1,0,0,2010,2010,2010,2,0,high,one spelling of the name
-name:mohammed-e-djeridane,Mohammed E. Djeridane,,1,0,0,2022,2022,2022,3,0,high,one spelling of the name
-name:n-drechsler,N. Drechsler,,1,0,0,2000,2000,2000,4,0,high,one spelling of the name
-name:nabila-abdessaied,Nabila Abdessaied,,1,0,0,2014,2014,2014,2,0,high,one spelling of the name
-name:olena-hebda,Olena Hebda,,1,0,0,2012,2012,2012,2,12,high,one spelling of the name
-name:p-astola,P. Astola,,1,0,0,2016,2016,2016,3,0,high,one spelling of the name
-name:p-barth,P. Barth,,1,0,0,1996,1996,1996,2,9,high,one spelling of the name
-name:pan-nguyen-thuy,Pan Nguyen Thuy,,1,0,0,1998,1998,1998,1,0,high,one spelling of the name
-name:pantelimon-stanica,Pantelimon Stănică,,1,0,0,2012,2012,2012,2,0,high,one spelling of the name
-name:paramik-dasgupta,Paramik Dasgupta,,1,0,0,2014,2014,2014,2,0,high,one spelling of the name
-name:parthasarathi-dasgupta,Parthasarathi Dasgupta,,1,0,0,2014,2014,2014,2,0,high,one spelling of the name
-name:pavel-kubalik,Pavel Kubalík,,1,0,0,2006,2006,2006,2,0,high,one spelling of the name
-name:r-brinkmann,R. Brinkmann,,1,0,0,2004,2004,2004,1,21,high,one spelling of the name
-name:r-malvi,R. Malvi,,1,0,0,1998,1998,1998,2,0,high,one spelling of the name
-name:r-preussmann,R. Preußmann,,1,0,0,1996,1996,1996,1,23,high,one spelling of the name
-name:r-richter,R. Richter,,1,0,0,1996,1996,1996,2,6,high,one spelling of the name
-name:r-scheuring,R. Scheuring,,1,0,0,1994,1994,1994,3,7,high,one spelling of the name
-name:r-vasilyev,R. Vasilyev,,1,0,0,2004,2004,2004,2,11,high,one spelling of the name
-name:raphael-van-laer,Raphaël Van Laer,,1,0,0,2012,2012,2012,2,0,high,one spelling of the name
-name:rudolf-blazek,Rudolf Blazek,,1,0,0,2014,2014,2014,2,0,high,one spelling of the name
-name:rudiger-ehlers,Rüdiger Ehlers,,1,0,0,2018,2018,2018,3,2,high,one spelling of the name
-name:s-chakraborty,S. Chakraborty,,1,0,0,2000,2000,2000,2,0,high,one spelling of the name
-name:s-grygiel,S. Grygiel,,1,0,0,1998,1998,1998,3,0,high,one spelling of the name
-name:s-horeth,S. Höreth,,1,0,0,2002,2002,2002,1,0,high,one spelling of the name
-name:s-ruppertz,S. Ruppertz,,1,0,0,1996,1996,1996,1,0,high,one spelling of the name
-name:s-takada,S. Takada,,1,0,0,2004,2004,2004,2,17,high,one spelling of the name
-name:s-verma,S. Verma,,1,0,0,2004,2004,2004,1,30,high,one spelling of the name
-name:satyam-shubham,Satyam Shubham,,1,0,0,2026,2026,2026,1,22,high,one spelling of the name
-name:sazzad-hossain,Sazzad Hossain,,1,0,0,2010,2010,2010,2,0,high,one spelling of the name
-name:shin-ichi-wakabayashi,Shin'ichi Wakabayashi,,1,0,0,2014,2014,2014,1,32,high,one spelling of the name
-name:shin-ichi-minato,Shin-ichi Minato,,1,0,0,2010,2010,2010,0,45,high,one spelling of the name
-name:shinobu-nagayama,Shinobu Nagayama,,1,0,0,2014,2014,2014,1,32,high,one spelling of the name
-name:siang-yun-lee,Siang-Yun Lee,,1,0,0,2022,2022,2022,2,2,high,one spelling of the name
-name:stelvio-cimato,Stelvio Cimato,,1,0,0,2014,2014,2014,2,0,high,one spelling of the name
-name:steven-vandenbrande,Steven Vandenbrande,,1,0,0,2012,2012,2012,2,0,high,one spelling of the name
-name:stijn-de-baerdemacker,Stijn De Baerdemacker,,1,0,0,2014,2014,2014,1,0,high,one spelling of the name
-name:stuart-w-schneider,Stuart W. Schneider,,1,0,0,2016,2016,2016,1,0,high,one spelling of the name
-name:subhrajit-sinha-roy,Subhrajit Sinha Roy,,1,0,0,2012,2012,2012,4,0,high,one spelling of the name
-name:t-araki,T. Araki,,1,0,0,2004,2004,2004,0,46,high,one spelling of the name
-name:t-beierlein,T. Beierlein,,1,0,0,2004,2004,2004,2,0,high,one spelling of the name
-name:t-dobrev,T. Dobrev,,1,0,0,2000,2000,2000,1,0,high,one spelling of the name
-name:t-kasper,T. Kasper,,1,0,0,1996,1996,1996,2,9,high,one spelling of the name
-name:t-schubert,T. Schubert,,1,0,0,2000,2000,2000,4,0,high,one spelling of the name
-name:thilo-vortler,Thilo Vörtler,,1,0,0,2022,2022,2022,4,0,high,one spelling of the name
-name:thomas-kern,Thomas Kern,,1,0,0,2014,2014,2014,2,0,high,one spelling of the name
-name:thomas-klotz,Thomas Klotz,,1,0,0,2012,2012,2012,2,13,high,one spelling of the name
-name:thomas-schlogl,Thomas Schlögl,,1,0,0,2024,2024,2024,1,0,high,one spelling of the name
-name:till-kolditz,Till Kolditz,,1,0,0,2016,2016,2016,4,0,high,one spelling of the name
-name:tim-warode,Tim Warode,,1,0,0,2006,2006,2006,2,0,high,one spelling of the name
-name:tjark-petersen,Tjark Petersen,,1,0,0,2026,2026,2026,3,0,high,one spelling of the name
-name:tomas-karnagel,Tomas Karnagel,,1,0,0,2016,2016,2016,4,0,high,one spelling of the name
-name:u-wong,U. Wong,,1,0,0,2002,2002,2002,1,0,high,one spelling of the name
-name:v-andreeva,V. Andreeva,,1,0,0,2004,2004,2004,2,3,high,one spelling of the name
-name:v-klotz,V. Klotz,,1,0,0,2004,2004,2004,2,14,high,one spelling of the name
-name:v-manquinho,V. Manquinho,,1,0,0,1998,1998,1998,2,19,high,one spelling of the name
-name:v-tomashau,V. Tomashau,,1,0,0,2000,2000,2000,0,47,high,one spelling of the name
-name:v-tomashev,V. Tomashev,,1,0,0,2002,2002,2002,2,5,high,one spelling of the name
-name:valery-p-suprun,Valery P. Suprun,,1,0,0,2012,2012,2012,1,0,high,one spelling of the name
-name:volker-zerbe,Volker Zerbe,,1,0,0,1994,1994,1994,0,48,high,one spelling of the name
-name:w-eisele,W. Eisele,,1,0,0,2000,2000,2000,0,49,high,one spelling of the name
-name:w-gunther,W. Günther,,1,0,0,1998,1998,1998,1,0,high,one spelling of the name
-name:wolfgang-lehner,Wolfgang Lehner,,1,0,0,2016,2016,2016,4,0,high,one spelling of the name
-name:x-song,X. Song,,1,0,0,2002,2002,2002,3,0,high,one spelling of the name
-name:yaara-neumeier,Yaara Neumeier,,1,0,0,2016,2016,2016,2,0,high,one spelling of the name
-name:yavuz-can,Yavuz Can,,1,0,0,2016,2016,2016,2,18,high,one spelling of the name
-name:z-tosic,Z. Tošić,,1,0,0,2000,2000,2000,5,0,high,one spelling of the name
-name:z-zhang,Z. Zhang,,1,0,0,1996,1996,1996,1,0,high,one spelling of the name
-name:zahra-sasanian,Zahra Sasanian,,1,0,0,2010,2010,2010,1,0,high,one spelling of the name
-name:martin-franzle,Martin Fränzle,,0,2,0,2022,2024,2022 2024,0,-1,medium,"speaker or session chair only, known by name"
-name:ahmed-hemani,Ahmed Hemani,,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
-name:christoph-luth,Christoph Lüth,,0,1,0,2024,2024,2024,0,-1,medium,"speaker or session chair only, known by name"
-name:daniela-kaufmann,Daniela Kaufmann,,0,1,0,2020,2020,2020,0,-1,medium,"speaker or session chair only, known by name"
-name:frank-sill-torres,Frank Sill Torres,,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
-name:hussam-amrouch,Hussam Amrouch,,0,1,0,2020,2020,2020,0,-1,medium,"speaker or session chair only, known by name"
-name:jan-peleska,Jan Peleska,,0,1,0,2024,2024,2024,0,-1,medium,"speaker or session chair only, known by name"
-name:lars-hedrich,Lars Hedrich,,0,1,0,2024,2024,2024,0,-1,medium,"speaker or session chair only, known by name"
-name:payam-habiby,Payam Habiby,,0,0,1,2022,2022,2022,0,-1,medium,"speaker or session chair only, known by name"
-name:philipp-niemann,Philipp Niemann,,0,0,1,2022,2022,2022,0,-1,medium,"speaker or session chair only, known by name"
-name:rainer-koschke,Rainer Koschke,,0,1,0,2024,2024,2024,0,-1,medium,"speaker or session chair only, known by name"
-name:stefan-frehse,Stefan Frehse,,0,1,0,2022,2022,2022,0,-1,medium,"speaker or session chair only, known by name"
-name:tim-guneysu,Tim Güneysu,,0,1,0,2018,2018,2018,0,-1,medium,"speaker or session chair only, known by name"
-name:verena-klos,Verena Klös,,0,1,0,2024,2024,2024,0,-1,medium,"speaker or session chair only, known by name"
-name:vincent-c-gaudet,Vincent C. Gaudet,,0,1,0,2012,2012,2012,0,-1,medium,"speaker or session chair only, known by name"
+person_id,name,other_spellings,papers,posters,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:bernd-steinbach,Bernd Steinbach,B. Steinbach,42,0,0,3,1994,2026,1994 1996 1998 2000 2002 2004 2006 2008 2010 2012 2014 2016 2018 2020 2022 2024 2026,27,0,high,"short and full spellings of one name, with shared co-authors"
+name:r-s-stankovic,Radomir S. Stanković,Radomir Stanković; R. S. Stanković; R. Stanković,26,0,0,0,2000,2022,2000 2002 2004 2006 2008 2010 2012 2014 2016 2018 2020 2022,21,0,high,"short and full spellings of one name, with shared co-authors"
+name:r-drechsler,Rolf Drechsler,R. Drechsler,21,0,0,5,1994,2026,1994 1996 1998 2000 2002 2004 2006 2008 2012 2014 2016 2018 2020 2022 2024 2026,37,0,high,"short and full spellings of one name, with shared co-authors"
+name:w-m-wendler,Wolf-Michael Wendler,W.-M. Wendler,19,0,0,0,2000,2014,2000 2002 2004 2006 2008 2010 2012 2014,0,50,medium,short spelling (initials) joined to the only matching full name; no shared co-author
+name:p-fiser,Petr Fišer,P. Fišer,18,0,0,1,2000,2026,2000 2002 2004 2006 2008 2010 2012 2014 2016 2018 2020 2024 2026,11,0,high,"short and full spellings of one name, with shared co-authors"
+name:claudio-moraga,Claudio Moraga,,17,0,0,0,2012,2022,2012 2014 2016 2018 2020 2022,10,0,high,one spelling of the name
+name:m-a-perkowski,Marek Perkowski,M. Perkowski; M.A. Perkowski,17,0,0,0,1994,2010,1994 1996 1998 2000 2002 2004 2010,29,0,high,"short and full spellings of one name, with shared co-authors"
+name:christian-posthoff,Christian Posthoff,Ch. Posthoff,16,0,0,0,1996,2022,1996 2000 2002 2006 2008 2010 2012 2014 2016 2018 2020 2022,7,0,high,"checked (same): Ch. Posthoff (2000, 2002) writes with B. Steinbach on Boolean equations and SAT, like Christian Posthoff in every later year"
+name:j-astola,Jaakko Astola,Jaakko T. Astola; J. Astola; J. T. Astola,16,0,0,0,2000,2020,2000 2002 2004 2006 2008 2010 2012 2016 2018 2020,10,0,high,"short and full spellings of one name, with shared co-authors"
+name:a-bernasconi,Anna Bernasconi,A. Bernasconi,12,0,0,0,1998,2026,1998 2000 2002 2008 2010 2012 2016 2018 2022 2024 2026,13,0,high,"short and full spellings of one name, with shared co-authors"
+name:jan-schmidt,Jan Schmidt,,12,0,0,0,2006,2026,2006 2008 2010 2012 2014 2016 2018 2020 2024 2026,4,0,high,one spelling of the name
+name:m-stankovic,Milena Stanković,M. Stanković,12,0,0,0,2000,2022,2000 2004 2010 2012 2014 2016 2018 2020 2022,6,0,high,"short and full spellings of one name, with shared co-authors"
+name:a-d-zakrevskij,Arkadij Zakrevskij,A. Zakrevskij; A. D. Zakrevskij,10,0,0,0,1996,2010,1996 1998 2000 2002 2004 2006 2008 2010,3,0,high,"short and full spellings of one name, with shared co-authors"
+name:v-ciriani,Valentina Ciriani,V. Ciriani,10,0,0,0,2002,2026,2002 2008 2010 2012 2014 2016 2022 2024 2026,13,0,high,"short and full spellings of one name, with shared co-authors"
+name:g-dueck,Gerhard W. Dueck,Gerhard Dueck; G. W. Dueck; G. Dueck,9,0,0,1,1998,2020,1998 2004 2008 2010 2012 2014 2016 2018 2020,15,0,medium,short spelling (initials) joined to the only matching full name; no shared co-author
+name:osnat-keren,Osnat Keren,,9,0,0,0,2006,2016,2006 2008 2010 2012 2016,8,0,high,one spelling of the name
+name:p-kerntopf,Pawel Kerntopf,Paweł Kerntopf; P. Kerntopf,9,0,0,0,2002,2018,2002 2004 2008 2010 2012 2014 2016 2018,8,0,medium,short spelling (initials) joined to the only matching full name; no shared co-author
+name:danila-a-gorodecky,Danila Gorodecky,Danila A. Gorodecky,8,0,0,1,2012,2026,2012 2014 2016 2018 2020 2022 2024 2026,5,0,medium,short spelling (initials) joined to the only matching full name; no shared co-author
+name:ilya-levin,Ilya Levin,,8,0,0,0,2006,2012,2006 2008 2010 2012,6,0,high,one spelling of the name
+name:gorschwin-fey,Görschwin Fey,Goerschwin Fey; G. Fey,7,0,1,2,2002,2026,2002 2004 2006 2010 2018 2022 2024 2026,10,0,high,"checked (same): 'oe' is the German way to write 'ö'; G. Fey (2002, 2004) writes with R. Drechsler, as Görschwin Fey did in Bremen; the 2024 programme prints both spellings"
+name:a-de-vos,Alexis De Vos,A. De Vos,7,0,0,0,2004,2014,2004 2006 2008 2010 2012 2014,8,0,medium,short spelling (initials) joined to the only matching full name; no shared co-author
+name:l-cheremisinova,Liudmila Cheremisinova,L. Cheremisinova,7,0,0,0,2002,2020,2002 2004 2008 2010 2020,2,16,medium,short spelling (initials) joined to the only matching full name; no shared co-author
+name:oliver-keszocze,Oliver Keszöcze,Oliver Keszocze; Oliver Keszoecze,6,0,0,4,2016,2026,2016 2018 2020 2022 2024 2026,10,0,high,"checked (same): 'oe' is the German way to write 'ö'; all papers from Bremen / Erlangen on SAT, approximate logic and HDLs"
+name:d-michael-miller,D. Michael Miller,Michael D. Miller; Michael Miller,6,0,0,0,2008,2020,2008 2010 2012 2018 2020,7,0,high,checked (same): D. Michael Miller (University of Victoria) works on reversible circuits with Gerhard Dueck; the 2020 paper is with G. Dueck; the 2010 paper prints 'Michael D. Miller'
+name:christina-dorotska,Ch. Dorotska,Christina Dorotska,5,0,0,0,2000,2006,2000 2002 2004 2006,4,0,high,checked (same): Ch. Dorotska (2000-2004) and Christina Dorotska (2006) write with B. Steinbach at TU Freiberg on ternary vectors and software models
+name:d-k-das,Debesh K. Das,D. K. Das,5,0,0,0,2000,2016,2000 2002 2012 2014 2016,11,0,medium,short spelling (initials) joined to the only matching full name; no shared co-author
+name:k-egiazarian,K. Egiazarian,,5,0,0,0,2000,2004,2000 2004,4,0,high,one spelling of the name
+name:m-lukac,Martin Lukac,M. Lukac,5,0,0,0,2002,2018,2002 2010 2016 2018,9,0,high,"short and full spellings of one name, with shared co-authors"
+name:suzana-stojkovic,Suzana Stojković,,5,0,0,0,2012,2018,2012 2014 2016 2018,5,0,high,one spelling of the name
+name:yuri-pottosin,Yu.V. Pottosin,Yuri Pottosin; Y. Pottosin,5,0,0,0,2000,2016,2000 2002 2004 2006 2016,3,5,high,"checked (same): Yuri (Yu. V.) Pottosin of the United Institute of Informatics Problems, Minsk: decomposition of Boolean function systems with E. Shestakov in 2000, 2002, 2004 and 2006"
+name:a-mishchenko,A. Mishchenko,,4,0,0,0,2000,2002,2000 2002,7,0,high,one spelling of the name
+name:dieter-bochmann,Dieter Bochmann,D. Bochmann,4,0,0,0,1994,2000,1994 1996 2000,5,0,medium,short spelling (initials) joined to the only matching full name; no shared co-author
+name:e-shestakov,Eugeny Shestakov,E. Shestakov,4,0,0,0,2000,2006,2000 2002 2004 2006,3,5,high,"short and full spellings of one name, with shared co-authors"
+name:jon-t-butler,Jon T. Butler,,4,0,0,0,2010,2016,2010 2012 2016,4,0,high,one spelling of the name
+name:kay-hesse,Kay Hesse,K. Hesse,4,0,0,0,1994,1998,1994 1996 1998,1,0,medium,short spelling (initials) joined to the only matching full name; no shared co-author
+name:mathias-soeken,Mathias Soeken,,4,0,0,0,2012,2018,2012 2014 2016 2018,6,0,high,one spelling of the name
+name:rudolf-berghammer,Rudolf Berghammer,,4,0,0,0,2008,2016,2008 2010 2014 2016,1,31,high,one spelling of the name
+name:s-n-yanushkevich,Svetlana N. Yanushkevich,S. Yanushkevich; S. N. Yanushkevich,4,0,0,0,1996,2006,1996 1998 2000 2006,9,0,medium,short spelling (initials) joined to the only matching full name; no shared co-author
+name:t-sasao,Tsutomu Sasao,T. Sasao,4,0,0,0,2002,2026,2002 2016 2026,6,0,medium,short spelling (initials) joined to the only matching full name; no shared co-author
+name:b-b-bhattacharya,Bhargab B. Bhattacharya,B. B. Bhattacharya,3,0,0,0,2000,2016,2000 2002 2016,5,0,medium,short spelling (initials) joined to the only matching full name; no shared co-author
+name:c-files,C. Files,,3,0,0,0,1996,2000,1996 1998 2000,8,0,high,one spelling of the name
+name:c-lang,C. Lang,,3,0,0,0,1996,1998,1996 1998,2,0,high,one spelling of the name
+name:dietmar-muller,Dietmar Müller,D. Müller,3,0,0,0,1994,1996,1994 1996,3,6,high,"short and full spellings of one name, with shared co-authors"
+name:d-frohlich,Dominik Fröhlich,D. Fröhlich,3,0,0,0,2002,2006,2002 2004 2006,3,0,high,"short and full spellings of one name, with shared co-authors"
+name:fatima-hadjam,Fatima Hadjam,Fatima Zohra Hadjam,3,0,0,0,2012,2016,2012 2014 2016,1,0,high,"one name, written with and without a middle name"
+name:galina-kempe,Galina Kempe,G. Kempe,3,0,0,0,1994,1998,1994 1996 1998,2,0,medium,short spelling (initials) joined to the only matching full name; no shared co-author
+name:h-kubatova,Hana Kubátová,H. Kubátová,3,0,0,0,2002,2006,2002 2004 2006,3,0,high,"short and full spellings of one name, with shared co-authors"
+name:krzysztof-podlaski,Krzysztof Podlaski,,3,0,0,0,2016,2018,2016 2018,3,0,high,one spelling of the name
+name:l-jozwiak,L. Jóźwiak,,3,0,0,0,1998,1998,1998,5,0,high,one spelling of the name
+name:marek-szyprowski,Marek Szyprowski,,3,0,0,0,2008,2012,2008 2010 2012,1,0,high,one spelling of the name
+name:matthias-werner,Matthias Werner,,3,0,0,0,2012,2016,2012 2014 2016,5,0,high,one spelling of the name
+name:milos-radmanovic,Miloš Radmanović,,3,0,0,0,2014,2018,2014 2016 2018,3,0,high,one spelling of the name
+name:mitchell-a-thornton,Mitchell A. Thornton,,3,0,0,0,2008,2014,2008 2014,2,0,high,one spelling of the name
+name:rainer-r-barthel,Rainer R. Barthel,R. Barthel,3,0,0,0,1994,1998,1994 1996 1998,2,20,medium,short spelling (initials) joined to the only matching full name; no shared co-author
+name:renatus-rohde,Renatus Rohde,R. Rohde,3,0,0,0,1994,1998,1994 1996 1998,2,20,high,"short and full spellings of one name, with shared co-authors"
+name:r-kohut,Roman Kohut,R. Kohut,3,0,0,0,2002,2006,2002 2004 2006,2,0,high,"short and full spellings of one name, with shared co-authors"
+name:stanislav-stankovic,Stanislav Stanković,,3,0,0,0,2006,2012,2006 2010 2012,3,0,high,one spelling of the name
+name:v-shmerko,Vlad P. Shmerko,V. Shmerko,3,0,0,0,1998,2006,1998 2000 2006,9,0,medium,short spelling (initials) joined to the only matching full name; no shared co-author
+name:y-novikov,Y. Novikov,,3,0,0,0,2000,2004,2000 2002 2004,2,21,high,one spelling of the name
+name:daniel-grosse,Daniel Große,,2,0,0,1,2008,2022,2008 2020 2022,6,0,high,one spelling of the name
+name:muhammad-hassan,Muhammad Hassan,,2,0,0,1,2022,2024,2022 2024,6,0,high,one spelling of the name
+name:r-ubar,Raimund Ubar,R. Ubar,2,0,1,0,2002,2012,2002 2004 2012,4,1,medium,short spelling (initials) joined to the only matching full name; no shared co-author
+name:a-i-gaidukov,A. I. Gaidukov,A. Gaidukov,2,0,0,0,2000,2002,2000 2002,1,10,medium,short spelling (initials) joined to the only matching full name; no shared co-author
+name:a-jutman,A. Jutman,,2,0,0,0,2002,2004,2002 2004,4,1,high,one spelling of the name
+name:a-matrosova,A. Matrosova,,2,0,0,0,2004,2014,2004 2014,3,3,high,one spelling of the name
+name:a-mohais,A. Mohais,,2,0,0,0,2000,2000,2000,1,0,high,one spelling of the name
+name:a-fellah,Abdelaziz Fellah,A. Fellah,2,0,0,0,2004,2006,2004 2006,0,33,medium,short spelling (initials) joined to the only matching full name; no shared co-author
+name:b-becker,B. Becker,,2,0,0,0,1994,2000,1994 2000,7,0,high,one spelling of the name
+name:bhavani-sampathkumar,Bhavani Priya Sampath Kumar,Bhavani Sampathkumar,2,0,0,0,2026,2026,2026,3,8,high,"checked (same): IWSBP 2026 prints both spellings in two papers with the same three co-authors (R. Das, P. Kalla, F. Enescu)"
+name:david-toman,David Toman,,2,0,0,0,2008,2010,2008 2010,1,0,high,one spelling of the name
+name:dmitry-cheremisinov,Dmitry Cheremisinov,,2,0,0,0,2008,2020,2008 2020,1,16,high,one spelling of the name
+name:dmitry-novikov,Dmitry Novikov,,2,0,0,0,2008,2010,2008 2010,1,16,high,one spelling of the name
+name:fabrizio-luccio,Fabrizio Luccio,,2,0,0,0,2008,2018,2008 2018,4,0,high,one spelling of the name
+name:florian-enescu,Florian Enescu,,2,0,0,0,2026,2026,2026,3,8,high,one spelling of the name
+name:gabriella-trucco,Gabriella Trucco,G. Trucco,2,0,0,0,2012,2016,2012 2016,5,0,high,"short and full spellings of one name, with shared co-authors"
+name:gianmarco-cuciniello,Gianmarco Cuciniello,,2,0,0,0,2024,2026,2024 2026,3,0,high,one spelling of the name
+name:giovanni-de-micheli,Giovanni De Micheli,,2,0,0,0,2018,2022,2018 2022,4,2,high,one spelling of the name
+name:gurkan-uygur,Gürkan Uygur,,2,0,0,0,2016,2016,2016,1,27,high,one spelling of the name
+name:heinz-riener,Heinz Riener,,2,0,0,0,2018,2022,2018 2022,4,2,high,one spelling of the name
+name:i-vasilkova,I. Vasilkova,,2,0,0,0,2000,2002,2000 2002,1,0,high,one spelling of the name
+name:j-hlavicka,J. Hlavička,,2,0,0,0,2000,2002,2000 2002,1,0,high,one spelling of the name
+name:j-raik,J. Raik,,2,0,0,0,2002,2004,2002 2004,4,1,high,one spelling of the name
+name:j-silva,J. Silva,,2,0,0,0,1998,1998,1998,2,19,high,one spelling of the name
+name:kenneth-schmitz,Kenneth Schmitz,,2,0,0,0,2018,2018,2018,4,0,high,one spelling of the name
+name:leonel-sousa,Leonel Sousa,,2,0,0,0,2022,2026,2022 2026,2,0,high,one spelling of the name
+name:linda-pagli,Linda Pagli,,2,0,0,0,2008,2018,2008 2018,4,0,high,one spelling of the name
+name:luca-muller,Luca Müller,Luca Mueller,2,0,0,0,2024,2026,2024 2026,2,0,high,"checked (same): 'ue' is the German way to write 'ü'; both papers on SAT and verification with Rolf Drechsler (2024, 2026)"
+name:le-trung-quoc,Lê Trung Quôc,,2,0,0,0,1994,1994,1994,0,43,high,one spelling of the name
+name:md-mazder-rahman,Md. Mazder Rahman,,2,0,0,0,2012,2014,2012 2014,1,0,high,one spelling of the name
+name:m-gossel,Michael Gössel,M. Gössel,2,0,0,0,2012,2014,2012 2014,6,0,medium,short spelling (initials) joined to the only matching full name; no shared co-author
+name:michitaka-kameyama,Michitaka Kameyama,,2,0,0,0,2010,2016,2010 2016,4,0,high,one spelling of the name
+name:n-toropov,Nikolaj Toropov,N. Toropov,2,0,0,0,1998,2008,1998 2008,1,0,high,"short and full spellings of one name, with shared co-authors"
+name:p-bibilo,Petr Bibilo,P. Bibilo,2,0,0,0,1998,2020,1998 2020,1,0,medium,short spelling (initials) joined to the only matching full name; no shared co-author
+name:priyank-kalla,Priyank Kalla,,2,0,0,0,2026,2026,2026,3,8,high,one spelling of the name
+name:r-k-brayton,R. K. Brayton,,2,0,0,0,2002,2016,2002 2016,5,0,high,one spelling of the name
+name:ritaja-das,Ritaja Das,,2,0,0,0,2026,2026,2026,3,8,high,one spelling of the name
+name:robert-wille,Robert Wille,,2,0,0,0,2008,2012,2008 2012,6,0,high,one spelling of the name
+name:s-f-vinokurov,S. F. Vinokurov,,2,0,0,0,2000,2002,2000 2002,2,10,high,one spelling of the name
+name:s-guthridge,S. Guthridge,,2,0,0,0,2002,2002,2002,1,0,high,one spelling of the name
+name:s-ostanin,S. Ostanin,,2,0,0,0,2004,2014,2004 2014,3,3,high,one spelling of the name
+name:sebastian-m-sattler,Sebastian M. Sattler,,2,0,0,0,2016,2016,2016,1,27,high,one spelling of the name
+name:stefan-bolus,Stefan Bolus,,2,0,0,0,2010,2014,2010 2014,1,31,high,one spelling of the name
+name:t-villa,Tiziano Villa,T. Villa,2,0,0,0,2016,2018,2016 2018,5,0,medium,short spelling (initials) joined to the only matching full name; no shared co-author
+name:torsten-schleinig,Torsten Schleinig,T. Schleinig,2,0,0,0,1994,1996,1994 1996,1,6,high,"short and full spellings of one name, with shared co-authors"
+name:v-yu-skobtsov,V. Yu. Skobtsov,,2,0,0,0,2008,2012,2008 2012,2,15,high,one spelling of the name
+name:vladimir-ostrovsky,Vladimir Ostrovsky,,2,0,0,0,2006,2008,2006 2008,3,0,high,one spelling of the name
+name:yu-a-skobtsov,Yu. A. Skobtsov,,2,0,0,0,2008,2012,2008 2012,2,15,high,one spelling of the name
+name:yvan-van-rentergem,Yvan Van Rentergem,,2,0,0,0,2006,2008,2006 2008,1,0,high,one spelling of the name
+name:bernhard-j-berger,Bernhard J. Berger,Bernhard Berger,1,0,0,2,2024,2026,2024 2026,2,0,medium,short spelling (initials) joined to the only matching full name; no shared co-author
+name:chandan-kumar-jha,Chandan Kumar Jha,,1,0,0,1,2024,2026,2024 2026,3,0,high,one spelling of the name
+name:sebastian-huhn,Sebastian Huhn,,1,0,0,1,2022,2022,2022,3,0,high,one spelling of the name
+name:a-bockmayr,A. Bockmayr,,1,0,0,0,1996,1996,1996,2,9,high,one spelling of the name
+name:a-buller,A. Buller,,1,0,0,0,2002,2002,2002,3,0,high,one spelling of the name
+name:a-dmitiriev,A. Dmitiriev,,1,0,0,0,2012,2012,2012,4,0,high,one spelling of the name
+name:a-morozov,A. Morozov,,1,0,0,0,2012,2012,2012,4,0,high,one spelling of the name
+name:a-n-al-rabadi,A. N. Al-Rabadi,,1,0,0,0,2002,2002,2002,3,0,high,one spelling of the name
+name:a-oliveira,A. Oliveira,,1,0,0,0,1998,1998,1998,2,19,high,one spelling of the name
+name:a-peder,A. Peder,,1,0,0,0,2004,2004,2004,4,1,high,one spelling of the name
+name:a-reis,A. Reis,,1,0,0,0,1996,1996,1996,4,0,high,one spelling of the name
+name:a-s-baluck,A. S. Baluck,,1,0,0,0,2002,2002,2002,1,10,high,one spelling of the name
+name:a-sarabi,A. Sarabi,,1,0,0,0,1994,1994,1994,4,0,high,one spelling of the name
+name:a-sudnitson,A. Sudnitson,,1,0,0,0,2004,2004,2004,2,11,high,one spelling of the name
+name:ahmad-al-zoubi,Ahmad Al-Zoubi,,1,0,0,0,2022,2022,2022,1,0,high,one spelling of the name
+name:alberto-garcia-ortiz,Alberto Garcia-Ortiz,,1,0,0,0,2024,2024,2024,4,0,high,one spelling of the name
+name:alexander-barkalov,Alexander Barkalov,,1,0,0,0,2012,2012,2012,2,12,high,one spelling of the name
+name:alexander-finder,Alexander Finder,,1,0,0,0,2010,2010,2010,1,0,high,one spelling of the name
+name:alexandre-c-r-da-silva,Alexandre C. R. da Silva,,1,0,0,0,2018,2018,2018,3,0,high,one spelling of the name
+name:amir-najafi,Amir Najafi,,1,0,0,0,2024,2024,2024,4,0,high,one spelling of the name
+name:andrei-karatkevich,Andrei Karatkevich,,1,0,0,0,2012,2012,2012,0,34,high,one spelling of the name
+name:annika-heil,Annika Heil,,1,0,0,0,2022,2022,2022,1,0,high,one spelling of the name
+name:ansuman-banerjee,Ansuman Banerjee,,1,0,0,0,2026,2026,2026,1,22,high,one spelling of the name
+name:ariel-burg,Ariel Burg,,1,0,0,0,2012,2012,2012,2,0,high,one spelling of the name
+name:arne-meier,Arne Meier,,1,0,0,0,2012,2012,2012,0,35,high,one spelling of the name
+name:arved-friedemann,Arved Friedemann,,1,0,0,0,2026,2026,2026,3,0,high,one spelling of the name
+name:aske-plaat,Aske Plaat,,1,0,0,0,2014,2014,2014,3,4,high,one spelling of the name
+name:asma-taheri-monfared,Asma Taheri Monfared,,1,0,0,0,2024,2024,2024,3,0,high,one spelling of the name
+name:b-codenotti,B. Codenotti,,1,0,0,0,2000,2000,2000,1,0,high,one spelling of the name
+name:b-stiefel,B. Stiefel,,1,0,0,0,1996,1996,1996,0,36,high,one spelling of the name
+name:ben-ruijl,Ben Ruijl,,1,0,0,0,2014,2014,2014,3,4,high,one spelling of the name
+name:bernd-straube,Bernd Straube,,1,0,0,0,2012,2012,2012,2,13,high,one spelling of the name
+name:bernd-stohr,Bernd Stöhr,,1,0,0,0,1996,1996,1996,1,23,high,one spelling of the name
+name:bruno-de-o-schmitt,Bruno De O. Schmitt,,1,0,0,0,2018,2018,2018,3,2,high,one spelling of the name
+name:caroline-barbieri,Caroline Barbieri,,1,0,0,0,2018,2018,2018,1,0,high,one spelling of the name
+name:ch-meinel,Ch. Meinel,,1,0,0,0,2004,2004,2004,2,14,high,one spelling of the name
+name:ch-siemers,Ch. Siemers,,1,0,0,0,2004,2004,2004,1,24,high,one spelling of the name
+name:christina-plump,Christina Plump,,1,0,0,0,2024,2024,2024,2,0,high,one spelling of the name
+name:chunhui-wu,Chunhui Wu,,1,0,0,0,2014,2014,2014,1,0,high,one spelling of the name
+name:colin-james,Colin James,,1,0,0,0,2008,2008,2008,1,25,high,one spelling of the name
+name:d-auvergne,D. Auvergne,,1,0,0,0,1996,1996,1996,4,0,high,one spelling of the name
+name:d-e-ivanov,D. E. Ivanov,,1,0,0,0,2008,2008,2008,2,15,high,one spelling of the name
+name:d-maslov,D. Maslov,,1,0,0,0,2004,2004,2004,2,0,high,one spelling of the name
+name:d-sadnikov,D. Sadnikov,,1,0,0,0,2004,2004,2004,2,5,high,one spelling of the name
+name:d-voudouris,D. Voudouris,,1,0,0,0,2004,2004,2004,1,26,high,one spelling of the name
+name:daniel-rodas-bautista,Daniel Rodas Bautista,,1,0,0,0,2016,2016,2016,2,0,high,one spelling of the name
+name:davide-rucci,Davide Rucci,,1,0,0,0,2018,2018,2018,3,0,high,one spelling of the name
+name:debabani-chowdhury,Debabani Chowdhury,,1,0,0,0,2016,2016,2016,3,0,high,one spelling of the name
+name:dirk-habich,Dirk Habich,,1,0,0,0,2016,2016,2016,4,0,high,one spelling of the name
+name:dusan-gajic,Dušan Gajić,,1,0,0,0,2014,2014,2014,3,0,high,one spelling of the name
+name:e-bohl,E. Böhl,,1,0,0,0,2014,2014,2014,0,37,high,one spelling of the name
+name:e-fomina,E. Fomina,,1,0,0,0,2004,2004,2004,2,11,high,one spelling of the name
+name:e-goldberg,E. Goldberg,,1,0,0,0,2000,2000,2000,1,21,high,one spelling of the name
+name:e-klein,E. Klein,,1,0,0,0,1994,1994,1994,3,7,high,one spelling of the name
+name:e-mackensen,E. Mackensen,,1,0,0,0,2000,2000,2000,4,0,high,one spelling of the name
+name:e-pogossova,E. Pogossova,,1,0,0,0,2004,2004,2004,2,0,high,one spelling of the name
+name:edward-hrynkiewicz,Edward Hrynkiewicz,,1,0,0,0,2010,2010,2010,0,38,high,one spelling of the name
+name:emanuel-popovici,Emanuel Popovici,,1,0,0,0,2016,2016,2016,2,0,high,one spelling of the name
+name:eric-paul,Eric Paul,,1,0,0,0,2010,2010,2010,2,0,high,one spelling of the name
+name:evandro-c-ferraz,Evandro C. Ferraz,,1,0,0,0,2018,2018,2018,3,0,high,one spelling of the name
+name:felix-weitkamper,Felix Weitkämper,,1,0,0,0,2020,2020,2020,0,39,high,one spelling of the name
+name:franklin-zhao,Franklin Zhao,,1,0,0,0,2010,2010,2010,2,0,high,one spelling of the name
+name:franziska-sophie-gottsch,Franziska-Sophie Göttsch,,1,0,0,0,2026,2026,2026,1,0,high,one spelling of the name
+name:g-holowinski,G. Holowinski,,1,0,0,0,1998,1998,1998,4,0,high,one spelling of the name
+name:g-negovetic,G. Negovetić,,1,0,0,0,2002,2002,2002,3,0,high,one spelling of the name
+name:g-papakonstantinou,G. Papakonstantinou,,1,0,0,0,2004,2004,2004,1,26,high,one spelling of the name
+name:g-r-pogosyan,G. R. Pogosyan,,1,0,0,0,2004,2004,2004,2,17,high,one spelling of the name
+name:gabriel-shafat,Gabriel Shafat,,1,0,0,0,2012,2012,2012,2,0,high,one spelling of the name
+name:garry-goodwin,Garry Goodwin,,1,0,0,0,2008,2008,2008,1,25,high,one spelling of the name
+name:georg-fischer,Georg Fischer,,1,0,0,0,2016,2016,2016,2,18,high,one spelling of the name
+name:george-kolotov,George Kolotov,,1,0,0,0,2006,2006,2006,3,0,high,one spelling of the name
+name:gianluca-martino,Gianluca Martino,,1,0,0,0,2024,2024,2024,4,0,high,one spelling of the name
+name:grzegorz-abiak,Grzegorz Łabiak,,1,0,0,0,2012,2012,2012,0,40,high,one spelling of the name
+name:gunther-niess,Günther Nieß,,1,0,0,0,2014,2014,2014,2,0,high,one spelling of the name
+name:h-rahaman,H. Rahaman,,1,0,0,0,2002,2002,2002,2,0,high,one spelling of the name
+name:h-richter,H. Richter,,1,0,0,0,2004,2004,2004,1,24,high,one spelling of the name
+name:h-wehlan,H. Wehlan,,1,0,0,0,1994,1994,1994,3,7,high,one spelling of the name
+name:h-j-brand,H.-J. Brand,,1,0,0,0,1996,1996,1996,2,6,high,one spelling of the name
+name:hadi-hosseini,Hadi Hosseini,,1,0,0,0,2010,2010,2010,1,0,high,one spelling of the name
+name:hassen-kassim,Hassen Kassim,,1,0,0,0,2016,2016,2016,2,18,high,one spelling of the name
+name:helena-astola,Helena Astola,,1,0,0,0,2010,2010,2010,2,0,high,one spelling of the name
+name:hermann-meuth,Hermann Meuth,,1,0,0,0,2008,2008,2008,1,28,high,one spelling of the name
+name:hila-rabii,Hila Rabii,,1,0,0,0,2016,2016,2016,2,0,high,one spelling of the name
+name:i-g-rosenberg,I. G. Rosenberg,,1,0,0,0,2004,2004,2004,2,17,high,one spelling of the name
+name:i-kirienko,I. Kirienko,,1,0,0,0,2014,2014,2014,2,3,high,one spelling of the name
+name:i-tabus,I. Tabus,,1,0,0,0,2016,2016,2016,3,0,high,one spelling of the name
+name:ivo-halecek,Ivo Háleček,,1,0,0,0,2018,2018,2018,2,0,high,one spelling of the name
+name:j-c-bioch,J. C. Bioch,,1,0,0,0,2002,2002,2002,0,41,high,one spelling of the name
+name:j-c-muzio,J. C. Muzio,,1,0,0,0,2000,2000,2000,1,29,high,one spelling of the name
+name:j-r-dick,J. R. Dick,,1,0,0,0,2004,2004,2004,2,0,high,one spelling of the name
+name:j-rice,J. Rice,,1,0,0,0,2000,2000,2000,1,29,high,one spelling of the name
+name:j-shi,J. Shi,,1,0,0,0,2004,2004,2004,2,0,high,one spelling of the name
+name:jaap-van-den-herik,Jaap van den Herik,,1,0,0,0,2014,2014,2014,3,4,high,one spelling of the name
+name:jan-de-beule,Jan De Beule,,1,0,0,0,2010,2010,2010,2,0,high,one spelling of the name
+name:jannis-stoppe,Jannis Stoppe,,1,0,0,0,2016,2016,2016,1,0,high,one spelling of the name
+name:jeferson-de-lima-muniz,Jeferson de Lima Muniz,,1,0,0,0,2018,2018,2018,3,0,high,one spelling of the name
+name:jens-schloeter,Jens Schloeter,,1,0,0,0,2018,2018,2018,3,0,high,one spelling of the name
+name:jerzy-jegier,Jerzy Jegier,,1,0,0,0,2014,2014,2014,1,0,high,one spelling of the name
+name:jessica-schiffmann,Jessica Schiffmann,,1,0,0,0,2012,2012,2012,1,0,high,one spelling of the name
+name:jil-tietjen,Jil Tietjen,,1,0,0,0,2018,2018,2018,3,0,high,one spelling of the name
+name:jos-vermaseren,Jos Vermaseren,,1,0,0,0,2014,2014,2014,3,4,high,one spelling of the name
+name:k-malecki,K. Malecki,,1,0,0,0,1998,1998,1998,4,0,high,one spelling of the name
+name:k-permar,K. Permar,,1,0,0,0,2004,2004,2004,1,30,high,one spelling of the name
+name:kai-lampka,Kai Lampka,,1,0,0,0,2008,2008,2008,0,42,high,one spelling of the name
+name:karsten-einwich,Karsten Einwich,,1,0,0,0,2022,2022,2022,4,0,high,one spelling of the name
+name:katrin-tschirpke,Katrin Tschirpke,,1,0,0,0,2008,2008,2008,1,28,high,one spelling of the name
+name:khushboo-qayyum,Khushboo Qayyum,,1,0,0,0,2024,2024,2024,3,0,high,one spelling of the name
+name:l-storme,L. Storme,,1,0,0,0,2004,2004,2004,1,0,high,one spelling of the name
+name:l-w-casperson,L. W. Casperson,,1,0,0,0,2002,2002,2002,3,0,high,one spelling of the name
+name:larysa-titarenko,Larysa Titarenko,,1,0,0,0,2012,2012,2012,2,12,high,one spelling of the name
+name:laura-tague,Laura Tague,,1,0,0,0,2012,2012,2012,4,0,high,one spelling of the name
+name:licia-monfrini,Licia Monfrini,,1,0,0,0,2022,2022,2022,2,0,high,one spelling of the name
+name:lorenzo-lago,Lorenzo Lago,,1,0,0,0,2012,2012,2012,2,0,high,one spelling of the name
+name:lutz-schammer,Lutz Schammer,,1,0,0,0,2024,2024,2024,4,0,high,one spelling of the name
+name:m-baumann,M. Baumann,,1,0,0,0,1998,1998,1998,2,20,high,one spelling of the name
+name:m-becvar,M. Bečvář,,1,0,0,0,2002,2002,2002,1,0,high,one spelling of the name
+name:m-burns,M. Burns,,1,0,0,0,1998,1998,1998,3,0,high,one spelling of the name
+name:m-eric-mccay,M. Eric McCay,,1,0,0,0,2012,2012,2012,2,0,high,one spelling of the name
+name:m-fujita,M. Fujita,,1,0,0,0,2000,2000,2000,0,44,high,one spelling of the name
+name:m-ghasemzadeh,M. GhasemZadeh,,1,0,0,0,2004,2004,2004,2,14,high,one spelling of the name
+name:m-groebel,M. Groebel,,1,0,0,0,1994,1994,1994,3,7,high,one spelling of the name
+name:m-pivtoraiko,M. Pivtoraiko,,1,0,0,0,2002,2002,2002,3,0,high,one spelling of the name
+name:m-robert,M. Robert,,1,0,0,0,1996,1996,1996,4,0,high,one spelling of the name
+name:m-theobald,M. Theobald,,1,0,0,0,1994,1994,1994,4,0,high,one spelling of the name
+name:m-tombak,M. Tombak,,1,0,0,0,2004,2004,2004,4,1,high,one spelling of the name
+name:marcel-merten,Marcel Merten,,1,0,0,0,2022,2022,2022,3,0,high,one spelling of the name
+name:marten-gollucke,Marten Gollücke,,1,0,0,0,2026,2026,2026,2,0,high,one spelling of the name
+name:matteo-moroni,Matteo Moroni,,1,0,0,0,2014,2014,2014,2,0,high,one spelling of the name
+name:matthias-bo-stuart,Matthias Bo Stuart,,1,0,0,0,2026,2026,2026,3,0,high,one spelling of the name
+name:micah-a-thornton,Micah A. Thornton,,1,0,0,0,2014,2014,2014,1,0,high,one spelling of the name
+name:michael-lindig,Michael Lindig,,1,0,0,0,2012,2012,2012,2,13,high,one spelling of the name
+name:michal-zacek,Michal Žáček,,1,0,0,0,2026,2026,2026,2,0,high,one spelling of the name
+name:michiel-boes,Michiel Boes,,1,0,0,0,2010,2010,2010,2,0,high,one spelling of the name
+name:mohammed-e-djeridane,Mohammed E. Djeridane,,1,0,0,0,2022,2022,2022,3,0,high,one spelling of the name
+name:n-drechsler,N. Drechsler,,1,0,0,0,2000,2000,2000,4,0,high,one spelling of the name
+name:nabila-abdessaied,Nabila Abdessaied,,1,0,0,0,2014,2014,2014,2,0,high,one spelling of the name
+name:olena-hebda,Olena Hebda,,1,0,0,0,2012,2012,2012,2,12,high,one spelling of the name
+name:p-astola,P. Astola,,1,0,0,0,2016,2016,2016,3,0,high,one spelling of the name
+name:p-barth,P. Barth,,1,0,0,0,1996,1996,1996,2,9,high,one spelling of the name
+name:pan-nguyen-thuy,Pan Nguyen Thuy,,1,0,0,0,1998,1998,1998,1,0,high,one spelling of the name
+name:pantelimon-stanica,Pantelimon Stănică,,1,0,0,0,2012,2012,2012,2,0,high,one spelling of the name
+name:paramik-dasgupta,Paramik Dasgupta,,1,0,0,0,2014,2014,2014,2,0,high,one spelling of the name
+name:parthasarathi-dasgupta,Parthasarathi Dasgupta,,1,0,0,0,2014,2014,2014,2,0,high,one spelling of the name
+name:pavel-kubalik,Pavel Kubalík,,1,0,0,0,2006,2006,2006,2,0,high,one spelling of the name
+name:r-brinkmann,R. Brinkmann,,1,0,0,0,2004,2004,2004,1,21,high,one spelling of the name
+name:r-malvi,R. Malvi,,1,0,0,0,1998,1998,1998,2,0,high,one spelling of the name
+name:r-preussmann,R. Preußmann,,1,0,0,0,1996,1996,1996,1,23,high,one spelling of the name
+name:r-richter,R. Richter,,1,0,0,0,1996,1996,1996,2,6,high,one spelling of the name
+name:r-scheuring,R. Scheuring,,1,0,0,0,1994,1994,1994,3,7,high,one spelling of the name
+name:r-vasilyev,R. Vasilyev,,1,0,0,0,2004,2004,2004,2,11,high,one spelling of the name
+name:raphael-van-laer,Raphaël Van Laer,,1,0,0,0,2012,2012,2012,2,0,high,one spelling of the name
+name:rudolf-blazek,Rudolf Blazek,,1,0,0,0,2014,2014,2014,2,0,high,one spelling of the name
+name:rudiger-ehlers,Rüdiger Ehlers,,1,0,0,0,2018,2018,2018,3,2,high,one spelling of the name
+name:s-chakraborty,S. Chakraborty,,1,0,0,0,2000,2000,2000,2,0,high,one spelling of the name
+name:s-grygiel,S. Grygiel,,1,0,0,0,1998,1998,1998,3,0,high,one spelling of the name
+name:s-horeth,S. Höreth,,1,0,0,0,2002,2002,2002,1,0,high,one spelling of the name
+name:s-ruppertz,S. Ruppertz,,1,0,0,0,1996,1996,1996,1,0,high,one spelling of the name
+name:s-takada,S. Takada,,1,0,0,0,2004,2004,2004,2,17,high,one spelling of the name
+name:s-verma,S. Verma,,1,0,0,0,2004,2004,2004,1,30,high,one spelling of the name
+name:satyam-shubham,Satyam Shubham,,1,0,0,0,2026,2026,2026,1,22,high,one spelling of the name
+name:sazzad-hossain,Sazzad Hossain,,1,0,0,0,2010,2010,2010,2,0,high,one spelling of the name
+name:shin-ichi-wakabayashi,Shin'ichi Wakabayashi,,1,0,0,0,2014,2014,2014,1,32,high,one spelling of the name
+name:shin-ichi-minato,Shin-ichi Minato,,1,0,0,0,2010,2010,2010,0,45,high,one spelling of the name
+name:shinobu-nagayama,Shinobu Nagayama,,1,0,0,0,2014,2014,2014,1,32,high,one spelling of the name
+name:siang-yun-lee,Siang-Yun Lee,,1,0,0,0,2022,2022,2022,2,2,high,one spelling of the name
+name:stelvio-cimato,Stelvio Cimato,,1,0,0,0,2014,2014,2014,2,0,high,one spelling of the name
+name:steven-vandenbrande,Steven Vandenbrande,,1,0,0,0,2012,2012,2012,2,0,high,one spelling of the name
+name:stijn-de-baerdemacker,Stijn De Baerdemacker,,1,0,0,0,2014,2014,2014,1,0,high,one spelling of the name
+name:stuart-w-schneider,Stuart W. Schneider,,1,0,0,0,2016,2016,2016,1,0,high,one spelling of the name
+name:subhrajit-sinha-roy,Subhrajit Sinha Roy,,1,0,0,0,2012,2012,2012,4,0,high,one spelling of the name
+name:t-araki,T. Araki,,1,0,0,0,2004,2004,2004,0,46,high,one spelling of the name
+name:t-beierlein,T. Beierlein,,1,0,0,0,2004,2004,2004,2,0,high,one spelling of the name
+name:t-dobrev,T. Dobrev,,1,0,0,0,2000,2000,2000,1,0,high,one spelling of the name
+name:t-kasper,T. Kasper,,1,0,0,0,1996,1996,1996,2,9,high,one spelling of the name
+name:t-schubert,T. Schubert,,1,0,0,0,2000,2000,2000,4,0,high,one spelling of the name
+name:thilo-vortler,Thilo Vörtler,,1,0,0,0,2022,2022,2022,4,0,high,one spelling of the name
+name:thomas-kern,Thomas Kern,,1,0,0,0,2014,2014,2014,2,0,high,one spelling of the name
+name:thomas-klotz,Thomas Klotz,,1,0,0,0,2012,2012,2012,2,13,high,one spelling of the name
+name:thomas-schlogl,Thomas Schlögl,,1,0,0,0,2024,2024,2024,1,0,high,one spelling of the name
+name:till-kolditz,Till Kolditz,,1,0,0,0,2016,2016,2016,4,0,high,one spelling of the name
+name:tim-warode,Tim Warode,,1,0,0,0,2006,2006,2006,2,0,high,one spelling of the name
+name:tjark-petersen,Tjark Petersen,,1,0,0,0,2026,2026,2026,3,0,high,one spelling of the name
+name:tomas-karnagel,Tomas Karnagel,,1,0,0,0,2016,2016,2016,4,0,high,one spelling of the name
+name:u-wong,U. Wong,,1,0,0,0,2002,2002,2002,1,0,high,one spelling of the name
+name:v-andreeva,V. Andreeva,,1,0,0,0,2004,2004,2004,2,3,high,one spelling of the name
+name:v-klotz,V. Klotz,,1,0,0,0,2004,2004,2004,2,14,high,one spelling of the name
+name:v-manquinho,V. Manquinho,,1,0,0,0,1998,1998,1998,2,19,high,one spelling of the name
+name:v-tomashau,V. Tomashau,,1,0,0,0,2000,2000,2000,0,47,high,one spelling of the name
+name:v-tomashev,V. Tomashev,,1,0,0,0,2002,2002,2002,2,5,high,one spelling of the name
+name:valery-p-suprun,Valery P. Suprun,,1,0,0,0,2012,2012,2012,1,0,high,one spelling of the name
+name:volker-zerbe,Volker Zerbe,,1,0,0,0,1994,1994,1994,0,48,high,one spelling of the name
+name:w-eisele,W. Eisele,,1,0,0,0,2000,2000,2000,0,49,high,one spelling of the name
+name:w-gunther,W. Günther,,1,0,0,0,1998,1998,1998,1,0,high,one spelling of the name
+name:wolfgang-lehner,Wolfgang Lehner,,1,0,0,0,2016,2016,2016,4,0,high,one spelling of the name
+name:x-song,X. Song,,1,0,0,0,2002,2002,2002,3,0,high,one spelling of the name
+name:yaara-neumeier,Yaara Neumeier,,1,0,0,0,2016,2016,2016,2,0,high,one spelling of the name
+name:yavuz-can,Yavuz Can,,1,0,0,0,2016,2016,2016,2,18,high,one spelling of the name
+name:z-tosic,Z. Tošić,,1,0,0,0,2000,2000,2000,5,0,high,one spelling of the name
+name:z-zhang,Z. Zhang,,1,0,0,0,1996,1996,1996,1,0,high,one spelling of the name
+name:zahra-sasanian,Zahra Sasanian,,1,0,0,0,2010,2010,2010,1,0,high,one spelling of the name
+name:martin-franzle,Martin Fränzle,,0,0,2,0,2022,2024,2022 2024,0,-1,medium,"speaker or session chair only, known by name"
+name:ahmed-hemani,Ahmed Hemani,,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
+name:christoph-luth,Christoph Lüth,,0,0,1,0,2024,2024,2024,0,-1,medium,"speaker or session chair only, known by name"
+name:daniela-kaufmann,Daniela Kaufmann,,0,0,1,0,2020,2020,2020,0,-1,medium,"speaker or session chair only, known by name"
+name:frank-sill-torres,Frank Sill Torres,,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
+name:hussam-amrouch,Hussam Amrouch,,0,0,1,0,2020,2020,2020,0,-1,medium,"speaker or session chair only, known by name"
+name:jan-peleska,Jan Peleska,,0,0,1,0,2024,2024,2024,0,-1,medium,"speaker or session chair only, known by name"
+name:lars-hedrich,Lars Hedrich,,0,0,1,0,2024,2024,2024,0,-1,medium,"speaker or session chair only, known by name"
+name:payam-habiby,Payam Habiby,,0,0,0,1,2022,2022,2022,0,-1,medium,"speaker or session chair only, known by name"
+name:philipp-niemann,Philipp Niemann,,0,0,0,1,2022,2022,2022,0,-1,medium,"speaker or session chair only, known by name"
+name:rainer-koschke,Rainer Koschke,,0,0,1,0,2024,2024,2024,0,-1,medium,"speaker or session chair only, known by name"
+name:stefan-frehse,Stefan Frehse,,0,0,1,0,2022,2022,2022,0,-1,medium,"speaker or session chair only, known by name"
+name:tim-guneysu,Tim Güneysu,,0,0,1,0,2018,2018,2018,0,-1,medium,"speaker or session chair only, known by name"
+name:verena-klos,Verena Klös,,0,0,1,0,2024,2024,2024,0,-1,medium,"speaker or session chair only, known by name"
+name:vincent-c-gaudet,Vincent C. Gaudet,,0,0,1,0,2012,2012,2012,0,-1,medium,"speaker or session chair only, known by name"
